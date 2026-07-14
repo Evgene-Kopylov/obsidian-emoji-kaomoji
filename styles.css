@@ -1,0 +1,22 @@
+/* Discord-style Custom Emojis */
+
+.ces-emoji {
+	height: var(--ces-emoji-height, 28px);
+	width: auto;
+	vertical-align: -0.25em;
+	margin: 0 0.02em;
+	object-fit: contain;
+	-webkit-user-drag: none;
+}
+
+.ces-emoji-suggestion {
+	display: flex;
+	align-items: center;
+	gap: 0.5em;
+}
+
+.ces-emoji-suggestion-thumb {
+	height: 1.5em;
+	width: 1.5em;
+	object-fit: contain;
+}

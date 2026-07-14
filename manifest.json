@@ -1,0 +1,9 @@
+{
+	"id": "custom-emojis",
+	"name": "Discord-style Custom Emojis",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Type :shortcode: to render your own custom emoji image anywhere, just like chatting in Discord/Slack. The underlying note stays as plain text.",
+	"author": "akskokki",
+	"isDesktopOnly": false
+}
