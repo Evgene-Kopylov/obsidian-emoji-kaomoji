@@ -10,7 +10,7 @@ Basically: the custom emote experience from Discord or Slack, but in your notes.
 
 ## Why
 
-I wanted typing a shortcode to feel like dropping a custom emote into a Discord message. Icon Shortcodes and similar plugins do more than that (icon packs, pickers, a bunch of settings) and it was more than I needed while lacking some of the simple polish I wanted. This just renders `:shortcode:` as an image you supply, as soon as you finish typing it.
+I wanted typing a shortcode to feel like dropping a custom emote into a Discord message. Icon Shortcodes and similar plugins do far more than that (icon packs, pickers, a bunch of settings) and it was just too much for me while lacking some of the simple polish I wanted. This just renders `:shortcode:` as an image you supply, as soon as you finish typing it.
 
 ## Features
 
