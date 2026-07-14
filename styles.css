@@ -3,7 +3,7 @@
 .ces-emoji {
 	height: var(--ces-emoji-height, 28px);
 	width: auto;
-	vertical-align: -0.25em;
+	vertical-align: middle;
 	margin: 0 0.02em;
 	object-fit: contain;
 	-webkit-user-drag: none;
