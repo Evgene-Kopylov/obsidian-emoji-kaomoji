@@ -2,7 +2,7 @@
 
 ![Demo](assets/peepo-demo.gif)
 
-Type `:shortcode:` and it turns into your own custom emoji image as you type. The note itself still just contains the plain `:shortcode:` text underneath; the image is a simple client-side swap that behaves like a Discord/Slack emoji.
+Type `:shortcode:` and it turns into your own custom emoji image as you type. The note itself still just contains the plain text underneath; the image is a simple client-side swap that behaves like a Discord/Slack emoji.
 
 ![Obsidian Downloads](https://img.shields.io/badge/dynamic/json?logo=obsidian&color=%23483699&label=downloads&query=%24%5B%27custom-emojis%27%5D.downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json)
 
