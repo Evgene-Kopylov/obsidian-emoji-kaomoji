@@ -1,22 +1,22 @@
 # Discord-style Custom Emojis
 
-Type `:shortcode:` and it turns into your own custom emoji image as you type, in Live Preview, Source mode, and Reading mode (configurable). The note itself still just contains plain `:shortcode:` text underneath; the image is a client-side swap, nothing more.
+![Demo](assets/peepo-demo.gif)
+
+Type `:shortcode:` and it turns into your own custom emoji image as you type, in all editing and reading views (configurable). The note itself still just contains plain `:shortcode:` text underneath; the image is a client-side swap, nothing more.
 
 Basically: the custom emote experience from Discord or Slack, but in your notes.
 
 ![Obsidian Downloads](https://img.shields.io/badge/dynamic/json?logo=obsidian&color=%23483699&label=downloads&query=%24%5B%27custom-emojis%27%5D.downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json)
 
-<!-- TODO: replace with a real demo GIF — typing ":peha" -> autocomplete pops up -> select -> image renders inline -->
-
 ## Why
 
-I wanted typing a shortcode to feel like dropping a custom emote into a Discord message. Icon Shortcodes and similar plugins do far more than that (icon packs, pickers, a bunch of settings) and it was just too much for me while lacking some of the simple polish I wanted. This just renders `:shortcode:` as an image you supply, as soon as you finish typing it.
+I'm sort of addicted to my Discord/Slack emotes; they're just part of the way I think when typing now. I wanted an easy way to express myself in the same way in Obsidian notes. Icon Shortcodes and similar plugins do far more than that (icon packs, pickers, a bunch of settings) and it was just too much for me while lacking some of the simple polish and customisation I wanted. This just renders `:shortcode:` as a custom image, as soon as you finish typing it.
 
 ## Features
 
-- `:peepoHappy:` becomes the image the moment you type the closing colon, no need to preview.
-- Typing `:` pops up a fuzzy-matched suggestion list, so `peha` finds `peepoHappy`. Uses the same fuzzy matcher as Obsidian's quick switcher.
-- Renders in Live Preview, Source mode, and Reading mode alike; the raw text is always just `:shortcode:`.
+- `:shortcode:` becomes the image the moment you finish typing it.
+- Typing `:` pops up a fuzzy-matched suggestion list, so `:peha` finds `peepoHappy`. Uses the same fuzzy matcher as Obsidian's quick switcher.
+- Can render in all editing and reading views, but the contents of the file remain as `:shortcode:`. Can be configured to render as text in Source/Live Editing views.
 - Clicking an emoji puts your cursor where you'd expect, and arrow keys/backspace treat it as one unit instead of a run of hidden characters.
 - Animated GIFs work fine, not just static images.
 - No network calls and no bundled emoji sets. Every image comes from a folder in your own vault.
