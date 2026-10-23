@@ -1,0 +1,5 @@
+data.json
+.tmp/
+__pycache__/
+node_modules/
+main.js

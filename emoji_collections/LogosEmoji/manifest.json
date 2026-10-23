@@ -1,0 +1,982 @@
+{
+  "short_name": "LogosEmoji",
+  "title": "LOGOs",
+  "count": 134,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "mastercard.webp",
+      "alt": "🏦",
+      "id": 5352662091390008496,
+      "renamed_from": "logo_001.webp"
+    },
+    {
+      "index": 2,
+      "file": "visa.webp",
+      "alt": "🏦",
+      "id": 5355254546534774485,
+      "renamed_from": "logo_002.webp"
+    },
+    {
+      "index": 3,
+      "file": "mono.webp",
+      "alt": "🏦",
+      "id": 5352831381820948922,
+      "renamed_from": "logo_003.webp"
+    },
+    {
+      "index": 4,
+      "file": "green_market.webp",
+      "alt": "🏦",
+      "id": 5352684064442694341,
+      "renamed_from": "logo_004.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 5,
+      "file": "apple.webp",
+      "alt": "💸",
+      "id": 5381913657649149377,
+      "renamed_from": "logo_005.webp"
+    },
+    {
+      "index": 6,
+      "file": "yellow_tools.webp",
+      "alt": "🏦",
+      "id": 5352828804840571565,
+      "renamed_from": "logo_006.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 7,
+      "file": "pet_care.webp",
+      "alt": "🏦",
+      "id": 5352876285704027770,
+      "renamed_from": "logo_007.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 8,
+      "file": "paypal.webp",
+      "alt": "🏦",
+      "id": 5352652333224310553,
+      "renamed_from": "logo_008.webp"
+    },
+    {
+      "index": 9,
+      "file": "blue_p.webp",
+      "alt": "💸",
+      "id": 5355051068164159087,
+      "renamed_from": "logo_009.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 10,
+      "file": "bitcoin.webp",
+      "alt": "🏦",
+      "id": 5352845194435772098,
+      "renamed_from": "logo_010.webp"
+    },
+    {
+      "index": 11,
+      "file": "tether.webp",
+      "alt": "🏦",
+      "id": 5352874344378810114,
+      "renamed_from": "logo_011.webp"
+    },
+    {
+      "index": 12,
+      "file": "ethereum.webp",
+      "alt": "🏦",
+      "id": 5352555146704340334,
+      "renamed_from": "logo_012.webp"
+    },
+    {
+      "index": 13,
+      "file": "litecoin.webp",
+      "alt": "💸",
+      "id": 5373231720562701341,
+      "renamed_from": "logo_013.webp"
+    },
+    {
+      "index": 14,
+      "file": "tron.webp",
+      "alt": "💸",
+      "id": 5368851712914241643,
+      "renamed_from": "logo_014.webp"
+    },
+    {
+      "index": 15,
+      "file": "binance.webp",
+      "alt": "🏦",
+      "id": 5354924237779909158,
+      "renamed_from": "logo_015.webp"
+    },
+    {
+      "index": 16,
+      "file": "checkerboard.webp",
+      "alt": "🏦",
+      "id": 5352990089452471379,
+      "renamed_from": "logo_016.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 17,
+      "file": "coinbase.webp",
+      "alt": "🏦",
+      "id": 5352718991116745023,
+      "renamed_from": "logo_017.webp"
+    },
+    {
+      "index": 18,
+      "file": "tiktok.webp",
+      "alt": "💬",
+      "id": 5353034628263330616,
+      "renamed_from": "logo_018.webp"
+    },
+    {
+      "index": 19,
+      "file": "instagram.webp",
+      "alt": "💬",
+      "id": 5355097780228470775,
+      "renamed_from": "logo_019.webp"
+    },
+    {
+      "index": 20,
+      "file": "rainbow_heart.webp",
+      "alt": "💬",
+      "id": 5352672553930342216,
+      "renamed_from": "logo_020.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 21,
+      "file": "heart_black.webp",
+      "alt": "🌐",
+      "id": 5355191728343106034,
+      "renamed_from": "logo_021.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 22,
+      "file": "red_play.webp",
+      "alt": "📹",
+      "id": 5352632932857035523,
+      "renamed_from": "logo_022.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 23,
+      "file": "youtube.webp",
+      "alt": "📹",
+      "id": 5355235592844095825,
+      "renamed_from": "logo_023.webp"
+    },
+    {
+      "index": 24,
+      "file": "telegram.webp",
+      "alt": "💬",
+      "id": 5352877806122447940,
+      "renamed_from": "logo_024.webp"
+    },
+    {
+      "index": 25,
+      "file": "whatsapp.webp",
+      "alt": "📞",
+      "id": 5354926239234670328,
+      "renamed_from": "logo_025.webp"
+    },
+    {
+      "index": 26,
+      "file": "facebook.webp",
+      "alt": "💬",
+      "id": 5355254460635428635,
+      "renamed_from": "logo_026.webp"
+    },
+    {
+      "index": 27,
+      "file": "messenger.webp",
+      "alt": "📞",
+      "id": 5352768409010453129,
+      "renamed_from": "logo_027.webp"
+    },
+    {
+      "index": 28,
+      "file": "signal.webp",
+      "alt": "📞",
+      "id": 5352710036109934965,
+      "renamed_from": "logo_028.webp"
+    },
+    {
+      "index": 29,
+      "file": "snapchat.webp",
+      "alt": "📞",
+      "id": 5352719553757466112,
+      "renamed_from": "logo_029.webp"
+    },
+    {
+      "index": 30,
+      "file": "x.webp",
+      "alt": "💬",
+      "id": 5355148941878900494,
+      "renamed_from": "logo_030.webp"
+    },
+    {
+      "index": 31,
+      "file": "twitter.webp",
+      "alt": "🌐",
+      "id": 5357203031463050136,
+      "renamed_from": "logo_031.webp"
+    },
+    {
+      "index": 32,
+      "file": "viber.webp",
+      "alt": "📞",
+      "id": 5355231065948566037,
+      "renamed_from": "logo_032.webp"
+    },
+    {
+      "index": 33,
+      "file": "threads.webp",
+      "alt": "🌐",
+      "id": 5352562529753121269,
+      "renamed_from": "logo_033.webp"
+    },
+    {
+      "index": 34,
+      "file": "discord.webp",
+      "alt": "📞",
+      "id": 5352866798121271480,
+      "renamed_from": "logo_034.webp"
+    },
+    {
+      "index": 35,
+      "file": "tumblr.webp",
+      "alt": "🌐",
+      "id": 5355232826885161329,
+      "renamed_from": "logo_035.webp"
+    },
+    {
+      "index": 36,
+      "file": "twitch.webp",
+      "alt": "📹",
+      "id": 5352759664457038886,
+      "renamed_from": "logo_036.webp"
+    },
+    {
+      "index": 37,
+      "file": "white_creature.webp",
+      "alt": "🌐",
+      "id": 5357270131737114522,
+      "renamed_from": "logo_037.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 38,
+      "file": "reddit.webp",
+      "alt": "💬",
+      "id": 5352531593103686999,
+      "renamed_from": "logo_038.webp"
+    },
+    {
+      "index": 39,
+      "file": "skype.webp",
+      "alt": "📞",
+      "id": 5352794496641809863,
+      "renamed_from": "logo_039.webp"
+    },
+    {
+      "index": 40,
+      "file": "blue_ring.webp",
+      "alt": "🎮",
+      "id": 5370761740705348846,
+      "renamed_from": "logo_040.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 41,
+      "file": "bilibili.webp",
+      "alt": "🌐",
+      "id": 5370559280241981742,
+      "renamed_from": "logo_041.webp"
+    },
+    {
+      "index": 42,
+      "file": "kakaotalk.webp",
+      "alt": "🌐",
+      "id": 5373337041750734409,
+      "renamed_from": "logo_042.webp"
+    },
+    {
+      "index": 43,
+      "file": "blue_creature.webp",
+      "alt": "🎮",
+      "id": 5373111916744947695,
+      "renamed_from": "logo_043.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 44,
+      "file": "xiaohongshu.webp",
+      "alt": "🌐",
+      "id": 5370684783481339751,
+      "renamed_from": "logo_044.webp"
+    },
+    {
+      "index": 45,
+      "file": "teal_w.webp",
+      "alt": "🎵",
+      "id": 5368650257473223812,
+      "renamed_from": "logo_045.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 46,
+      "file": "pornhub.webp",
+      "alt": "😏",
+      "id": 5370975411033356097,
+      "renamed_from": "logo_046.webp"
+    },
+    {
+      "index": 47,
+      "file": "netflix.webp",
+      "alt": "👀",
+      "id": 5355165443143252480,
+      "renamed_from": "logo_047.webp"
+    },
+    {
+      "index": 48,
+      "file": "teal_shape.webp",
+      "alt": "📺",
+      "id": 5382144761249412330,
+      "renamed_from": "logo_048.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 49,
+      "file": "donut_play.webp",
+      "alt": "📺",
+      "id": 5382130347339166353,
+      "renamed_from": "logo_049.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 50,
+      "file": "rave.webp",
+      "alt": "📺",
+      "id": 5370823433615585638,
+      "renamed_from": "logo_050.webp"
+    },
+    {
+      "index": 51,
+      "file": "steam.webp",
+      "alt": "🎮",
+      "id": 5368542157441348603,
+      "renamed_from": "logo_051.webp"
+    },
+    {
+      "index": 52,
+      "file": "xbox.webp",
+      "alt": "🎮",
+      "id": 5368549845432811269,
+      "renamed_from": "logo_052.webp"
+    },
+    {
+      "index": 53,
+      "file": "fifa.webp",
+      "alt": "🎮",
+      "id": 5355147829482373077,
+      "renamed_from": "logo_053.webp"
+    },
+    {
+      "index": 54,
+      "file": "white_diamond.webp",
+      "alt": "🎮",
+      "id": 5368360587698911260,
+      "renamed_from": "logo_054.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 55,
+      "file": "zoom.webp",
+      "alt": "🔔",
+      "id": 5352925175316759806,
+      "renamed_from": "logo_055.webp"
+    },
+    {
+      "index": 56,
+      "file": "google_classroom.webp",
+      "alt": "🔔",
+      "id": 5355143190917691667,
+      "renamed_from": "logo_056.webp"
+    },
+    {
+      "index": 57,
+      "file": "diia.webp",
+      "alt": "🪪",
+      "id": 5354856978592054772,
+      "renamed_from": "logo_057.webp"
+    },
+    {
+      "index": 58,
+      "file": "apple_music.webp",
+      "alt": "🎼",
+      "id": 5354800186239496805,
+      "renamed_from": "logo_058.webp"
+    },
+    {
+      "index": 59,
+      "file": "spotify.webp",
+      "alt": "🎼",
+      "id": 5352614520332240585,
+      "renamed_from": "logo_059.webp"
+    },
+    {
+      "index": 60,
+      "file": "youtube_music.webp",
+      "alt": "🎼",
+      "id": 5353009081797852210,
+      "renamed_from": "logo_060.webp"
+    },
+    {
+      "index": 61,
+      "file": "soundcloud.webp",
+      "alt": "🎼",
+      "id": 5354832608947616104,
+      "renamed_from": "logo_061.webp"
+    },
+    {
+      "index": 62,
+      "file": "pinterest.webp",
+      "alt": "💬",
+      "id": 5352595631066071365,
+      "renamed_from": "logo_062.webp"
+    },
+    {
+      "index": 63,
+      "file": "firefox.webp",
+      "alt": "🔎",
+      "id": 5352932034379529792,
+      "renamed_from": "logo_063.webp"
+    },
+    {
+      "index": 64,
+      "file": "opera.webp",
+      "alt": "🔎",
+      "id": 5355246549305668727,
+      "renamed_from": "logo_064.webp"
+    },
+    {
+      "index": 65,
+      "file": "google.webp",
+      "alt": "🔎",
+      "id": 5353054453832368599,
+      "renamed_from": "logo_065.webp"
+    },
+    {
+      "index": 66,
+      "file": "safari.webp",
+      "alt": "🔎",
+      "id": 5352920395018158775,
+      "renamed_from": "logo_066.webp"
+    },
+    {
+      "index": 67,
+      "file": "chrome.webp",
+      "alt": "🔎",
+      "id": 5354886515082148160,
+      "renamed_from": "logo_067.webp"
+    },
+    {
+      "index": 68,
+      "file": "purple_rings.webp",
+      "alt": "🔎",
+      "id": 5352912518048138178,
+      "renamed_from": "logo_068.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 69,
+      "file": "edge.webp",
+      "alt": "🔎",
+      "id": 5355030301997285453,
+      "renamed_from": "logo_069.webp"
+    },
+    {
+      "index": 70,
+      "file": "google_play.webp",
+      "alt": "🎮",
+      "id": 5354841838832335285,
+      "renamed_from": "logo_070.webp"
+    },
+    {
+      "index": 71,
+      "file": "app_store.webp",
+      "alt": "🍎",
+      "id": 5368459835803188549,
+      "renamed_from": "logo_071.webp"
+    },
+    {
+      "index": 72,
+      "file": "google_ads.webp",
+      "alt": "💳",
+      "id": 5354999910808696364,
+      "renamed_from": "logo_072.webp"
+    },
+    {
+      "index": 73,
+      "file": "google_maps.webp",
+      "alt": "🚘",
+      "id": 5353030324706097380,
+      "renamed_from": "logo_073.webp"
+    },
+    {
+      "index": 74,
+      "file": "google_drive.webp",
+      "alt": "💾",
+      "id": 5352736961259913125,
+      "renamed_from": "logo_074.webp"
+    },
+    {
+      "index": 75,
+      "file": "gmail.webp",
+      "alt": "📤",
+      "id": 5354826222331245563,
+      "renamed_from": "logo_075.webp"
+    },
+    {
+      "index": 76,
+      "file": "patreon.webp",
+      "alt": "💸",
+      "id": 5357562846643241344,
+      "renamed_from": "logo_076.webp"
+    },
+    {
+      "index": 77,
+      "file": "mcdonalds.webp",
+      "alt": "🍔",
+      "id": 5357082759493859016,
+      "renamed_from": "logo_077.webp"
+    },
+    {
+      "index": 78,
+      "file": "kfc.webp",
+      "alt": "🍔",
+      "id": 5357243073443149164,
+      "renamed_from": "logo_078.webp"
+    },
+    {
+      "index": 79,
+      "file": "burger_king.webp",
+      "alt": "🍔",
+      "id": 5357474894302952377,
+      "renamed_from": "logo_079.webp"
+    },
+    {
+      "index": 80,
+      "file": "green_cross.webp",
+      "alt": "🏥",
+      "id": 5368690535676525277,
+      "renamed_from": "logo_080.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 81,
+      "file": "green_pin.webp",
+      "alt": "🌭",
+      "id": 5353084333919845969,
+      "renamed_from": "logo_081.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 82,
+      "file": "atb.webp",
+      "alt": "➕",
+      "id": 5382126348724617338,
+      "renamed_from": "logo_082.webp"
+    },
+    {
+      "index": 83,
+      "file": "uber.webp",
+      "alt": "🚕",
+      "id": 5368837805810137353,
+      "renamed_from": "logo_083.webp"
+    },
+    {
+      "index": 84,
+      "file": "bolt.webp",
+      "alt": "🚕",
+      "id": 5352952225020788517,
+      "renamed_from": "logo_084.webp"
+    },
+    {
+      "index": 85,
+      "file": "yellow_shield.webp",
+      "alt": "🚕",
+      "id": 5382322864953243885,
+      "renamed_from": "logo_085.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 86,
+      "file": "maxim.webp",
+      "alt": "🚕",
+      "id": 5354927373106035290,
+      "renamed_from": "logo_086.webp"
+    },
+    {
+      "index": 87,
+      "file": "taurus.webp",
+      "alt": "🚗",
+      "id": 5372818016427850068,
+      "renamed_from": "logo_087.webp"
+    },
+    {
+      "index": 88,
+      "file": "wildberries_old.webp",
+      "alt": "🚉",
+      "id": 5384539806812354002,
+      "renamed_from": "logo_088.webp"
+    },
+    {
+      "index": 89,
+      "file": "wildberries.webp",
+      "alt": "⛽",
+      "id": 5382032842991615362,
+      "renamed_from": "logo_089.webp"
+    },
+    {
+      "index": 90,
+      "file": "pink_flame.webp",
+      "alt": "💖",
+      "id": 5352809271329309276,
+      "renamed_from": "logo_090.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 91,
+      "file": "green_smiley.webp",
+      "alt": "💻",
+      "id": 5382219575284742302,
+      "renamed_from": "logo_091.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 92,
+      "file": "green_c.webp",
+      "alt": "📱",
+      "id": 5382168164526209504,
+      "renamed_from": "logo_092.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 93,
+      "file": "prom.webp",
+      "alt": "📱",
+      "id": 5382322572895468737,
+      "renamed_from": "logo_093.webp"
+    },
+    {
+      "index": 94,
+      "file": "purple_heart.webp",
+      "alt": "🔥",
+      "id": 5353051266966633419,
+      "renamed_from": "logo_094.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 95,
+      "file": "olx.webp",
+      "alt": "👗",
+      "id": 5355030306292249559,
+      "renamed_from": "logo_095.webp"
+    },
+    {
+      "index": 96,
+      "file": "ebay.webp",
+      "alt": "👗",
+      "id": 5355001590140909568,
+      "renamed_from": "logo_096.webp"
+    },
+    {
+      "index": 97,
+      "file": "ozon.webp",
+      "alt": "🏪",
+      "id": 5352622758079511852,
+      "renamed_from": "logo_097.webp"
+    },
+    {
+      "index": 98,
+      "file": "joom.webp",
+      "alt": "🏪",
+      "id": 5352941865559671293,
+      "renamed_from": "logo_098.webp"
+    },
+    {
+      "index": 99,
+      "file": "blue_asterisk.webp",
+      "alt": "☎",
+      "id": 5352584893647830985,
+      "renamed_from": "logo_099.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 100,
+      "file": "blue_yellow.webp",
+      "alt": "☎",
+      "id": 5355010145715764505,
+      "renamed_from": "logo_100.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 101,
+      "file": "vodafone.webp",
+      "alt": "☎",
+      "id": 5352562482508481505,
+      "renamed_from": "logo_101.webp"
+    },
+    {
+      "index": 102,
+      "file": "red_drop.webp",
+      "alt": "📞",
+      "id": 5355037212599665409,
+      "renamed_from": "logo_102.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 103,
+      "file": "red_arrows.webp",
+      "alt": "📦",
+      "id": 5352560442399015828,
+      "renamed_from": "logo_103.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 104,
+      "file": "yellow_pin.webp",
+      "alt": "📦",
+      "id": 5352947874218918123,
+      "renamed_from": "logo_104.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 105,
+      "file": "after_effects.webp",
+      "alt": "👩‍🎨",
+      "id": 5353003893477359239,
+      "renamed_from": "logo_105.webp"
+    },
+    {
+      "index": 106,
+      "file": "illustrator.webp",
+      "alt": "✏",
+      "id": 5353062468241342487,
+      "renamed_from": "logo_106.webp"
+    },
+    {
+      "index": 107,
+      "file": "photoshop.webp",
+      "alt": "👩‍🎨",
+      "id": 5352936032994083015,
+      "renamed_from": "logo_107.webp"
+    },
+    {
+      "index": 108,
+      "file": "media_encoder.webp",
+      "alt": "👩‍🎨",
+      "id": 5355300232101902139,
+      "renamed_from": "logo_108.webp"
+    },
+    {
+      "index": 109,
+      "file": "lightroom.webp",
+      "alt": "👩‍🎨",
+      "id": 5352886340222466794,
+      "renamed_from": "logo_109.webp"
+    },
+    {
+      "index": 110,
+      "file": "audition.webp",
+      "alt": "🔊",
+      "id": 5355279234006792314,
+      "renamed_from": "logo_110.webp"
+    },
+    {
+      "index": 111,
+      "file": "premiere.webp",
+      "alt": "👩‍🎨",
+      "id": 5352837244451305361,
+      "renamed_from": "logo_111.webp"
+    },
+    {
+      "index": 112,
+      "file": "red_loops.webp",
+      "alt": "🎥",
+      "id": 5355329566728542945,
+      "renamed_from": "logo_112.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 113,
+      "file": "orange_eye.webp",
+      "alt": "📷",
+      "id": 5357246775704959856,
+      "renamed_from": "logo_113.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 114,
+      "file": "teal_swirl.webp",
+      "alt": "🎥",
+      "id": 5355038492499917716,
+      "renamed_from": "logo_114.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 115,
+      "file": "black_hourglass.webp",
+      "alt": "🎥",
+      "id": 5357249356980303640,
+      "renamed_from": "logo_115.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 116,
+      "file": "google_photos.webp",
+      "alt": "🎥",
+      "id": 5357083300659739701,
+      "renamed_from": "logo_116.webp"
+    },
+    {
+      "index": 117,
+      "file": "colorful_c.webp",
+      "alt": "🎥",
+      "id": 5368505744708612923,
+      "renamed_from": "logo_117.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 118,
+      "file": "vimeo.webp",
+      "alt": "🎥",
+      "id": 5355161148175956229,
+      "renamed_from": "logo_118.webp"
+    },
+    {
+      "index": 119,
+      "file": "figma.webp",
+      "alt": "👩‍🎨",
+      "id": 5352673434398637273,
+      "renamed_from": "logo_119.webp"
+    },
+    {
+      "index": 120,
+      "file": "yellow_m.webp",
+      "alt": "🎨",
+      "id": 5370587803119797020,
+      "renamed_from": "logo_120.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 121,
+      "file": "balloon.webp",
+      "alt": "✏",
+      "id": 5354845021403103002,
+      "renamed_from": "logo_121.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 122,
+      "file": "github.webp",
+      "alt": "📖",
+      "id": 5357135871059440242,
+      "renamed_from": "logo_122.webp"
+    },
+    {
+      "index": 123,
+      "file": "gitlab.webp",
+      "alt": "📖",
+      "id": 5355109359460302365,
+      "renamed_from": "logo_123.webp"
+    },
+    {
+      "index": 124,
+      "file": "openai.webp",
+      "alt": "🧠",
+      "id": 5355061947316321722,
+      "renamed_from": "logo_124.webp"
+    },
+    {
+      "index": 125,
+      "file": "chatgpt.webp",
+      "alt": "🧠",
+      "id": 5357527486177491828,
+      "renamed_from": "logo_125.webp"
+    },
+    {
+      "index": 126,
+      "file": "black_w.webp",
+      "alt": "ℹ",
+      "id": 5354865010180898835,
+      "renamed_from": "logo_126.webp",
+      "brand_unknown": true
+    },
+    {
+      "index": 127,
+      "file": "apple_2.webp",
+      "alt": "🍎",
+      "id": 5368329767013596242,
+      "renamed_from": "logo_127.webp"
+    },
+    {
+      "index": 128,
+      "file": "macos.webp",
+      "alt": "🖥",
+      "id": 5370605717428387029,
+      "renamed_from": "logo_128.webp"
+    },
+    {
+      "index": 129,
+      "file": "windows.webp",
+      "alt": "🤖",
+      "id": 5382119266323543944,
+      "renamed_from": "logo_129.webp"
+    },
+    {
+      "index": 130,
+      "file": "windows_11.webp",
+      "alt": "🤖",
+      "id": 5382053390115157395,
+      "renamed_from": "logo_130.webp"
+    },
+    {
+      "index": 131,
+      "file": "microsoft.webp",
+      "alt": "🪟",
+      "id": 5382259071803996308,
+      "renamed_from": "logo_131.webp"
+    },
+    {
+      "index": 132,
+      "file": "xiaomi.webp",
+      "alt": "📱",
+      "id": 5355002882926068024,
+      "renamed_from": "logo_132.webp"
+    },
+    {
+      "index": 133,
+      "file": "android.webp",
+      "alt": "🤖",
+      "id": 5373338085427786826,
+      "renamed_from": "logo_133.webp"
+    },
+    {
+      "index": 134,
+      "file": "crescent.webp",
+      "alt": "🌜",
+      "id": 5381876128224920205,
+      "renamed_from": "logo_134.webp",
+      "brand_unknown": true
+    }
+  ]
+}

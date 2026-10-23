@@ -1,0 +1,154 @@
+{
+  "short_name": "LogosStickers",
+  "title": "Logos",
+  "count": 21,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "blue_n.webp",
+      "alt": "❌",
+      "id": 1747791384389091341,
+      "renamed_from": "logosticker_001.webp"
+    },
+    {
+      "index": 2,
+      "file": "nike.webp",
+      "alt": "❌",
+      "id": 1747791384389091342,
+      "renamed_from": "logosticker_002.webp"
+    },
+    {
+      "index": 3,
+      "file": "chat_bubble.webp",
+      "alt": "❌",
+      "id": 1747791384389091343,
+      "renamed_from": "logosticker_003.webp"
+    },
+    {
+      "index": 4,
+      "file": "instagram.webp",
+      "alt": "❌",
+      "id": 1747791384389091344,
+      "renamed_from": "logosticker_004.webp"
+    },
+    {
+      "index": 5,
+      "file": "red_emblem.webp",
+      "alt": "❌",
+      "id": 1747791384389091345,
+      "renamed_from": "logosticker_005.webp"
+    },
+    {
+      "index": 6,
+      "file": "red_dragon.webp",
+      "alt": "❌",
+      "id": 1747791384389091346,
+      "renamed_from": "logosticker_006.webp"
+    },
+    {
+      "index": 7,
+      "file": "wwe.webp",
+      "alt": "❌",
+      "id": 1747791384389091347,
+      "renamed_from": "logosticker_007.webp"
+    },
+    {
+      "index": 8,
+      "file": "blue_hexagon.webp",
+      "alt": "❌",
+      "id": 1747791384389091348,
+      "renamed_from": "logosticker_008.webp"
+    },
+    {
+      "index": 9,
+      "file": "neon_wings.webp",
+      "alt": "❌",
+      "id": 1747791384389091349,
+      "renamed_from": "logosticker_009.webp"
+    },
+    {
+      "index": 10,
+      "file": "avengers.webp",
+      "alt": "❌",
+      "id": 1747791384389091350,
+      "renamed_from": "logosticker_010.webp"
+    },
+    {
+      "index": 11,
+      "file": "red_bird.webp",
+      "alt": "❌",
+      "id": 1747791384389091351,
+      "renamed_from": "logosticker_011.webp"
+    },
+    {
+      "index": 12,
+      "file": "superman.webp",
+      "alt": "❌",
+      "id": 1747791384389091352,
+      "renamed_from": "logosticker_012.webp"
+    },
+    {
+      "index": 13,
+      "file": "golden_state_warriors.webp",
+      "alt": "❌",
+      "id": 1747791384389091353,
+      "renamed_from": "logosticker_013.webp"
+    },
+    {
+      "index": 14,
+      "file": "playstation.webp",
+      "alt": "❌",
+      "id": 1747791384389091354,
+      "renamed_from": "logosticker_014.webp"
+    },
+    {
+      "index": 15,
+      "file": "psg.webp",
+      "alt": "❌",
+      "id": 1747791384389091355,
+      "renamed_from": "logosticker_015.webp"
+    },
+    {
+      "index": 16,
+      "file": "virgin.webp",
+      "alt": "❌",
+      "id": 1747791384389091356,
+      "renamed_from": "logosticker_016.webp"
+    },
+    {
+      "index": 17,
+      "file": "facebook.webp",
+      "alt": "❌",
+      "id": 1747791384389091357,
+      "renamed_from": "logosticker_017.webp"
+    },
+    {
+      "index": 18,
+      "file": "google_plus.webp",
+      "alt": "❌",
+      "id": 1747791384389091358,
+      "renamed_from": "logosticker_018.webp"
+    },
+    {
+      "index": 19,
+      "file": "twitch.webp",
+      "alt": "❌",
+      "id": 1747791384389091359,
+      "renamed_from": "logosticker_019.webp"
+    },
+    {
+      "index": 20,
+      "file": "serie_a.webp",
+      "alt": "❌",
+      "id": 1747791384389091360,
+      "renamed_from": "logosticker_020.webp"
+    },
+    {
+      "index": 21,
+      "file": "black_spikes.webp",
+      "alt": "❌",
+      "id": 1747791384389091361,
+      "renamed_from": "logosticker_021.webp"
+    }
+  ]
+}

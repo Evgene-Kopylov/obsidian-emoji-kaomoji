@@ -1,0 +1,9 @@
+{
+	"id": "local-custom-emojis",
+	"name": "Local Custom Emojis",
+	"version": "1.0.1",
+	"minAppVersion": "1.5.0",
+	"description": "Render :shortcode: as an image from your vault folder, fully offline. The note stays as plain text.",
+	"author": "Evgene Kopylov",
+	"isDesktopOnly": false
+}

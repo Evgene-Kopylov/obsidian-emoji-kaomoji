@@ -1,0 +1,49 @@
+{
+  "short_name": "MarketplaceEmoji",
+  "title": "market",
+  "count": 7,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "shopping_bags.webp",
+      "alt": "🛍",
+      "id": 5434103420170556554
+    },
+    {
+      "index": 2,
+      "file": "shopping_cart.webp",
+      "alt": "🛒",
+      "id": 5434019002588353412
+    },
+    {
+      "index": 3,
+      "file": "shopping_cart_2.webp",
+      "alt": "🛒",
+      "id": 5433708437798149582
+    },
+    {
+      "index": 4,
+      "file": "shopping_bags_2.webp",
+      "alt": "🛍",
+      "id": 5433931415320286409
+    },
+    {
+      "index": 5,
+      "file": "shopping_bags_3.webp",
+      "alt": "🛍",
+      "id": 5434090964765396437
+    },
+    {
+      "index": 6,
+      "file": "ribbon.webp",
+      "alt": "🎀",
+      "id": 5433756945158788017
+    },
+    {
+      "index": 7,
+      "file": "fire_extinguisher.webp",
+      "alt": "🧯",
+      "id": 5445241661938490436
+    }
+  ]
+}

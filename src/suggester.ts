@@ -1,0 +1,179 @@
+import {
+	prepareFuzzySearch,
+	EditorSuggest,
+	type Editor,
+	type EditorPosition,
+	type EditorSuggestContext,
+	type EditorSuggestTriggerInfo,
+	type TFile,
+} from "obsidian";
+import { EMOJI_GRID_COLUMNS } from "./constants";
+import { gridDirection, moveGridIndex, type GridDirection } from "./grid";
+import { matchEntries } from "./search";
+import type { EmojiSuggestion, EmojiHost } from "./types";
+
+/** Штатные клавиши списка, которые заменяем на двухмерную навигацию. */
+const GRID_KEYS = new Set(["ArrowDown", "ArrowUp"]);
+
+type ScopeKeyHandler = { key: string | null; cesGrid?: boolean };
+
+/**
+ * Внутренний рендерер подсказок Obsidian (`SuggestionRenderer`). В типы не
+ * вынесен, но стабилен в 1.x: хранит выбранный индекс и умеет его менять с
+ * подсветкой. Держим выбранную позицию только там — так визуальное выделение
+ * и вставка не расходятся.
+ */
+interface NativeSuggest {
+	selectedItem: number;
+	setSelectedItem(index: number, event: KeyboardEvent | MouseEvent | null): void;
+}
+
+export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
+	private entries: EmojiSuggestion[] = [];
+	private listEl: HTMLElement | null = null;
+	private gridKeysRegistered = false;
+
+	constructor(private readonly host: EmojiHost) {
+		super(host.app);
+	}
+
+	private get nativeSuggest(): NativeSuggest | undefined {
+		return (this as unknown as { suggestions?: NativeSuggest }).suggestions;
+	}
+
+	private get selectedIndex(): number {
+		const index = this.nativeSuggest?.selectedItem;
+		return typeof index === "number" ? index : 0;
+	}
+
+	override onTrigger(
+		cursor: EditorPosition,
+		editor: Editor,
+		_file: TFile | null,
+	): EditorSuggestTriggerInfo | null {
+		if (!this.host.settings.enableSuggester) return null;
+
+		const line = editor.getLine(cursor.line).slice(0, cursor.ch);
+
+		// Алиасы могут быть кириллическими, поэтому буквы — любые Unicode.
+		const match = line.match(/:([\p{L}\p{N}_+\-]+)$/u);
+		if (!match) return null;
+
+		// Триггерим только на границе слова.
+		const colonIndex = match.index;
+		if (colonIndex !== undefined && colonIndex > 0 && /[\p{L}\p{N}_]/u.test(line[colonIndex - 1])) {
+			return null;
+		}
+
+		return {
+			start: { line: cursor.line, ch: cursor.ch - match[0].length },
+			end: cursor,
+			query: match[1],
+		};
+	}
+
+	override getSuggestions(context: EditorSuggestContext): EmojiSuggestion[] {
+		const matches = matchEntries(
+			this.host.registry.entries,
+			context.query,
+			prepareFuzzySearch(context.query),
+		);
+
+		// Показываем в пределах лимита Obsidian (по умолчанию 100); лишнее прокручивается.
+		this.entries = matches.slice(0, this.limit).map((match) => ({
+			...match.entry,
+			matchedAlias: match.alias,
+		}));
+		return this.entries;
+	}
+
+	override renderSuggestion(emoji: EmojiSuggestion, el: HTMLElement): void {
+		el.addClass("ces-emoji-suggestion");
+
+		// Попап может отрисовать элемент до вставки в список — ловим родителя и сразу, и после вставки.
+		const attachList = () => {
+			const list = el.parentElement;
+			if (!list) return;
+			this.listEl = list;
+			list.addClass("ces-suggest-grid");
+		};
+		attachList();
+		if (!this.listEl) queueMicrotask(attachList);
+
+		this.ensureGridNavigation();
+
+		const name = emoji.kind === "custom" ? `:${emoji.displayName}:` : emoji.displayName;
+		el.title = name;
+		el.setAttr("aria-label", name);
+
+		if (emoji.kind === "custom") {
+			const img = this.host.createEmojiImg(emoji);
+			img.addClass("ces-emoji-suggestion-thumb");
+			// Без alt-текста: в меню должны быть только картинки.
+			img.alt = "";
+			el.appendChild(img);
+		} else {
+			el.createSpan({ cls: "ces-emoji-char", text: emoji.char });
+		}
+	}
+
+	/**
+	 * Штатная навигация списка ходит по одному элементу и не знает про сетку.
+	 * Снимаем её обработчики со scope и ставим свои: влево/вправо — на 1,
+	 * вверх/вниз — на целый ряд. Вставку (Enter/клик) оставляем штатной — она
+	 * читает `selectedItem`, который мы двигаем по сетке.
+	 */
+	private ensureGridNavigation(): void {
+		const scope = this.scope as unknown as { keys?: ScopeKeyHandler[] };
+		if (Array.isArray(scope.keys)) {
+			scope.keys = scope.keys.filter(
+				(handler) => handler.cesGrid || !GRID_KEYS.has(handler.key ?? ""),
+			);
+		}
+
+		if (this.gridKeysRegistered) return;
+		this.registerGridKeys();
+		this.gridKeysRegistered = true;
+	}
+
+	private registerGridKeys(): void {
+		const bind = (key: string) => {
+			const direction = gridDirection(key);
+			if (!direction) return;
+			const handler = this.scope.register(null, key, (event) => {
+				event.preventDefault();
+				this.moveSelection(direction, event);
+				return false;
+			}) as unknown as ScopeKeyHandler;
+			handler.cesGrid = true;
+		};
+
+		bind("ArrowRight");
+		bind("ArrowLeft");
+		bind("ArrowDown");
+		bind("ArrowUp");
+	}
+
+	private moveSelection(direction: GridDirection, event: KeyboardEvent): void {
+		const total = this.entries.length;
+		if (total === 0) return;
+		const next = moveGridIndex(this.selectedIndex, direction, total, EMOJI_GRID_COLUMNS);
+		this.nativeSuggest?.setSelectedItem(next, event);
+	}
+
+	override selectSuggestion(emoji: EmojiSuggestion, _evt: MouseEvent | KeyboardEvent): void {
+		const context = this.context;
+		if (!context) return;
+
+		const { editor, start, end } = context;
+		if (emoji.kind === "custom") {
+			const inserted = `:${emoji.displayName}: `;
+			editor.replaceRange(inserted, start, end);
+			editor.setCursor({ line: start.line, ch: start.ch + inserted.length });
+			return;
+		}
+
+		editor.replaceRange(emoji.char, start, end);
+		editor.setCursor({ line: start.line, ch: start.ch + emoji.char.length });
+	}
+}

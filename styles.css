@@ -1,0 +1,143 @@
+/* Local Custom Emojis */
+
+.ces-emoji {
+	height: var(--ces-emoji-height, 28px);
+	width: auto;
+	vertical-align: middle;
+	margin: 0 0.02em;
+	object-fit: contain;
+	-webkit-user-drag: none;
+}
+
+/*
+ * Эмодзи в режиме чтения: <span> с фоном-картинкой и невидимым, но выделяемым
+ * текстом :shortcode:. Текст остаётся в DOM, чтобы копирование и средняя кнопка
+ * давали текст, а не blob-URL картинки.
+ */
+.ces-emoji-reading {
+	display: inline-block;
+	width: var(--ces-emoji-height, 28px);
+	height: var(--ces-emoji-height, 28px);
+	background-size: contain;
+	background-repeat: no-repeat;
+	background-position: center;
+	overflow: hidden;
+	white-space: nowrap;
+	color: transparent;
+	font-size: 0;
+	line-height: 0;
+}
+
+/* Монохромные картинки на прозрачном фоне инвертируем в противоположной теме. */
+.theme-dark .ces-emoji.is-mono-black {
+	filter: invert(1);
+}
+
+.theme-light .ces-emoji.is-mono-white {
+	filter: invert(1);
+}
+
+.ces-emoji-suggestion-thumb {
+	width: 24px;
+	height: 24px;
+	object-fit: contain;
+}
+
+/* Контрастная линия внутри выделения: белая на тёмной теме, чёрная на светлой. */
+.theme-dark {
+	--ces-selection-halo: rgba(255, 255, 255, 0.6);
+}
+
+.theme-light {
+	--ces-selection-halo: rgba(0, 0, 0, 0.5);
+}
+
+/* Подсказки при вводе `:`: только эмодзи, 8 в ряд, без подписей */
+.ces-suggest-grid {
+	display: grid;
+	grid-template-columns: repeat(8, 32px);
+	gap: 2px;
+	padding: 6px;
+	min-height: 0;
+	max-height: 100%;
+	overflow-y: auto;
+}
+
+.ces-suggest-grid .suggestion-item {
+	width: 32px;
+	height: 32px;
+	min-height: 0;
+	padding: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 6px;
+}
+
+.ces-suggest-grid .suggestion-item:hover {
+	background: var(--background-modifier-hover);
+}
+
+.ces-suggest-grid .suggestion-item.is-selected {
+	background-color: color-mix(in srgb, var(--interactive-accent) 30%, transparent);
+	box-shadow:
+		inset 0 0 0 2px var(--interactive-accent),
+		inset 0 0 0 3px var(--ces-selection-halo, rgba(128, 128, 128, 0.6));
+}
+
+.ces-emoji-char {
+	font-size: 22px;
+	line-height: 1;
+}
+
+/* Окно выбора: только эмодзи, 8 в ряд */
+.ces-picker-search {
+	width: 100%;
+	margin-bottom: 0.5em;
+}
+
+.ces-picker-grid {
+	display: grid;
+	grid-template-columns: repeat(8, minmax(0, 1fr));
+	gap: 4px;
+	max-height: 60vh;
+	overflow-y: auto;
+	padding: 2px;
+}
+
+.ces-picker-item {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 1;
+	padding: 4px;
+	border: none;
+	background: transparent;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.ces-picker-item:hover {
+	background: var(--background-modifier-hover);
+}
+
+/* Выбранная плитка: заливка акцентом и двойная рамка, видна на любой теме. */
+.ces-picker-item.is-selected,
+.ces-picker-item:focus-visible {
+	background-color: color-mix(in srgb, var(--interactive-accent) 30%, transparent);
+	box-shadow:
+		inset 0 0 0 2px var(--interactive-accent),
+		inset 0 0 0 3px var(--ces-selection-halo, rgba(128, 128, 128, 0.6));
+	outline: none;
+}
+
+.ces-picker-img {
+	width: 28px;
+	height: 28px;
+	object-fit: contain;
+}
+
+.ces-picker-char {
+	font-size: 24px;
+	line-height: 1;
+}

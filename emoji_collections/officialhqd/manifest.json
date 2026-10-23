@@ -1,0 +1,91 @@
+{
+  "short_name": "officialhqd",
+  "title": "HQD",
+  "count": 14,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "officialhqd_001.webp",
+      "alt": "👻",
+      "id": 5251741956345699555
+    },
+    {
+      "index": 2,
+      "file": "officialhqd_002.webp",
+      "alt": "👻",
+      "id": 5248976302349753871
+    },
+    {
+      "index": 3,
+      "file": "officialhqd_003.webp",
+      "alt": "👻",
+      "id": 5249233716919672154
+    },
+    {
+      "index": 4,
+      "file": "officialhqd_004.webp",
+      "alt": "👻",
+      "id": 5251567348745248175
+    },
+    {
+      "index": 5,
+      "file": "officialhqd_005.webp",
+      "alt": "👻",
+      "id": 5249209089577196544
+    },
+    {
+      "index": 6,
+      "file": "officialhqd_006.webp",
+      "alt": "👻",
+      "id": 5251693556359241373
+    },
+    {
+      "index": 7,
+      "file": "officialhqd_007.webp",
+      "alt": "👻",
+      "id": 5249110721941218554
+    },
+    {
+      "index": 8,
+      "file": "officialhqd_008.webp",
+      "alt": "👻",
+      "id": 5249033515609103505
+    },
+    {
+      "index": 9,
+      "file": "officialhqd_009.webp",
+      "alt": "👻",
+      "id": 5249024221299876138
+    },
+    {
+      "index": 10,
+      "file": "officialhqd_010.webp",
+      "alt": "👻",
+      "id": 5249060041327124212
+    },
+    {
+      "index": 11,
+      "file": "officialhqd_011.webp",
+      "alt": "👻",
+      "id": 5251459021080109662
+    },
+    {
+      "index": 12,
+      "file": "officialhqd_012.webp",
+      "alt": "👻",
+      "id": 5249094263626538909
+    },
+    {
+      "index": 13,
+      "file": "officialhqd_013.webp",
+      "alt": "👻",
+      "id": 5249209725232357699
+    },
+    {
+      "index": 14,
+      "file": "officialhqd_014.webp",
+      "alt": "⬜",
+      "id": 5271717140569791864
+    }
+  ]
+}

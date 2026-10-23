@@ -1,0 +1,187 @@
+{
+  "short_name": "HalloweenIcons",
+  "title": "Halloween Icons",
+  "count": 30,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "jack-o-lantern.webp",
+      "alt": "🎃",
+      "id": 5301253879772494275
+    },
+    {
+      "index": 2,
+      "file": "black_cat.webp",
+      "alt": "🐈‍⬛",
+      "id": 5298571372048430494
+    },
+    {
+      "index": 3,
+      "file": "ghost.webp",
+      "alt": "👻",
+      "id": 5301072507598550489
+    },
+    {
+      "index": 4,
+      "file": "maple_leaf.webp",
+      "alt": "🍁",
+      "id": 5299000473641041282
+    },
+    {
+      "index": 5,
+      "file": "pot_of_food.webp",
+      "alt": "🍲",
+      "id": 5298588027931605905
+    },
+    {
+      "index": 6,
+      "file": "spider_web.webp",
+      "alt": "🕸",
+      "id": 5301087956595915859
+    },
+    {
+      "index": 7,
+      "file": "candy.webp",
+      "alt": "🍬",
+      "id": 5298899309981351959
+    },
+    {
+      "index": 8,
+      "file": "crescent_moon.webp",
+      "alt": "🌙",
+      "id": 5298614811347664472
+    },
+    {
+      "index": 9,
+      "file": "spider.webp",
+      "alt": "🕷",
+      "id": 5300945294962210459
+    },
+    {
+      "index": 10,
+      "file": "top_hat.webp",
+      "alt": "🎩",
+      "id": 5300963565753091828
+    },
+    {
+      "index": 11,
+      "file": "star.webp",
+      "alt": "⭐",
+      "id": 5300751802390558772
+    },
+    {
+      "index": 12,
+      "file": "woman_mage.webp",
+      "alt": "🧙‍♀",
+      "id": 5298907998700189550
+    },
+    {
+      "index": 13,
+      "file": "coffin.webp",
+      "alt": "⚰",
+      "id": 5298532944976034951
+    },
+    {
+      "index": 14,
+      "file": "teddy_bear.webp",
+      "alt": "🧸",
+      "id": 5301157513591273190
+    },
+    {
+      "index": 15,
+      "file": "zombie.webp",
+      "alt": "🧟",
+      "id": 5301167533749972632
+    },
+    {
+      "index": 16,
+      "file": "skull_and_crossbones.webp",
+      "alt": "☠",
+      "id": 5298600693790160850
+    },
+    {
+      "index": 17,
+      "file": "skull.webp",
+      "alt": "💀",
+      "id": 5301259549129325864
+    },
+    {
+      "index": 18,
+      "file": "castle.webp",
+      "alt": "🏰",
+      "id": 5298780807538685579
+    },
+    {
+      "index": 19,
+      "file": "kitchen_knife.webp",
+      "alt": "🔪",
+      "id": 5298659199834668012
+    },
+    {
+      "index": 20,
+      "file": "axe.webp",
+      "alt": "🪓",
+      "id": 5298529109570239315
+    },
+    {
+      "index": 21,
+      "file": "bat.webp",
+      "alt": "🦇",
+      "id": 5298598765349847151
+    },
+    {
+      "index": 22,
+      "file": "grinning_face.webp",
+      "alt": "😀",
+      "id": 5300932912571496037
+    },
+    {
+      "index": 23,
+      "file": "smiling_face_with_horns.webp",
+      "alt": "😈",
+      "id": 5298810614611722954
+    },
+    {
+      "index": 24,
+      "file": "eye.webp",
+      "alt": "👁",
+      "id": 5300841391113387083
+    },
+    {
+      "index": 25,
+      "file": "headstone.webp",
+      "alt": "🪦",
+      "id": 5298725402460568410
+    },
+    {
+      "index": 26,
+      "file": "crystal_ball.webp",
+      "alt": "🔮",
+      "id": 5298839605640967919
+    },
+    {
+      "index": 27,
+      "file": "black_bird.webp",
+      "alt": "🐦‍⬛",
+      "id": 5298676001746731942
+    },
+    {
+      "index": 28,
+      "file": "man_vampire.webp",
+      "alt": "🧛‍♂",
+      "id": 5298937071333817643
+    },
+    {
+      "index": 29,
+      "file": "candle.webp",
+      "alt": "🕯",
+      "id": 5301272202102978654
+    },
+    {
+      "index": 30,
+      "file": "lollipop.webp",
+      "alt": "🍭",
+      "id": 5301222298877967960
+    }
+  ]
+}

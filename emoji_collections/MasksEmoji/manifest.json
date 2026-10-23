@@ -1,0 +1,187 @@
+{
+  "short_name": "MasksEmoji",
+  "title": "Masks Emoji",
+  "count": 30,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "face_with_tears_of_joy.webp",
+      "alt": "😂",
+      "id": 5465383954750122781
+    },
+    {
+      "index": 2,
+      "file": "face_screaming_in_fear.webp",
+      "alt": "😱",
+      "id": 5465264391450536996
+    },
+    {
+      "index": 3,
+      "file": "angry_face.webp",
+      "alt": "😠",
+      "id": 5472356963004200154
+    },
+    {
+      "index": 4,
+      "file": "smiling_face_with_horns.webp",
+      "alt": "😈",
+      "id": 5188153943326208607
+    },
+    {
+      "index": 5,
+      "file": "face_with_tongue.webp",
+      "alt": "😛",
+      "id": 5188600740184076816
+    },
+    {
+      "index": 6,
+      "file": "hushed_face.webp",
+      "alt": "😯",
+      "id": 5190915143441066575
+    },
+    {
+      "index": 7,
+      "file": "slightly_frowning_face.webp",
+      "alt": "🙁",
+      "id": 5190577236889053608
+    },
+    {
+      "index": 8,
+      "file": "slightly_smiling_face.webp",
+      "alt": "🙂",
+      "id": 5195297345817816825
+    },
+    {
+      "index": 9,
+      "file": "sneezing_face.webp",
+      "alt": "🤧",
+      "id": 5210877459943142289
+    },
+    {
+      "index": 10,
+      "file": "biohazard.webp",
+      "alt": "☣",
+      "id": 5210708139447428888
+    },
+    {
+      "index": 11,
+      "file": "face_with_crossed-out_eyes.webp",
+      "alt": "😵",
+      "id": 5247236969443896701
+    },
+    {
+      "index": 12,
+      "file": "man_swimming.webp",
+      "alt": "🏊‍♂",
+      "id": 5244894369726610293
+    },
+    {
+      "index": 13,
+      "file": "musical_notes.webp",
+      "alt": "🎶",
+      "id": 5244798497466626192
+    },
+    {
+      "index": 14,
+      "file": "grinning_cat.webp",
+      "alt": "😺",
+      "id": 5246952745688118959
+    },
+    {
+      "index": 15,
+      "file": "winking_face.webp",
+      "alt": "😉",
+      "id": 5249137810299955899
+    },
+    {
+      "index": 16,
+      "file": "eye.webp",
+      "alt": "👁",
+      "id": 5256148674395777743
+    },
+    {
+      "index": 17,
+      "file": "motorcycle.webp",
+      "alt": "🏍",
+      "id": 5256228126995787725
+    },
+    {
+      "index": 18,
+      "file": "unamused_face.webp",
+      "alt": "😒",
+      "id": 5253454956807072454
+    },
+    {
+      "index": 19,
+      "file": "slightly_smiling_face_2.webp",
+      "alt": "🙂",
+      "id": 5255769553337593489
+    },
+    {
+      "index": 20,
+      "file": "face_with_raised_eyebrow.webp",
+      "alt": "🤨",
+      "id": 5256161284419761757
+    },
+    {
+      "index": 21,
+      "file": "baby.webp",
+      "alt": "👶",
+      "id": 5269413856983135348
+    },
+    {
+      "index": 22,
+      "file": "angry_face_2.webp",
+      "alt": "😠",
+      "id": 5269354281491770671
+    },
+    {
+      "index": 23,
+      "file": "grinning_face.webp",
+      "alt": "😀",
+      "id": 5271916813599388368
+    },
+    {
+      "index": 24,
+      "file": "smiling_face_with_sunglasses.webp",
+      "alt": "😎",
+      "id": 5287641556453438598
+    },
+    {
+      "index": 25,
+      "file": "slightly_smiling_face_3.webp",
+      "alt": "🙂",
+      "id": 5296372065325034569
+    },
+    {
+      "index": 26,
+      "file": "angry_face_3.webp",
+      "alt": "😠",
+      "id": 5296249680231935764
+    },
+    {
+      "index": 27,
+      "file": "neutral_face.webp",
+      "alt": "😐",
+      "id": 5296591271865889959
+    },
+    {
+      "index": 28,
+      "file": "robot.webp",
+      "alt": "🤖",
+      "id": 5296447931627352804
+    },
+    {
+      "index": 29,
+      "file": "sleeping_face.webp",
+      "alt": "😴",
+      "id": 5303268309628627660
+    },
+    {
+      "index": 30,
+      "file": "unamused_face_2.webp",
+      "alt": "😒",
+      "id": 5303360582706015886
+    }
+  ]
+}

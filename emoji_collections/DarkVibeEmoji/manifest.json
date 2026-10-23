@@ -1,0 +1,1015 @@
+{
+  "short_name": "DarkVibeEmoji",
+  "title": "Dark Vibes @kotletovvemoji",
+  "count": 168,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "face_without_mouth.webp",
+      "alt": "😶",
+      "id": 5377479129685842614
+    },
+    {
+      "index": 2,
+      "file": "angry_face_with_horns.webp",
+      "alt": "👿",
+      "id": 5377503774208185703
+    },
+    {
+      "index": 3,
+      "file": "dagger.webp",
+      "alt": "🗡",
+      "id": 5375079943774430294
+    },
+    {
+      "index": 4,
+      "file": "skull_and_crossbones.webp",
+      "alt": "☠",
+      "id": 5377803219328085682
+    },
+    {
+      "index": 5,
+      "file": "angry_face_with_horns_2.webp",
+      "alt": "👿",
+      "id": 5377312240141622048
+    },
+    {
+      "index": 6,
+      "file": "ghost.webp",
+      "alt": "👻",
+      "id": 5377838751592503600
+    },
+    {
+      "index": 7,
+      "file": "pensive_face.webp",
+      "alt": "😔",
+      "id": 5375175867574020865
+    },
+    {
+      "index": 8,
+      "file": "kitchen_knife.webp",
+      "alt": "🔪",
+      "id": 5375228850290583299
+    },
+    {
+      "index": 9,
+      "file": "smiling_face_with_heart-eyes.webp",
+      "alt": "😍",
+      "id": 5377652526105519827
+    },
+    {
+      "index": 10,
+      "file": "black_heart.webp",
+      "alt": "🖤",
+      "id": 5375598818773462593
+    },
+    {
+      "index": 11,
+      "file": "fire.webp",
+      "alt": "🔥",
+      "id": 5375456307463610816
+    },
+    {
+      "index": 12,
+      "file": "no_one_under_eighteen.webp",
+      "alt": "🔞",
+      "id": 5377726597111503075
+    },
+    {
+      "index": 13,
+      "file": "orange_heart.webp",
+      "alt": "🧡",
+      "id": 5375239299946014296
+    },
+    {
+      "index": 14,
+      "file": "no_one_under_eighteen_2.webp",
+      "alt": "🔞",
+      "id": 5377729646538284502
+    },
+    {
+      "index": 15,
+      "file": "sparkling_heart.webp",
+      "alt": "💖",
+      "id": 5377756610342968218
+    },
+    {
+      "index": 16,
+      "file": "purple_heart.webp",
+      "alt": "💜",
+      "id": 5375599961234762937
+    },
+    {
+      "index": 17,
+      "file": "folded_hands.webp",
+      "alt": "🙏",
+      "id": 5377367559320396263
+    },
+    {
+      "index": 18,
+      "file": "latin_cross.webp",
+      "alt": "✝",
+      "id": 5375050944155246409
+    },
+    {
+      "index": 19,
+      "file": "folded_hands_2.webp",
+      "alt": "🙏",
+      "id": 5377824595380295391
+    },
+    {
+      "index": 20,
+      "file": "unamused_face.webp",
+      "alt": "😒",
+      "id": 5375408010556365291
+    },
+    {
+      "index": 21,
+      "file": "hot_face.webp",
+      "alt": "🥵",
+      "id": 5375576003907185639
+    },
+    {
+      "index": 22,
+      "file": "latin_cross_2.webp",
+      "alt": "✝",
+      "id": 5377768322718786098
+    },
+    {
+      "index": 23,
+      "file": "smiling_face_with_horns.webp",
+      "alt": "😈",
+      "id": 5375507061092149565
+    },
+    {
+      "index": 24,
+      "file": "crying_face.webp",
+      "alt": "😢",
+      "id": 5377793778989946339
+    },
+    {
+      "index": 25,
+      "file": "moai.webp",
+      "alt": "🗿",
+      "id": 5377634873789930371
+    },
+    {
+      "index": 26,
+      "file": "moai_2.webp",
+      "alt": "🗿",
+      "id": 5375333368319732629
+    },
+    {
+      "index": 27,
+      "file": "face_with_peeking_eye.webp",
+      "alt": "🫣",
+      "id": 5375121072381256042
+    },
+    {
+      "index": 28,
+      "file": "wing.webp",
+      "alt": "🪽",
+      "id": 5377543979397043874
+    },
+    {
+      "index": 29,
+      "file": "skull_and_crossbones_2.webp",
+      "alt": "☠",
+      "id": 5377465093732720831
+    },
+    {
+      "index": 30,
+      "file": "wing_2.webp",
+      "alt": "🪽",
+      "id": 5377794672343145862
+    },
+    {
+      "index": 31,
+      "file": "orthodox_cross.webp",
+      "alt": "☦",
+      "id": 5375271486430932103
+    },
+    {
+      "index": 32,
+      "file": "skull_and_crossbones_3.webp",
+      "alt": "☠",
+      "id": 5375193008788496584
+    },
+    {
+      "index": 33,
+      "file": "smirking_face.webp",
+      "alt": "😏",
+      "id": 5377805822078247670
+    },
+    {
+      "index": 34,
+      "file": "smirking_face_2.webp",
+      "alt": "😏",
+      "id": 5377644558941180014
+    },
+    {
+      "index": 35,
+      "file": "smirking_face_3.webp",
+      "alt": "😏",
+      "id": 5377725682283469209
+    },
+    {
+      "index": 36,
+      "file": "rabbit.webp",
+      "alt": "🐇",
+      "id": 5375449727573714994
+    },
+    {
+      "index": 37,
+      "file": "smiling_face_with_horns_2.webp",
+      "alt": "😈",
+      "id": 5377666287180734633
+    },
+    {
+      "index": 38,
+      "file": "no_one_under_eighteen_3.webp",
+      "alt": "🔞",
+      "id": 5375356509603523000
+    },
+    {
+      "index": 39,
+      "file": "orthodox_cross_2.webp",
+      "alt": "☦",
+      "id": 5375568638038271771
+    },
+    {
+      "index": 40,
+      "file": "raised_fist.webp",
+      "alt": "✊",
+      "id": 5377681216487054110
+    },
+    {
+      "index": 41,
+      "file": "smirking_face_4.webp",
+      "alt": "😏",
+      "id": 5375572615177987068
+    },
+    {
+      "index": 42,
+      "file": "smiling_face_with_heart-eyes_2.webp",
+      "alt": "😍",
+      "id": 5377508266743978410
+    },
+    {
+      "index": 43,
+      "file": "smirking_face_5.webp",
+      "alt": "😏",
+      "id": 5375440020947626791
+    },
+    {
+      "index": 44,
+      "file": "men_with_bunny_ears.webp",
+      "alt": "👯‍♂",
+      "id": 5377396670608726173
+    },
+    {
+      "index": 45,
+      "file": "downcast_face_with_sweat.webp",
+      "alt": "😓",
+      "id": 5377697782175913235
+    },
+    {
+      "index": 46,
+      "file": "confounded_face.webp",
+      "alt": "😖",
+      "id": 5375449925142209864
+    },
+    {
+      "index": 47,
+      "file": "face_with_steam_from_nose.webp",
+      "alt": "😤",
+      "id": 5375373801141856065
+    },
+    {
+      "index": 48,
+      "file": "sad_but_relieved_face.webp",
+      "alt": "😥",
+      "id": 5375366237704448199
+    },
+    {
+      "index": 49,
+      "file": "mending_heart.webp",
+      "alt": "❤‍🩹",
+      "id": 5375257789780224159
+    },
+    {
+      "index": 50,
+      "file": "four_leaf_clover.webp",
+      "alt": "🍀",
+      "id": 5377438692568753269
+    },
+    {
+      "index": 51,
+      "file": "smirking_face_6.webp",
+      "alt": "😏",
+      "id": 5377819252440980780
+    },
+    {
+      "index": 52,
+      "file": "coffin.webp",
+      "alt": "⚰",
+      "id": 5375378143353789706
+    },
+    {
+      "index": 53,
+      "file": "coffin_2.webp",
+      "alt": "⚰",
+      "id": 5377835740820431124
+    },
+    {
+      "index": 54,
+      "file": "two_hearts.webp",
+      "alt": "💕",
+      "id": 5377513824431661769
+    },
+    {
+      "index": 55,
+      "file": "plus.webp",
+      "alt": "➕",
+      "id": 5375111215431312006
+    },
+    {
+      "index": 56,
+      "file": "man_technologist.webp",
+      "alt": "👨‍💻",
+      "id": 5377353909914326530
+    },
+    {
+      "index": 57,
+      "file": "smirking_face_7.webp",
+      "alt": "😏",
+      "id": 5377434517860542952
+    },
+    {
+      "index": 58,
+      "file": "smiling_face_with_sunglasses.webp",
+      "alt": "😎",
+      "id": 5377830939046992525
+    },
+    {
+      "index": 59,
+      "file": "wing_3.webp",
+      "alt": "🪽",
+      "id": 5377491129824468105
+    },
+    {
+      "index": 60,
+      "file": "downcast_face_with_sweat_2.webp",
+      "alt": "😓",
+      "id": 5377549017393684772
+    },
+    {
+      "index": 61,
+      "file": "head_shaking_vertically.webp",
+      "alt": "🙂‍↕",
+      "id": 5377468525411587771
+    },
+    {
+      "index": 62,
+      "file": "speaking_head.webp",
+      "alt": "🗣",
+      "id": 5375204669624705799
+    },
+    {
+      "index": 63,
+      "file": "see-no-evil_monkey.webp",
+      "alt": "🙈",
+      "id": 5377740611589788322
+    },
+    {
+      "index": 64,
+      "file": "cyclone.webp",
+      "alt": "🌀",
+      "id": 5377429900770695159
+    },
+    {
+      "index": 65,
+      "file": "white_question_mark.webp",
+      "alt": "❔",
+      "id": 5377851516235304997
+    },
+    {
+      "index": 66,
+      "file": "no_one_under_eighteen_4.webp",
+      "alt": "🔞",
+      "id": 5375363153917929188
+    },
+    {
+      "index": 67,
+      "file": "check_box_with_check.webp",
+      "alt": "☑",
+      "id": 5377533804619520362
+    },
+    {
+      "index": 68,
+      "file": "tired_face.webp",
+      "alt": "😫",
+      "id": 5375241219796395882
+    },
+    {
+      "index": 69,
+      "file": "money_with_wings.webp",
+      "alt": "💸",
+      "id": 5377567223760050851
+    },
+    {
+      "index": 70,
+      "file": "copyright.webp",
+      "alt": "©",
+      "id": 5377795385307716328
+    },
+    {
+      "index": 71,
+      "file": "neutral_face.webp",
+      "alt": "😐",
+      "id": 5377650047909385408
+    },
+    {
+      "index": 72,
+      "file": "face_with_open_mouth.webp",
+      "alt": "😮",
+      "id": 5377589381496328608
+    },
+    {
+      "index": 73,
+      "file": "face_with_open_mouth_2.webp",
+      "alt": "😮",
+      "id": 5375271151423482162
+    },
+    {
+      "index": 74,
+      "file": "turkey.webp",
+      "alt": "🦃",
+      "id": 5375231861062657367
+    },
+    {
+      "index": 75,
+      "file": "tear-off_calendar.webp",
+      "alt": "📆",
+      "id": 5377620245131320067
+    },
+    {
+      "index": 76,
+      "file": "anxious_face_with_sweat.webp",
+      "alt": "😰",
+      "id": 5377784407371308930
+    },
+    {
+      "index": 77,
+      "file": "face_with_open_mouth_3.webp",
+      "alt": "😮",
+      "id": 5377534036547760195
+    },
+    {
+      "index": 78,
+      "file": "four_o_clock.webp",
+      "alt": "🕓",
+      "id": 5375408298319175941
+    },
+    {
+      "index": 79,
+      "file": "ghost_2.webp",
+      "alt": "👻",
+      "id": 5377839172499298739
+    },
+    {
+      "index": 80,
+      "file": "face_with_open_mouth_4.webp",
+      "alt": "😮",
+      "id": 5377655279179553842
+    },
+    {
+      "index": 81,
+      "file": "dotted_line_face.webp",
+      "alt": "🫥",
+      "id": 5377381999000442867
+    },
+    {
+      "index": 82,
+      "file": "prince.webp",
+      "alt": "🤴",
+      "id": 5377597121027396315
+    },
+    {
+      "index": 83,
+      "file": "eye_in_speech_bubble.webp",
+      "alt": "👁‍🗨",
+      "id": 5377774378622672207
+    },
+    {
+      "index": 84,
+      "file": "snake.webp",
+      "alt": "🐍",
+      "id": 5375075691756807688
+    },
+    {
+      "index": 85,
+      "file": "black_bird.webp",
+      "alt": "🐦‍⬛",
+      "id": 5377827365634203445
+    },
+    {
+      "index": 86,
+      "file": "shooting_star.webp",
+      "alt": "🌠",
+      "id": 5375600309127113234
+    },
+    {
+      "index": 87,
+      "file": "eye_in_speech_bubble_2.webp",
+      "alt": "👁‍🗨",
+      "id": 5377651791666109229
+    },
+    {
+      "index": 88,
+      "file": "spider_web.webp",
+      "alt": "🕸",
+      "id": 5375057429555864165
+    },
+    {
+      "index": 89,
+      "file": "cat.webp",
+      "alt": "🐈",
+      "id": 5377745018226236202
+    },
+    {
+      "index": 90,
+      "file": "fire_2.webp",
+      "alt": "🔥",
+      "id": 5377599431719802137
+    },
+    {
+      "index": 91,
+      "file": "cat_face.webp",
+      "alt": "🐱",
+      "id": 5375169115885429728
+    },
+    {
+      "index": 92,
+      "file": "cat_face_2.webp",
+      "alt": "🐱",
+      "id": 5377621232973802703
+    },
+    {
+      "index": 93,
+      "file": "pouting_cat.webp",
+      "alt": "😾",
+      "id": 5375050759471655562
+    },
+    {
+      "index": 94,
+      "file": "face_with_symbols_on_mouth.webp",
+      "alt": "🤬",
+      "id": 5377536793916756557
+    },
+    {
+      "index": 95,
+      "file": "cat_2.webp",
+      "alt": "🐈",
+      "id": 5377417595689390847
+    },
+    {
+      "index": 96,
+      "file": "cat_3.webp",
+      "alt": "🐈",
+      "id": 5375260976645956209
+    },
+    {
+      "index": 97,
+      "file": "snake_2.webp",
+      "alt": "🐍",
+      "id": 5375169201784776142
+    },
+    {
+      "index": 98,
+      "file": "rabbit_2.webp",
+      "alt": "🐇",
+      "id": 5375404608942270012
+    },
+    {
+      "index": 99,
+      "file": "locked.webp",
+      "alt": "🔒",
+      "id": 5375174248371347954
+    },
+    {
+      "index": 100,
+      "file": "spider_web_2.webp",
+      "alt": "🕸",
+      "id": 5377385190161143830
+    },
+    {
+      "index": 101,
+      "file": "grinning_face.webp",
+      "alt": "😀",
+      "id": 5375081176430044737
+    },
+    {
+      "index": 102,
+      "file": "duck.webp",
+      "alt": "🦆",
+      "id": 5377698104298462293
+    },
+    {
+      "index": 103,
+      "file": "rooster.webp",
+      "alt": "🐓",
+      "id": 5375563187724773383
+    },
+    {
+      "index": 104,
+      "file": "black_bird_2.webp",
+      "alt": "🐦‍⬛",
+      "id": 5375230606932208208
+    },
+    {
+      "index": 105,
+      "file": "ghost_3.webp",
+      "alt": "👻",
+      "id": 5375408912499503543
+    },
+    {
+      "index": 106,
+      "file": "face_with_crossed-out_eyes.webp",
+      "alt": "😵",
+      "id": 5377742432655924017
+    },
+    {
+      "index": 107,
+      "file": "sunflower.webp",
+      "alt": "🌻",
+      "id": 5375601301264556868
+    },
+    {
+      "index": 108,
+      "file": "face_screaming_in_fear.webp",
+      "alt": "😱",
+      "id": 5377328810125448914
+    },
+    {
+      "index": 109,
+      "file": "jack-o-lantern.webp",
+      "alt": "🎃",
+      "id": 5377522641999516510
+    },
+    {
+      "index": 110,
+      "file": "fire_3.webp",
+      "alt": "🔥",
+      "id": 5375322356023583334
+    },
+    {
+      "index": 111,
+      "file": "green_apple.webp",
+      "alt": "🍏",
+      "id": 5377311707565675652
+    },
+    {
+      "index": 112,
+      "file": "melting_face.webp",
+      "alt": "🫠",
+      "id": 5377751357597965394
+    },
+    {
+      "index": 113,
+      "file": "cat_with_wry_smile.webp",
+      "alt": "😼",
+      "id": 5377298689519800782
+    },
+    {
+      "index": 114,
+      "file": "cat_with_wry_smile_2.webp",
+      "alt": "😼",
+      "id": 5377348326456847677
+    },
+    {
+      "index": 115,
+      "file": "drooling_face.webp",
+      "alt": "🤤",
+      "id": 5375253855590179470
+    },
+    {
+      "index": 116,
+      "file": "ringed_planet.webp",
+      "alt": "🪐",
+      "id": 5375159890295678666
+    },
+    {
+      "index": 117,
+      "file": "face_with_crossed-out_eyes_2.webp",
+      "alt": "😵",
+      "id": 5377713733684450021
+    },
+    {
+      "index": 118,
+      "file": "cherry_blossom.webp",
+      "alt": "🌸",
+      "id": 5375249594982621499
+    },
+    {
+      "index": 119,
+      "file": "cherries.webp",
+      "alt": "🍒",
+      "id": 5375175077300039125
+    },
+    {
+      "index": 120,
+      "file": "raised_back_of_hand.webp",
+      "alt": "🤚",
+      "id": 5377475685122071200
+    },
+    {
+      "index": 121,
+      "file": "orthodox_cross_3.webp",
+      "alt": "☦",
+      "id": 5377403619865812724
+    },
+    {
+      "index": 122,
+      "file": "nazar_amulet.webp",
+      "alt": "🧿",
+      "id": 5377504328258968601
+    },
+    {
+      "index": 123,
+      "file": "crossed_swords.webp",
+      "alt": "⚔",
+      "id": 5377436536495170065
+    },
+    {
+      "index": 124,
+      "file": "face_with_diagonal_mouth.webp",
+      "alt": "🫤",
+      "id": 5379701491793681249
+    },
+    {
+      "index": 125,
+      "file": "clown_face.webp",
+      "alt": "🤡",
+      "id": 5379717769719733557
+    },
+    {
+      "index": 126,
+      "file": "shaved_ice.webp",
+      "alt": "🍧",
+      "id": 5377319240938312856
+    },
+    {
+      "index": 127,
+      "file": "face_with_thermometer.webp",
+      "alt": "🤒",
+      "id": 5377774318493129868
+    },
+    {
+      "index": 128,
+      "file": "face_with_rolling_eyes.webp",
+      "alt": "🙄",
+      "id": 5377305780510809095
+    },
+    {
+      "index": 129,
+      "file": "sewing_needle.webp",
+      "alt": "🪡",
+      "id": 5377745190024929923
+    },
+    {
+      "index": 130,
+      "file": "wing_4.webp",
+      "alt": "🪽",
+      "id": 5377504289604263252
+    },
+    {
+      "index": 131,
+      "file": "bat.webp",
+      "alt": "🦇",
+      "id": 5377427611553128348
+    },
+    {
+      "index": 132,
+      "file": "kitchen_knife_2.webp",
+      "alt": "🔪",
+      "id": 5377344795993727772
+    },
+    {
+      "index": 133,
+      "file": "kitchen_knife_3.webp",
+      "alt": "🔪",
+      "id": 5377398375710746940
+    },
+    {
+      "index": 134,
+      "file": "mirror.webp",
+      "alt": "🪞",
+      "id": 5377788960036642168
+    },
+    {
+      "index": 135,
+      "file": "goblin.webp",
+      "alt": "👺",
+      "id": 5377463603379068618
+    },
+    {
+      "index": 136,
+      "file": "rose.webp",
+      "alt": "🌹",
+      "id": 5377569555927294665
+    },
+    {
+      "index": 137,
+      "file": "index_pointing_up.webp",
+      "alt": "☝",
+      "id": 5377527551147136400
+    },
+    {
+      "index": 138,
+      "file": "star.webp",
+      "alt": "⭐",
+      "id": 5379790904422850973
+    },
+    {
+      "index": 139,
+      "file": "star_2.webp",
+      "alt": "⭐",
+      "id": 5377534457454551603
+    },
+    {
+      "index": 140,
+      "file": "face_with_head-bandage.webp",
+      "alt": "🤕",
+      "id": 5377564878707906133
+    },
+    {
+      "index": 141,
+      "file": "star_3.webp",
+      "alt": "⭐",
+      "id": 5377550679546028921
+    },
+    {
+      "index": 142,
+      "file": "spider_web_3.webp",
+      "alt": "🕸",
+      "id": 5377448618238171852
+    },
+    {
+      "index": 143,
+      "file": "seedling.webp",
+      "alt": "🌱",
+      "id": 5377665441072176646
+    },
+    {
+      "index": 144,
+      "file": "star_4.webp",
+      "alt": "⭐",
+      "id": 5379738909548766174
+    },
+    {
+      "index": 145,
+      "file": "guide_dog.webp",
+      "alt": "🦮",
+      "id": 5377478322231990233
+    },
+    {
+      "index": 146,
+      "file": "spider.webp",
+      "alt": "🕷",
+      "id": 5377848973614668101
+    },
+    {
+      "index": 147,
+      "file": "spider_2.webp",
+      "alt": "🕷",
+      "id": 5379940807371414436
+    },
+    {
+      "index": 148,
+      "file": "spider_3.webp",
+      "alt": "🕷",
+      "id": 5379712993716100945
+    },
+    {
+      "index": 149,
+      "file": "spider_4.webp",
+      "alt": "🕷",
+      "id": 5377701200969883081
+    },
+    {
+      "index": 150,
+      "file": "fire_4.webp",
+      "alt": "🔥",
+      "id": 5377452960450108647
+    },
+    {
+      "index": 151,
+      "file": "rose_2.webp",
+      "alt": "🌹",
+      "id": 5377386555960747140
+    },
+    {
+      "index": 152,
+      "file": "guide_dog_2.webp",
+      "alt": "🦮",
+      "id": 5377806062596412470
+    },
+    {
+      "index": 153,
+      "file": "anatomical_heart.webp",
+      "alt": "🫀",
+      "id": 5377444782832376637
+    },
+    {
+      "index": 154,
+      "file": "yin_yang.webp",
+      "alt": "☯",
+      "id": 5377341746566944303
+    },
+    {
+      "index": 155,
+      "file": "globe_with_meridians.webp",
+      "alt": "🌐",
+      "id": 5377547943651861202
+    },
+    {
+      "index": 156,
+      "file": "crystal_ball.webp",
+      "alt": "🔮",
+      "id": 5377644180984061297
+    },
+    {
+      "index": 157,
+      "file": "nazar_amulet_2.webp",
+      "alt": "🧿",
+      "id": 5377617015315914240
+    },
+    {
+      "index": 158,
+      "file": "keycap_7.webp",
+      "alt": "7⃣",
+      "id": 5377559729042120965
+    },
+    {
+      "index": 159,
+      "file": "mouth.webp",
+      "alt": "👄",
+      "id": 5377851730983674840
+    },
+    {
+      "index": 160,
+      "file": "butterfly.webp",
+      "alt": "🦋",
+      "id": 5377659737355608656
+    },
+    {
+      "index": 161,
+      "file": "chains.webp",
+      "alt": "⛓",
+      "id": 5377496356799667703
+    },
+    {
+      "index": 162,
+      "file": "couple_with_heart.webp",
+      "alt": "💑",
+      "id": 5377853006588960533
+    },
+    {
+      "index": 163,
+      "file": "collision.webp",
+      "alt": "💥",
+      "id": 5377379903056405488
+    },
+    {
+      "index": 164,
+      "file": "chains_2.webp",
+      "alt": "⛓",
+      "id": 5377543128993520485
+    },
+    {
+      "index": 165,
+      "file": "radio_button.webp",
+      "alt": "🔘",
+      "id": 5377808811375484820
+    },
+    {
+      "index": 166,
+      "file": "atom_symbol.webp",
+      "alt": "⚛",
+      "id": 5377338697140166290
+    },
+    {
+      "index": 167,
+      "file": "sparkles.webp",
+      "alt": "✨",
+      "id": 5377435127745897735
+    },
+    {
+      "index": 168,
+      "file": "sparkles_2.webp",
+      "alt": "✨",
+      "id": 5377674404668923584
+    }
+  ]
+}

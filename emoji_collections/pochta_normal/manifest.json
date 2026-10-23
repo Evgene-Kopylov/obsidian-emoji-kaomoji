@@ -1,0 +1,67 @@
+{
+  "short_name": "pochta_normal",
+  "title": "Почта (Animated Emoji)",
+  "count": 10,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "japanese_post_office.webp",
+      "alt": "🏣",
+      "id": 5264716824913671598
+    },
+    {
+      "index": 2,
+      "file": "post_office.webp",
+      "alt": "🏤",
+      "id": 5265256642173235585
+    },
+    {
+      "index": 3,
+      "file": "incoming_envelope.webp",
+      "alt": "📨",
+      "id": 5406631276042002796
+    },
+    {
+      "index": 4,
+      "file": "inbox_tray.webp",
+      "alt": "📥",
+      "id": 5433811242135331842
+    },
+    {
+      "index": 5,
+      "file": "outbox_tray.webp",
+      "alt": "📤",
+      "id": 5433614747381538714
+    },
+    {
+      "index": 6,
+      "file": "closed_mailbox_with_lowered_flag.webp",
+      "alt": "📪",
+      "id": 5350310124349053625
+    },
+    {
+      "index": 7,
+      "file": "closed_mailbox_with_raised_flag.webp",
+      "alt": "📫",
+      "id": 5350403531297809491
+    },
+    {
+      "index": 8,
+      "file": "open_mailbox_with_raised_flag.webp",
+      "alt": "📬",
+      "id": 5350421256627838238
+    },
+    {
+      "index": 9,
+      "file": "open_mailbox_with_lowered_flag.webp",
+      "alt": "📭",
+      "id": 5352896944496728039
+    },
+    {
+      "index": 10,
+      "file": "ballot_box_with_ballot.webp",
+      "alt": "🗳",
+      "id": 5359741159566484212
+    }
+  ]
+}

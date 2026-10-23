@@ -1,0 +1,253 @@
+{
+  "short_name": "MarketplacesEmoji",
+  "title": "Подпишись - @MarketplacePost",
+  "count": 41,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "marketplacesemoji_001.webp",
+      "alt": "🏪",
+      "id": 5418260737514546525
+    },
+    {
+      "index": 2,
+      "file": "marketplacesemoji_002.webp",
+      "alt": "🟣",
+      "id": 5418175877550712596
+    },
+    {
+      "index": 3,
+      "file": "marketplacesemoji_003.webp",
+      "alt": "🟣",
+      "id": 5420429773308438389
+    },
+    {
+      "index": 4,
+      "file": "marketplacesemoji_004.webp",
+      "alt": "🟣",
+      "id": 5418088337527284392
+    },
+    {
+      "index": 5,
+      "file": "marketplacesemoji_005.webp",
+      "alt": "🟣",
+      "id": 5418350704194495537
+    },
+    {
+      "index": 6,
+      "file": "marketplacesemoji_006.webp",
+      "alt": "🟣",
+      "id": 5418376482588206260
+    },
+    {
+      "index": 7,
+      "file": "marketplacesemoji_007.webp",
+      "alt": "🔵",
+      "id": 5418114927669815114
+    },
+    {
+      "index": 8,
+      "file": "marketplacesemoji_008.webp",
+      "alt": "🔵",
+      "id": 5417856100055655623
+    },
+    {
+      "index": 9,
+      "file": "marketplacesemoji_009.webp",
+      "alt": "🔵",
+      "id": 5418085193611224749
+    },
+    {
+      "index": 10,
+      "file": "marketplacesemoji_010.webp",
+      "alt": "🟡",
+      "id": 5206279353855404737
+    },
+    {
+      "index": 11,
+      "file": "marketplacesemoji_011.webp",
+      "alt": "🔴",
+      "id": 5418236449474488084
+    },
+    {
+      "index": 12,
+      "file": "marketplacesemoji_012.webp",
+      "alt": "🔴",
+      "id": 5418151615280457571
+    },
+    {
+      "index": 13,
+      "file": "marketplacesemoji_013.webp",
+      "alt": "🟢",
+      "id": 5420569385515361276
+    },
+    {
+      "index": 14,
+      "file": "marketplacesemoji_014.webp",
+      "alt": "🟢",
+      "id": 5418257353080316672
+    },
+    {
+      "index": 15,
+      "file": "marketplacesemoji_015.webp",
+      "alt": "🟢",
+      "id": 5417968018313454856
+    },
+    {
+      "index": 16,
+      "file": "marketplacesemoji_016.webp",
+      "alt": "🟢",
+      "id": 5418147668205511292
+    },
+    {
+      "index": 17,
+      "file": "marketplacesemoji_017.webp",
+      "alt": "🔴",
+      "id": 5420604316484379205
+    },
+    {
+      "index": 18,
+      "file": "marketplacesemoji_018.webp",
+      "alt": "⚫",
+      "id": 5418166119385016963
+    },
+    {
+      "index": 19,
+      "file": "marketplacesemoji_019.webp",
+      "alt": "⚫",
+      "id": 5420468861805798458
+    },
+    {
+      "index": 20,
+      "file": "marketplacesemoji_020.webp",
+      "alt": "⚪",
+      "id": 5420642962600109038
+    },
+    {
+      "index": 21,
+      "file": "marketplacesemoji_021.webp",
+      "alt": "🟠",
+      "id": 5420512103536536538
+    },
+    {
+      "index": 22,
+      "file": "marketplacesemoji_022.webp",
+      "alt": "⚪",
+      "id": 5438242454383895839
+    },
+    {
+      "index": 23,
+      "file": "marketplacesemoji_023.webp",
+      "alt": "⚫",
+      "id": 5440657231026595498
+    },
+    {
+      "index": 24,
+      "file": "marketplacesemoji_024.webp",
+      "alt": "❗",
+      "id": 5447556576296577092
+    },
+    {
+      "index": 25,
+      "file": "marketplacesemoji_025.webp",
+      "alt": "📌",
+      "id": 5447436364456928046
+    },
+    {
+      "index": 26,
+      "file": "marketplacesemoji_026.webp",
+      "alt": "🟣",
+      "id": 5447250362308241102
+    },
+    {
+      "index": 27,
+      "file": "marketplacesemoji_027.webp",
+      "alt": "🔵",
+      "id": 5447268414055785948
+    },
+    {
+      "index": 28,
+      "file": "marketplacesemoji_028.webp",
+      "alt": "🟡",
+      "id": 5449523306245924350
+    },
+    {
+      "index": 29,
+      "file": "marketplacesemoji_029.webp",
+      "alt": "🔴",
+      "id": 5447138547129657084
+    },
+    {
+      "index": 30,
+      "file": "marketplacesemoji_030.webp",
+      "alt": "🟢",
+      "id": 5447401051235822447
+    },
+    {
+      "index": 31,
+      "file": "marketplacesemoji_031.webp",
+      "alt": "✏",
+      "id": 5262532864108408260
+    },
+    {
+      "index": 32,
+      "file": "marketplacesemoji_032.webp",
+      "alt": "🏠",
+      "id": 5238143428461604060
+    },
+    {
+      "index": 33,
+      "file": "marketplacesemoji_033.webp",
+      "alt": "📦",
+      "id": 5238180889166359989
+    },
+    {
+      "index": 34,
+      "file": "marketplacesemoji_034.webp",
+      "alt": "🚛",
+      "id": 5238144472138658547
+    },
+    {
+      "index": 35,
+      "file": "marketplacesemoji_035.webp",
+      "alt": "🟦",
+      "id": 5235739999122501194
+    },
+    {
+      "index": 36,
+      "file": "marketplacesemoji_036.webp",
+      "alt": "🏪",
+      "id": 5420336250395577960
+    },
+    {
+      "index": 37,
+      "file": "marketplacesemoji_037.webp",
+      "alt": "🍹",
+      "id": 5420113814039315025
+    },
+    {
+      "index": 38,
+      "file": "marketplacesemoji_038.webp",
+      "alt": "🟡",
+      "id": 5424593447749171141
+    },
+    {
+      "index": 39,
+      "file": "marketplacesemoji_039.webp",
+      "alt": "🔵",
+      "id": 5424842349693908971
+    },
+    {
+      "index": 40,
+      "file": "marketplacesemoji_040.webp",
+      "alt": "🟡",
+      "id": 5425051905443249488
+    },
+    {
+      "index": 41,
+      "file": "marketplacesemoji_041.webp",
+      "alt": "🔴",
+      "id": 5438422958974452919
+    }
+  ]
+}

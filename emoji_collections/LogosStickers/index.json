@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "short_name": "LogosStickers",
+  "title": "Logo Stickers",
+  "emojis": [
+    { "file": "avengers.webp", "monochrome": "black", "aliases": ["avengers", "мстители", "марвел", "логотип"] },
+    { "file": "black_spikes.webp", "monochrome": "black", "aliases": ["black_spikes", "black spikes", "логотип", "чёрный", "шипы"] },
+    { "file": "blue_hexagon.webp", "aliases": ["blue_hexagon", "blue hexagon", "логотип", "синий", "шестиугольник"] },
+    { "file": "blue_n.webp", "aliases": ["blue_n", "blue n", "логотип", "синий"] },
+    { "file": "chat_bubble.webp", "aliases": ["chat_bubble", "chat bubble", "логотип", "чат", "пузырь"] },
+    { "file": "facebook.webp", "aliases": ["facebook", "фейсбук", "фб", "логотип"] },
+    { "file": "golden_state_warriors.webp", "aliases": ["golden_state_warriors", "golden state warriors", "голден стейт", "воины", "логотип", "золотой", "штат"] },
+    { "file": "google_plus.webp", "aliases": ["google_plus", "google plus", "гугл плюс", "логотип", "плюс"] },
+    { "file": "instagram.webp", "aliases": ["instagram", "инстаграм", "инста", "логотип"] },
+    { "file": "neon_wings.webp", "aliases": ["neon_wings", "neon wings", "логотип", "неон", "крылья"] },
+    { "file": "nike.webp", "aliases": ["nike", "найк", "логотип"] },
+    { "file": "playstation.webp", "monochrome": "black", "aliases": ["playstation", "плейстейшен", "пс", "логотип"] },
+    { "file": "psg.webp", "aliases": ["psg", "псж", "пари сен жермен", "логотип"] },
+    { "file": "red_bird.webp", "aliases": ["red_bird", "red bird", "логотип", "красный", "птица", "птичка"] },
+    { "file": "red_dragon.webp", "aliases": ["red_dragon", "red dragon", "красный дракон", "логотип", "красный", "дракон"] },
+    { "file": "red_emblem.webp", "aliases": ["red_emblem", "red emblem", "логотип", "красный", "эмблема"] },
+    { "file": "serie_a.webp", "aliases": ["serie_a", "serie a", "серия а", "футбол", "логотип"] },
+    { "file": "superman.webp", "monochrome": "black", "aliases": ["superman", "супермен", "логотип"] },
+    { "file": "twitch.webp", "aliases": ["twitch", "твитч", "логотип"] },
+    { "file": "virgin.webp", "aliases": ["virgin", "вирджин", "логотип"] },
+    { "file": "wwe.webp", "monochrome": "black", "aliases": ["wwe", "вве", "реслинг", "логотип"] }
+  ]
+}

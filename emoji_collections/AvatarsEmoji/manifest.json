@@ -1,0 +1,631 @@
+{
+  "short_name": "AvatarsEmoji",
+  "title": "Animal Icons",
+  "count": 104,
+  "emojis": [
+    {
+      "index": 1,
+      "file": "paw_prints.webp",
+      "alt": "🐾",
+      "id": 5323257658654860293
+    },
+    {
+      "index": 2,
+      "file": "paw_prints_2.webp",
+      "alt": "🐾",
+      "id": 5325607607061194560
+    },
+    {
+      "index": 3,
+      "file": "cat_face.webp",
+      "alt": "🐱",
+      "id": 5325695795624682172
+    },
+    {
+      "index": 4,
+      "file": "cat_face_2.webp",
+      "alt": "🐱",
+      "id": 5323537355515112068
+    },
+    {
+      "index": 5,
+      "file": "bear.webp",
+      "alt": "🐻",
+      "id": 5323792532407068941
+    },
+    {
+      "index": 6,
+      "file": "panda.webp",
+      "alt": "🐼",
+      "id": 5323543596102592063
+    },
+    {
+      "index": 7,
+      "file": "polar_bear.webp",
+      "alt": "🐻‍❄",
+      "id": 5325566916541031670
+    },
+    {
+      "index": 8,
+      "file": "wolf.webp",
+      "alt": "🐺",
+      "id": 5323559637805443196
+    },
+    {
+      "index": 9,
+      "file": "paw_prints_3.webp",
+      "alt": "🐾",
+      "id": 5326043924198859986
+    },
+    {
+      "index": 10,
+      "file": "paw_prints_4.webp",
+      "alt": "🐾",
+      "id": 5323411087771577563
+    },
+    {
+      "index": 11,
+      "file": "fox.webp",
+      "alt": "🦊",
+      "id": 5323262731011237325
+    },
+    {
+      "index": 12,
+      "file": "tiger.webp",
+      "alt": "🐅",
+      "id": 5323650270205324237
+    },
+    {
+      "index": 13,
+      "file": "lion.webp",
+      "alt": "🦁",
+      "id": 5323811121025524945
+    },
+    {
+      "index": 14,
+      "file": "paw_prints_5.webp",
+      "alt": "🐾",
+      "id": 5323306977764319881
+    },
+    {
+      "index": 15,
+      "file": "paw_prints_6.webp",
+      "alt": "🐾",
+      "id": 5327896111665391991
+    },
+    {
+      "index": 16,
+      "file": "paw_prints_7.webp",
+      "alt": "🐾",
+      "id": 5323805679301962013
+    },
+    {
+      "index": 17,
+      "file": "boar.webp",
+      "alt": "🐗",
+      "id": 5325927801168077893
+    },
+    {
+      "index": 18,
+      "file": "paw_prints_8.webp",
+      "alt": "🐾",
+      "id": 5325620689531577976
+    },
+    {
+      "index": 19,
+      "file": "kangaroo.webp",
+      "alt": "🦘",
+      "id": 5326030785893902215
+    },
+    {
+      "index": 20,
+      "file": "hamster.webp",
+      "alt": "🐹",
+      "id": 5323334946591352784
+    },
+    {
+      "index": 21,
+      "file": "paw_prints_9.webp",
+      "alt": "🐾",
+      "id": 5325656629817909870
+    },
+    {
+      "index": 22,
+      "file": "paw_prints_10.webp",
+      "alt": "🐾",
+      "id": 5325559348808655531
+    },
+    {
+      "index": 23,
+      "file": "sloth.webp",
+      "alt": "🦥",
+      "id": 5323778655367734981
+    },
+    {
+      "index": 24,
+      "file": "otter.webp",
+      "alt": "🦦",
+      "id": 5327931716944274920
+    },
+    {
+      "index": 25,
+      "file": "paw_prints_11.webp",
+      "alt": "🐾",
+      "id": 5327923616635955703
+    },
+    {
+      "index": 26,
+      "file": "rabbit_face.webp",
+      "alt": "🐰",
+      "id": 5327758359179306134
+    },
+    {
+      "index": 27,
+      "file": "rabbit.webp",
+      "alt": "🐇",
+      "id": 5328223800490205243
+    },
+    {
+      "index": 28,
+      "file": "gorilla.webp",
+      "alt": "🦍",
+      "id": 5323777620280616440
+    },
+    {
+      "index": 29,
+      "file": "monkey_face.webp",
+      "alt": "🐵",
+      "id": 5323773875069135560
+    },
+    {
+      "index": 30,
+      "file": "raccoon.webp",
+      "alt": "🦝",
+      "id": 5323537737767199443
+    },
+    {
+      "index": 31,
+      "file": "mammoth.webp",
+      "alt": "🦣",
+      "id": 5323634121128294149
+    },
+    {
+      "index": 32,
+      "file": "cow.webp",
+      "alt": "🐄",
+      "id": 5327908330847348989
+    },
+    {
+      "index": 33,
+      "file": "rhinoceros.webp",
+      "alt": "🦏",
+      "id": 5323494839633849128
+    },
+    {
+      "index": 34,
+      "file": "deer.webp",
+      "alt": "🦌",
+      "id": 5327942372758136909
+    },
+    {
+      "index": 35,
+      "file": "deer_2.webp",
+      "alt": "🦌",
+      "id": 5325789975667550265
+    },
+    {
+      "index": 36,
+      "file": "paw_prints_12.webp",
+      "alt": "🐾",
+      "id": 5325867366683256847
+    },
+    {
+      "index": 37,
+      "file": "goat.webp",
+      "alt": "🐐",
+      "id": 5323649282362845218
+    },
+    {
+      "index": 38,
+      "file": "paw_prints_13.webp",
+      "alt": "🐾",
+      "id": 5325527462971451590
+    },
+    {
+      "index": 39,
+      "file": "paw_prints_14.webp",
+      "alt": "🐾",
+      "id": 5325681330174830642
+    },
+    {
+      "index": 40,
+      "file": "giraffe.webp",
+      "alt": "🦒",
+      "id": 5323676181743020200
+    },
+    {
+      "index": 41,
+      "file": "paw_prints_15.webp",
+      "alt": "🐾",
+      "id": 5327934079176288068
+    },
+    {
+      "index": 42,
+      "file": "ram.webp",
+      "alt": "🐏",
+      "id": 5325946175038170849
+    },
+    {
+      "index": 43,
+      "file": "ewe.webp",
+      "alt": "🐑",
+      "id": 5323457026741773822
+    },
+    {
+      "index": 44,
+      "file": "horse_face.webp",
+      "alt": "🐴",
+      "id": 5323549291229226179
+    },
+    {
+      "index": 45,
+      "file": "unicorn.webp",
+      "alt": "🦄",
+      "id": 5323759555648170266
+    },
+    {
+      "index": 46,
+      "file": "horse_face_2.webp",
+      "alt": "🐴",
+      "id": 5325647975458809093
+    },
+    {
+      "index": 47,
+      "file": "paw_prints_16.webp",
+      "alt": "🐾",
+      "id": 5323333108345351143
+    },
+    {
+      "index": 48,
+      "file": "zebra.webp",
+      "alt": "🦓",
+      "id": 5323724663333860054
+    },
+    {
+      "index": 49,
+      "file": "two-hump_camel.webp",
+      "alt": "🐫",
+      "id": 5323448003015486532
+    },
+    {
+      "index": 50,
+      "file": "chipmunk.webp",
+      "alt": "🐿",
+      "id": 5325661152418473522
+    },
+    {
+      "index": 51,
+      "file": "paw_prints_17.webp",
+      "alt": "🐾",
+      "id": 5323683418762915643
+    },
+    {
+      "index": 52,
+      "file": "rat.webp",
+      "alt": "🐀",
+      "id": 5323408527971067920
+    },
+    {
+      "index": 53,
+      "file": "hedgehog.webp",
+      "alt": "🦔",
+      "id": 5323308236189738087
+    },
+    {
+      "index": 54,
+      "file": "snake.webp",
+      "alt": "🐍",
+      "id": 5323399126287656792
+    },
+    {
+      "index": 55,
+      "file": "snake_2.webp",
+      "alt": "🐍",
+      "id": 5325905579007289307
+    },
+    {
+      "index": 56,
+      "file": "snail.webp",
+      "alt": "🐌",
+      "id": 5325629910826362668
+    },
+    {
+      "index": 57,
+      "file": "honeybee.webp",
+      "alt": "🐝",
+      "id": 5323538545221052508
+    },
+    {
+      "index": 58,
+      "file": "fly.webp",
+      "alt": "🪰",
+      "id": 5325506829948559912
+    },
+    {
+      "index": 59,
+      "file": "mosquito.webp",
+      "alt": "🦟",
+      "id": 5323610503103130023
+    },
+    {
+      "index": 60,
+      "file": "scorpion.webp",
+      "alt": "🦂",
+      "id": 5323701212812419833
+    },
+    {
+      "index": 61,
+      "file": "lady_beetle.webp",
+      "alt": "🐞",
+      "id": 5326000742597666016
+    },
+    {
+      "index": 62,
+      "file": "ant.webp",
+      "alt": "🐜",
+      "id": 5323402875794105529
+    },
+    {
+      "index": 63,
+      "file": "cockroach.webp",
+      "alt": "🪳",
+      "id": 5326020185914613984
+    },
+    {
+      "index": 64,
+      "file": "beetle.webp",
+      "alt": "🪲",
+      "id": 5325654469449362525
+    },
+    {
+      "index": 65,
+      "file": "paw_prints_18.webp",
+      "alt": "🐾",
+      "id": 5323434323544648820
+    },
+    {
+      "index": 66,
+      "file": "paw_prints_19.webp",
+      "alt": "🐾",
+      "id": 5325530138736075051
+    },
+    {
+      "index": 67,
+      "file": "lizard.webp",
+      "alt": "🦎",
+      "id": 5323366209658300403
+    },
+    {
+      "index": 68,
+      "file": "butterfly.webp",
+      "alt": "🦋",
+      "id": 5323788821555324967
+    },
+    {
+      "index": 69,
+      "file": "bat.webp",
+      "alt": "🦇",
+      "id": 5328303562327861508
+    },
+    {
+      "index": 70,
+      "file": "owl.webp",
+      "alt": "🦉",
+      "id": 5325950517250107377
+    },
+    {
+      "index": 71,
+      "file": "eagle.webp",
+      "alt": "🦅",
+      "id": 5325979001473213062
+    },
+    {
+      "index": 72,
+      "file": "eagle_2.webp",
+      "alt": "🦅",
+      "id": 5325992406066143882
+    },
+    {
+      "index": 73,
+      "file": "eagle_3.webp",
+      "alt": "🦅",
+      "id": 5325794425253667581
+    },
+    {
+      "index": 74,
+      "file": "feather.webp",
+      "alt": "🪶",
+      "id": 5325915487496842326
+    },
+    {
+      "index": 75,
+      "file": "feather_2.webp",
+      "alt": "🪶",
+      "id": 5323368958437369835
+    },
+    {
+      "index": 76,
+      "file": "paw_prints_20.webp",
+      "alt": "🐾",
+      "id": 5325754795590426980
+    },
+    {
+      "index": 77,
+      "file": "bird.webp",
+      "alt": "🐦",
+      "id": 5325892208774095920
+    },
+    {
+      "index": 78,
+      "file": "feather_3.webp",
+      "alt": "🪶",
+      "id": 5323310482457635519
+    },
+    {
+      "index": 79,
+      "file": "rooster.webp",
+      "alt": "🐓",
+      "id": 5325593626942644207
+    },
+    {
+      "index": 80,
+      "file": "rooster_2.webp",
+      "alt": "🐓",
+      "id": 5323743020024080079
+    },
+    {
+      "index": 81,
+      "file": "turkey.webp",
+      "alt": "🦃",
+      "id": 5325998599408985179
+    },
+    {
+      "index": 82,
+      "file": "peacock.webp",
+      "alt": "🦚",
+      "id": 5323528898724504986
+    },
+    {
+      "index": 83,
+      "file": "swan.webp",
+      "alt": "🦢",
+      "id": 5323316568426292842
+    },
+    {
+      "index": 84,
+      "file": "duck.webp",
+      "alt": "🦆",
+      "id": 5323299762219264513
+    },
+    {
+      "index": 85,
+      "file": "duck_2.webp",
+      "alt": "🦆",
+      "id": 5325911037910721888
+    },
+    {
+      "index": 86,
+      "file": "flamingo.webp",
+      "alt": "🦩",
+      "id": 5326010243065323575
+    },
+    {
+      "index": 87,
+      "file": "paw_prints_21.webp",
+      "alt": "🐾",
+      "id": 5323578376747756322
+    },
+    {
+      "index": 88,
+      "file": "feather_4.webp",
+      "alt": "🪶",
+      "id": 5323376534759680984
+    },
+    {
+      "index": 89,
+      "file": "paw_prints_22.webp",
+      "alt": "🐾",
+      "id": 5323696329434605646
+    },
+    {
+      "index": 90,
+      "file": "turtle.webp",
+      "alt": "🐢",
+      "id": 5323325987289573333
+    },
+    {
+      "index": 91,
+      "file": "penguin.webp",
+      "alt": "🐧",
+      "id": 5323366978457445319
+    },
+    {
+      "index": 92,
+      "file": "seal.webp",
+      "alt": "🦭",
+      "id": 5325626225744421974
+    },
+    {
+      "index": 93,
+      "file": "crocodile.webp",
+      "alt": "🐊",
+      "id": 5323735495241377106
+    },
+    {
+      "index": 94,
+      "file": "frog.webp",
+      "alt": "🐸",
+      "id": 5325812571490494074
+    },
+    {
+      "index": 95,
+      "file": "frog_2.webp",
+      "alt": "🐸",
+      "id": 5326048545583669919
+    },
+    {
+      "index": 96,
+      "file": "squid.webp",
+      "alt": "🦑",
+      "id": 5325609002925563872
+    },
+    {
+      "index": 97,
+      "file": "crab.webp",
+      "alt": "🦀",
+      "id": 5326001897943867853
+    },
+    {
+      "index": 98,
+      "file": "whale.webp",
+      "alt": "🐋",
+      "id": 5323401020368234707
+    },
+    {
+      "index": 99,
+      "file": "dolphin.webp",
+      "alt": "🐬",
+      "id": 5323492000660465879
+    },
+    {
+      "index": 100,
+      "file": "fish.webp",
+      "alt": "🐟",
+      "id": 5325821071230771820
+    },
+    {
+      "index": 101,
+      "file": "tropical_fish.webp",
+      "alt": "🐠",
+      "id": 5323748405913070027
+    },
+    {
+      "index": 102,
+      "file": "shark.webp",
+      "alt": "🦈",
+      "id": 5323732420044793077
+    },
+    {
+      "index": 103,
+      "file": "paw_prints_23.webp",
+      "alt": "🐾",
+      "id": 5325857123186255811
+    },
+    {
+      "index": 104,
+      "file": "dragon_face.webp",
+      "alt": "🐲",
+      "id": 5327820296902682497
+    }
+  ]
+}
