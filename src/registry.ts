@@ -95,41 +95,42 @@ async function loadCustomEntries(app: App, folder: string): Promise<CustomEmojiE
 	const images = new Set(files.filter((path) => IMAGE_EXTENSIONS.has(extensionOf(path).toLowerCase())));
 	const indexFiles = files.filter((path) => baseName(path) === EMOJI_INDEX_FILE).sort();
 	const indexedDirs = new Set<string>();
+	const usedSlugs = new Set<string>();
 	const entries: CustomEmojiEntry[] = [];
 
 	for (const indexPath of indexFiles) {
 		const dir = dirName(indexPath);
 		indexedDirs.add(dir);
 
-		try {
-			const data = JSON.parse(await adapter.read(indexPath)) as EmojiIndexFile;
-			const indexEntries: EmojiIndexEntry[] = Array.isArray(data.emojis) ? data.emojis : [];
-			const collectionTone = parseTone(data.monochrome);
-			const collectionSlug = slugify(data.short_name || baseName(dir));
+		const data = JSON.parse(await adapter.read(indexPath)) as EmojiIndexFile;
+		const indexEntries: EmojiIndexEntry[] = Array.isArray(data.emojis) ? data.emojis : [];
+		const collectionTone = parseTone(data.monochrome);
+		const collectionSlug = slugify(data.short_name || baseName(dir));
 
-			for (const entry of indexEntries) {
-				if (!entry || typeof entry.file !== "string") continue;
+		if (usedSlugs.has(collectionSlug)) {
+			throw new Error(`Custom emojis: одинаковый слаг коллекции «${collectionSlug}» — коллекция ${dir}`);
+		}
+		usedSlugs.add(collectionSlug);
 
-				const path = normalizePath(dir ? `${dir}/${entry.file}` : entry.file);
-				if (!images.has(path)) {
-					console.warn(`Custom emojis: индекс ссылается на отсутствующий файл ${path}`);
-					continue;
-				}
+		for (const entry of indexEntries) {
+			if (!entry || typeof entry.file !== "string") continue;
 
-				entries.push({
-					kind: "custom",
-					path,
-					src: adapter.getResourcePath(path),
-					animated: entry.animated === true,
-					displayName: baseName(path).replace(/\.[^.]+$/, ""),
-					aliases: normalizeAliases(entry.aliases),
-					collection: data.title || data.short_name || baseName(dir),
-					collectionSlug,
-					monochrome: resolveTone(entry.monochrome, collectionTone),
-				});
+			const path = normalizePath(dir ? `${dir}/${entry.file}` : entry.file);
+			if (!images.has(path)) {
+				throw new Error(`Custom emojis: индекс ссылается на отсутствующий файл ${path}`);
 			}
-		} catch (error) {
-			console.warn(`Custom emojis: не удалось прочитать индекс ${indexPath}`, error);
+
+			entries.push({
+				kind: "custom",
+				path,
+				src: adapter.getResourcePath(path),
+				animated: entry.animated === true,
+				displayName: baseName(path).replace(/\.[^.]+$/, ""),
+				aliases: normalizeAliases(entry.aliases),
+				collection: data.title || data.short_name || baseName(dir),
+				collectionSlug,
+				monochrome: resolveTone(entry.monochrome, collectionTone),
+			});
 		}
 	}
 
@@ -155,16 +156,8 @@ export async function loadRegistry(app: App, folderPath: string): Promise<EmojiR
 	const folder = normalizePath(folderPath);
 	const customEntries = await loadCustomEntries(app, folder);
 
-	const { entries: uniqueCustom, collisions } = disambiguateShortcodes(customEntries);
+	const uniqueCustom = disambiguateShortcodes(customEntries);
 	const customByShortcode = new Map(uniqueCustom.map((entry) => [entry.displayName, entry]));
-
-	if (collisions.length > 0) {
-		const preview = collisions.slice(0, 10).join(", ");
-		const tail = collisions.length > 10 ? `, … всего ${collisions.length}` : "";
-		console.warn(
-			`Custom emojis: одинаковый shortcode в коллекциях — добавлен префикс коллекции: ${preview}${tail}`,
-		);
-	}
 
 	const entries: EmojiEntry[] = [...buildStandardEntries(), ...uniqueCustom];
 	return { entries, customByShortcode };

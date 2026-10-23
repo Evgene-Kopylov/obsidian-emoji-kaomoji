@@ -24,43 +24,53 @@ describe("slugify", () => {
 });
 
 describe("disambiguateShortcodes", () => {
-	it("оставляет первый basename каноническим, остальные получают префикс коллекции", () => {
-		const { entries, collisions } = disambiguateShortcodes([
-			entry("cat_face", "animalicons"),
-			entry("cat_face", "darkvibeemoji"),
-			entry("cat_face", "movieicons"),
-		]);
-
-		expect(entries.map((e) => e.displayName)).toEqual([
-			"cat_face",
-			"darkvibeemoji_cat_face",
-			"movieicons_cat_face",
-		]);
-		expect(collisions).toEqual(["cat_face", "cat_face"]);
-	});
-
-	it("уникальные basename не трогает", () => {
-		const { entries, collisions } = disambiguateShortcodes([
+	it("префиксует каждую запись слагом коллекции", () => {
+		const entries = disambiguateShortcodes([
 			entry("cat_face", "animalicons"),
 			entry("dog_face", "animalicons"),
 		]);
 
-		expect(entries.map((e) => e.displayName)).toEqual(["cat_face", "dog_face"]);
-		expect(collisions).toEqual([]);
+		expect(entries.map((e) => e.displayName)).toEqual([
+			"animalicons_cat_face",
+			"animalicons_dog_face",
+		]);
 	});
 
-	it("добавляет счётчик, если префикс тоже занят", () => {
-		const { entries } = disambiguateShortcodes([
+	it("разные коллекции с одинаковым basename получают разные shortcode", () => {
+		const entries = disambiguateShortcodes([
 			entry("cat_face", "animalicons"),
 			entry("cat_face", "darkvibeemoji"),
-			entry("cat_face", "darkvibeemoji"), // тот же слаг второй раз
 		]);
 
 		expect(entries.map((e) => e.displayName)).toEqual([
-			"cat_face",
+			"animalicons_cat_face",
 			"darkvibeemoji_cat_face",
-			"darkvibeemoji_cat_face_2",
 		]);
+	});
+
+	it("не зависит от порядка коллекций", () => {
+		const bySlug = (list: CustomEmojiEntry[]) =>
+			Object.fromEntries(list.map((e) => [e.collectionSlug, e.displayName]));
+
+		const forward = disambiguateShortcodes([
+			entry("cat_face", "animalicons"),
+			entry("cat_face", "darkvibeemoji"),
+		]);
+		const reversed = disambiguateShortcodes([
+			entry("cat_face", "darkvibeemoji"),
+			entry("cat_face", "animalicons"),
+		]);
+
+		expect(bySlug(forward)).toEqual(bySlug(reversed));
+	});
+
+	it("бросает ошибку при одинаковом слаге", () => {
+		expect(() =>
+			disambiguateShortcodes([
+				entry("cat_face", "animalicons"),
+				entry("cat_face", "animalicons"),
+			]),
+		).toThrow(/animalicons_cat_face/);
 	});
 
 	it("результат уникален для всех записей", () => {
@@ -72,8 +82,7 @@ describe("disambiguateShortcodes", () => {
 			entry("bat", "e"),
 			entry("bat", "f"),
 		];
-		const { entries } = disambiguateShortcodes(input);
-		const names = entries.map((e) => e.displayName);
+		const names = disambiguateShortcodes(input).map((e) => e.displayName);
 		expect(new Set(names).size).toBe(names.length);
 	});
 });

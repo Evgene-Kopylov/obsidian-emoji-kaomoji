@@ -132,7 +132,15 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	}
 
 	async refreshEmojiRegistry(): Promise<void> {
-		this.registry = await loadRegistry(this.app, this.settings.folderPath);
+		try {
+			this.registry = await loadRegistry(this.app, this.settings.folderPath);
+		} catch (error) {
+			const message = error instanceof Error ? error.message : String(error);
+			new Notice(message);
+			console.error(error);
+			return;
+		}
+
 		await this.buildStills();
 
 		if (this.registry.customByShortcode.size === 0) {

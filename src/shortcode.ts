@@ -9,37 +9,27 @@ export function slugify(value: string): string {
 }
 
 /**
- * Гарантирует уникальность shortcode среди кастомных эмодзи.
+ * Каждый кастомный эмодзи получает shortcode с префиксом коллекции
+ * (`animalicons_cat_face`). Имя не зависит от порядка и набора коллекций.
  *
- * Первый basename остаётся каноническим; при коллизии к следующему добавляется
- * префикс коллекции (`slug_basename`), а при повторной коллизии — счётчик.
- * Возвращает записи с уникальными `displayName` и список оригинальных коллизий.
+ * Дубликат shortcode — ошибка данных: бросаем исключение, плагин не должен
+ * молча продолжать работу.
  */
-export function disambiguateShortcodes(entries: CustomEmojiEntry[]): {
-	entries: CustomEmojiEntry[];
-	collisions: string[];
-} {
+export function disambiguateShortcodes(entries: CustomEmojiEntry[]): CustomEmojiEntry[] {
 	const seen = new Map<string, CustomEmojiEntry>();
-	const collisions: string[] = [];
+	const result: CustomEmojiEntry[] = [];
 
 	for (const entry of entries) {
-		const original = entry.displayName;
-		let shortcode = original;
+		const shortcode = `${entry.collectionSlug}_${entry.displayName}`;
 
 		if (seen.has(shortcode)) {
-			collisions.push(original);
-			shortcode = `${entry.collectionSlug}_${original}`;
-
-			let suffix = 2;
-			while (seen.has(shortcode)) {
-				shortcode = `${entry.collectionSlug}_${original}_${suffix}`;
-				suffix += 1;
-			}
+			throw new Error(`Custom emojis: дублирующийся shortcode «${shortcode}» в индексе`);
 		}
 
 		entry.displayName = shortcode;
 		seen.set(shortcode, entry);
+		result.push(entry);
 	}
 
-	return { entries, collisions };
+	return result;
 }
