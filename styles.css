@@ -58,8 +58,8 @@
 	grid-template-columns: repeat(8, 32px);
 	gap: 2px;
 	padding: 6px;
+	flex: 1 1 auto;
 	min-height: 0;
-	max-height: 100%;
 	overflow-y: auto;
 }
 
@@ -88,6 +88,21 @@
 .ces-emoji-char {
 	font-size: 22px;
 	line-height: 1;
+}
+
+/* Текстовый код выделенного эмодзи под сеткой подсказок. */
+.ces-suggest-status {
+	flex: 0 0 auto;
+	padding: 6px 10px;
+	font-size: 14px;
+	line-height: 1.4;
+	color: var(--text-muted);
+	border-top: 1px solid var(--background-modifier-border);
+	text-align: left;
+	user-select: text;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
 }
 
 /* Окно выбора: только эмодзи, 8 в ряд */

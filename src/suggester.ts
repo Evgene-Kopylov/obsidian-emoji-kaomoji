@@ -31,6 +31,7 @@ interface NativeSuggest {
 export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 	private entries: EmojiSuggestion[] = [];
 	private listEl: HTMLElement | null = null;
+	private statusEl: HTMLElement | null = null;
 	private gridKeysRegistered = false;
 
 	constructor(private readonly host: EmojiHost) {
@@ -84,6 +85,7 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 			...match.entry,
 			matchedAlias: match.alias,
 		}));
+		this.updateStatus(this.entries[0]);
 		return this.entries;
 	}
 
@@ -96,6 +98,7 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 			if (!list) return;
 			this.listEl = list;
 			list.addClass("ces-suggest-grid");
+			this.attachStatus();
 		};
 		attachList();
 		if (!this.listEl) queueMicrotask(attachList);
@@ -115,6 +118,8 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		} else {
 			el.createSpan({ cls: "ces-emoji-char", text: emoji.char });
 		}
+
+		el.addEventListener("mouseenter", () => this.updateStatus(emoji));
 	}
 
 	/**
@@ -159,6 +164,21 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		if (total === 0) return;
 		const next = moveGridIndex(this.selectedIndex, direction, total, EMOJI_GRID_COLUMNS);
 		this.nativeSuggest?.setSelectedItem(next, event);
+		this.updateStatus(this.entries[next]);
+	}
+
+	/** Строка под сеткой с текстовым кодом выделенного эмодзи. */
+	private attachStatus(): void {
+		const container = this.listEl?.parentElement;
+		if (!container) return;
+		if (this.statusEl?.parentElement === container) return;
+		this.statusEl = container.createDiv({ cls: "ces-suggest-status" });
+		this.updateStatus(this.entries[0]);
+	}
+
+	private updateStatus(entry: EmojiSuggestion | undefined): void {
+		if (!this.statusEl) return;
+		this.statusEl.setText(entry ? `:${entry.displayName}:` : "");
 	}
 
 	override selectSuggestion(emoji: EmojiSuggestion, _evt: MouseEvent | KeyboardEvent): void {
