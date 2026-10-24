@@ -1,5 +1,6 @@
 import { normalizePath, type App } from "obsidian";
 import standardData from "./data/standard-emoji.json";
+import textSymbols from "./data/text-symbols.json";
 import { EMOJI_INDEX_FILE, IMAGE_EXTENSIONS, STANDARD_COLLECTION } from "./constants";
 import { disambiguateShortcodes, slugify } from "./shortcode";
 import type {
@@ -16,6 +17,13 @@ interface StandardIndexFile {
 	emojis: Array<{ emoji: string; name: string; aliases: string[] }>;
 }
 
+interface TextSymbolsFile {
+	collections: Array<{
+		title: string;
+		symbols: Array<{ char: string; name: string; aliases: string[] }>;
+	}>;
+}
+
 function buildStandardEntries(): StandardEmojiEntry[] {
 	return (standardData as StandardIndexFile).emojis.map((entry) => ({
 		kind: "standard",
@@ -24,6 +32,23 @@ function buildStandardEntries(): StandardEmojiEntry[] {
 		aliases: entry.aliases,
 		collection: STANDARD_COLLECTION,
 	}));
+}
+
+/** Текстовые символы — вторая стандартная библиотека, по коллекциям. */
+function buildTextSymbolEntries(): StandardEmojiEntry[] {
+	const result: StandardEmojiEntry[] = [];
+	for (const collection of (textSymbols as TextSymbolsFile).collections) {
+		for (const symbol of collection.symbols) {
+			result.push({
+				kind: "standard",
+				char: symbol.char,
+				displayName: symbol.name,
+				aliases: symbol.aliases,
+				collection: collection.title,
+			});
+		}
+	}
+	return result;
 }
 
 function normalizeAliases(value: unknown): string[] {
@@ -159,6 +184,6 @@ export async function loadRegistry(app: App, folderPath: string): Promise<EmojiR
 	const uniqueCustom = disambiguateShortcodes(customEntries);
 	const customByShortcode = new Map(uniqueCustom.map((entry) => [entry.displayName, entry]));
 
-	const entries: EmojiEntry[] = [...buildStandardEntries(), ...uniqueCustom];
+	const entries: EmojiEntry[] = [...buildStandardEntries(), ...buildTextSymbolEntries(), ...uniqueCustom];
 	return { entries, customByShortcode };
 }

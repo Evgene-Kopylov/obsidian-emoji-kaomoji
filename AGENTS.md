@@ -71,6 +71,16 @@ npm run build:standard
 
 Дополнительные алиасы дописываются прямо в `src/data/standard-emoji.json`: найти запись по `name` (shortcode) или `emoji` (символ) и добавить строки в `aliases`, затем `npm run build`. `npm run build:standard` пересоздаёт файл из emojibase-data и сбросит ручные алиасы.
 
+## Индекс текстовых символов
+
+`src/data/text-symbols.json` — вторая стандартная библиотека: текстовые символы Unicode, разбитые на коллекции (стрелки, математика, геометрия и т.п.). Вставляются как обычный текст. Символы, которые уже есть в стандартных эмодзи (включая emoji-варианты с U+FE0F), пропускаются.
+
+```sh
+python3 tools/build_text_symbols.py
+```
+
+Русские алиасы — в таблице `RUSSIAN` внутри скрипта, остальные берутся из имени Unicode.
+
 ## Архитектура
 
 - `src/main.ts` — класс плагина: жизненный цикл, реестр, Reading mode, команды.
@@ -84,6 +94,7 @@ npm run build:standard
 - `src/settings.ts` — вкладка настроек.
 - `src/types.ts`, `src/constants.ts` — общие типы и константы.
 - `src/data/standard-emoji.json` — локальный индекс стандартных эмодзи.
+- `src/data/text-symbols.json` — текстовые символы Unicode по коллекциям.
 - `main.js` — артефакт сборки (esbuild), его загружает Obsidian; в git не хранится — собирается `npm run build`.
 - `esbuild.config.mjs`, `tsconfig.json`, `package.json` — сборка и зависимости.
 - `styles.css` — стили эмодзи, подсказок и пикера.
@@ -91,6 +102,7 @@ npm run build:standard
 - `tools/tg_emoji.py` — скачивание кастомных эмодзи из Telegram и конвертация в локальные форматы (`.tgs`/`.webm` → анимированный WebP). Поддерживает прокси через `--proxy` или `TG_PROXY=socks5://host:port` (нужен `python-socks`).
 - `tools/build_indexes.py` — сборка `index.json` коллекций: алиасы, категорийные алиасы (`COLLECTION_ALIASES`), русские названия, переименование, признак анимации.
 - `tools/build_standard_index.mjs` — сборка стандартного индекса из `emojibase-data`.
+- `tools/build_text_symbols.py` — сборка текстовых символов из Unicode-блоков.
 - `.tmp/` — игнорируется git: venv, черновые выборки, превью.
 
 ### Ключевые правила
