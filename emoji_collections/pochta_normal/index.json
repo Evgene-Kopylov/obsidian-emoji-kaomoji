@@ -3,15 +3,15 @@
   "short_name": "pochta_normal",
   "title": "Почта России",
   "emojis": [
-    { "file": "ballot_box_with_ballot.webp", "animated": true, "aliases": ["ballot_box_with_ballot", "ballot box with ballot", "урна для голосования", "бюллетень", "выборы", "ящик"] },
-    { "file": "closed_mailbox_with_lowered_flag.webp", "animated": true, "aliases": ["closed_mailbox_with_lowered_flag", "closed mailbox with lowered flag", "почтовый ящик", "закрытый ящик", "закрытый", "опущенный", "флаг"] },
-    { "file": "closed_mailbox_with_raised_flag.webp", "animated": true, "aliases": ["closed_mailbox_with_raised_flag", "closed mailbox with raised flag", "почтовый ящик", "письмо", "закрытый", "поднятый", "флаг"] },
-    { "file": "inbox_tray.webp", "animated": true, "aliases": ["inbox_tray", "inbox tray", "входящие", "лоток"] },
-    { "file": "incoming_envelope.webp", "animated": true, "aliases": ["incoming_envelope", "incoming envelope", "входящее письмо", "письмо", "входящее"] },
-    { "file": "japanese_post_office.webp", "animated": true, "aliases": ["japanese_post_office", "japanese post office", "почта россии", "почтовое отделение", "почта", "японский", "отделение"] },
-    { "file": "open_mailbox_with_lowered_flag.webp", "animated": true, "aliases": ["open_mailbox_with_lowered_flag", "open mailbox with lowered flag", "открытый ящик", "почтовый ящик", "открытый", "опущенный", "флаг"] },
-    { "file": "open_mailbox_with_raised_flag.webp", "animated": true, "aliases": ["open_mailbox_with_raised_flag", "open mailbox with raised flag", "открытый ящик", "почта", "открытый", "почтовый ящик", "поднятый", "флаг"] },
-    { "file": "outbox_tray.webp", "animated": true, "aliases": ["outbox_tray", "outbox tray", "исходящие", "лоток"] },
-    { "file": "post_office.webp", "animated": true, "aliases": ["post_office", "post office", "почта россии", "почтовое отделение", "почта", "отделение"] }
+    { "file": "ballot_box_with_ballot.webp", "animated": true, "aliases": ["ballot_box_with_ballot", "ballot box with ballot", "урна для голосования", "бюллетень", "выборы", "почта", "россия", "почта россии", "ящик"] },
+    { "file": "closed_mailbox_with_lowered_flag.webp", "animated": true, "aliases": ["closed_mailbox_with_lowered_flag", "closed mailbox with lowered flag", "почтовый ящик", "закрытый ящик", "почта", "россия", "почта россии", "закрытый", "опущенный", "флаг"] },
+    { "file": "closed_mailbox_with_raised_flag.webp", "animated": true, "aliases": ["closed_mailbox_with_raised_flag", "closed mailbox with raised flag", "почтовый ящик", "письмо", "почта", "россия", "почта россии", "закрытый", "поднятый", "флаг"] },
+    { "file": "inbox_tray.webp", "animated": true, "aliases": ["inbox_tray", "inbox tray", "входящие", "лоток", "почта", "россия", "почта россии"] },
+    { "file": "incoming_envelope.webp", "animated": true, "aliases": ["incoming_envelope", "incoming envelope", "входящее письмо", "письмо", "почта", "россия", "почта россии", "входящее"] },
+    { "file": "japanese_post_office.webp", "animated": true, "aliases": ["japanese_post_office", "japanese post office", "почта россии", "почтовое отделение", "почта", "россия", "японский", "отделение"] },
+    { "file": "open_mailbox_with_lowered_flag.webp", "animated": true, "aliases": ["open_mailbox_with_lowered_flag", "open mailbox with lowered flag", "открытый ящик", "почтовый ящик", "почта", "россия", "почта россии", "открытый", "опущенный", "флаг"] },
+    { "file": "open_mailbox_with_raised_flag.webp", "animated": true, "aliases": ["open_mailbox_with_raised_flag", "open mailbox with raised flag", "открытый ящик", "почта", "россия", "почта россии", "открытый", "почтовый ящик", "поднятый", "флаг"] },
+    { "file": "outbox_tray.webp", "animated": true, "aliases": ["outbox_tray", "outbox tray", "исходящие", "лоток", "почта", "россия", "почта россии"] },
+    { "file": "post_office.webp", "animated": true, "aliases": ["post_office", "post office", "почта россии", "почтовое отделение", "почта", "россия", "отделение"] }
   ]
 }

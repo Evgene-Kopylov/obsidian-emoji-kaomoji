@@ -3,12 +3,12 @@
   "short_name": "MarketplaceEmoji",
   "title": "Marketplace",
   "emojis": [
-    { "file": "fire_extinguisher.webp", "aliases": ["fire_extinguisher", "fire extinguisher", "огнетушитель", "пожар", "огонь"] },
-    { "file": "ribbon.webp", "aliases": ["ribbon", "лента", "бант"] },
-    { "file": "shopping_bags.webp", "aliases": ["shopping_bags", "shopping bags", "пакеты", "сумки", "шопинг", "покупки"] },
-    { "file": "shopping_bags_2.webp", "aliases": ["shopping_bags_2", "shopping bags 2", "пакеты", "сумки", "шопинг", "покупки"] },
-    { "file": "shopping_bags_3.webp", "aliases": ["shopping_bags_3", "shopping bags 3", "пакеты", "сумки", "шопинг", "покупки"] },
-    { "file": "shopping_cart.webp", "aliases": ["shopping_cart", "shopping cart", "тележка", "корзина", "покупки"] },
-    { "file": "shopping_cart_2.webp", "aliases": ["shopping_cart_2", "shopping cart 2", "тележка", "корзина", "покупки"] }
+    { "file": "fire_extinguisher.webp", "aliases": ["fire_extinguisher", "fire extinguisher", "огнетушитель", "пожар", "маркетплейс", "marketplace", "огонь"] },
+    { "file": "ribbon.webp", "aliases": ["ribbon", "лента", "бант", "маркетплейс", "marketplace"] },
+    { "file": "shopping_bags.webp", "aliases": ["shopping_bags", "shopping bags", "пакеты", "сумки", "шопинг", "маркетплейс", "marketplace", "покупки"] },
+    { "file": "shopping_bags_2.webp", "aliases": ["shopping_bags_2", "shopping bags 2", "пакеты", "сумки", "шопинг", "маркетплейс", "marketplace", "покупки"] },
+    { "file": "shopping_bags_3.webp", "aliases": ["shopping_bags_3", "shopping bags 3", "пакеты", "сумки", "шопинг", "маркетплейс", "marketplace", "покупки"] },
+    { "file": "shopping_cart.webp", "aliases": ["shopping_cart", "shopping cart", "тележка", "корзина", "покупки", "маркетплейс", "marketplace"] },
+    { "file": "shopping_cart_2.webp", "aliases": ["shopping_cart_2", "shopping cart 2", "тележка", "корзина", "покупки", "маркетплейс", "marketplace"] }
   ]
 }

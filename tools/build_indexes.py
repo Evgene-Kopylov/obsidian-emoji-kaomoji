@@ -37,6 +37,26 @@ COLLECTIONS = {
 	"pochta_normal": "Почта России",
 }
 
+# Категорийные алиасы для всех эмодзи коллекции: по ним коллекцию находят
+# по общей теме (например, `:игра` находит эмодзи из GameIcons).
+COLLECTION_ALIASES = {
+	"AnimalIcons": ["животное", "животные", "animal", "animals"],
+	"AvatarsEmoji": ["аватар", "аватары", "avatar", "avatars"],
+	"DarkVibeEmoji": ["тёмный", "тёмная", "dark", "vibe", "vibes"],
+	"GameIcons": ["игра", "игры", "игровой", "видеоигра", "game", "games", "gaming"],
+	"HDAdaptive": ["hd", "адаптивный"],
+	"HalloweenIcons": ["хэллоуин", "halloween"],
+	"LogosEmoji": ["логотип", "лого", "logo", "logos"],
+	"LogosStickers": ["логотип", "лого", "стикер", "стикеры", "logo", "sticker"],
+	"MarketplaceEmoji": ["маркетплейс", "marketplace"],
+	"MarketplacesEmoji": ["маркетплейс", "маркетплейсы", "marketplace", "marketplaces"],
+	"MasksEmoji": ["маска", "маски", "mask", "masks"],
+	"MovieIcons": ["фильм", "кино", "movie", "movies", "cinema"],
+	"officialhqd": ["hqd", "вейп"],
+	"logoskirnel": ["логотип", "лого", "kirnel"],
+	"pochta_normal": ["почта", "россия", "почта россии"],
+}
+
 # Целиком монохромные коллекции: чёрный рисунок на прозрачном фоне.
 # В тёмной теме плагин инвертирует такие картинки в белый.
 MONOCHROME = {
@@ -915,6 +935,8 @@ def build_aliases(collection: str, stem: str, override: list[str], animal_aliase
 
 	if collection in ("LogosEmoji", "LogosStickers", "logoskirnel", "MarketplacesEmoji", "officialhqd"):
 		aliases.append("логотип")
+
+	aliases.extend(COLLECTION_ALIASES.get(collection, []))
 
 	aliases.extend(russian_for(stem, animal_aliases))
 

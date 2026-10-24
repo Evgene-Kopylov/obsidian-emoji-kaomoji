@@ -3,19 +3,19 @@
   "short_name": "officialhqd",
   "title": "HQD",
   "emojis": [
-    { "file": "officialhqd_001.webp", "aliases": ["officialhqd_001", "officialhqd 001", "логотип"] },
-    { "file": "officialhqd_002.webp", "aliases": ["officialhqd_002", "officialhqd 002", "логотип"] },
-    { "file": "officialhqd_003.webp", "aliases": ["officialhqd_003", "officialhqd 003", "логотип"] },
-    { "file": "officialhqd_004.webp", "aliases": ["officialhqd_004", "officialhqd 004", "логотип"] },
-    { "file": "officialhqd_005.webp", "aliases": ["officialhqd_005", "officialhqd 005", "логотип"] },
-    { "file": "officialhqd_006.webp", "aliases": ["officialhqd_006", "officialhqd 006", "логотип"] },
-    { "file": "officialhqd_007.webp", "aliases": ["officialhqd_007", "officialhqd 007", "логотип"] },
-    { "file": "officialhqd_008.webp", "monochrome": "black", "aliases": ["officialhqd_008", "officialhqd 008", "логотип"] },
-    { "file": "officialhqd_009.webp", "monochrome": "black", "aliases": ["officialhqd_009", "officialhqd 009", "логотип"] },
-    { "file": "officialhqd_010.webp", "aliases": ["officialhqd_010", "officialhqd 010", "логотип"] },
-    { "file": "officialhqd_011.webp", "aliases": ["officialhqd_011", "officialhqd 011", "логотип"] },
-    { "file": "officialhqd_012.webp", "aliases": ["officialhqd_012", "officialhqd 012", "логотип"] },
-    { "file": "officialhqd_013.webp", "aliases": ["officialhqd_013", "officialhqd 013", "логотип"] },
-    { "file": "officialhqd_014.webp", "aliases": ["officialhqd_014", "officialhqd 014", "логотип"] }
+    { "file": "officialhqd_001.webp", "aliases": ["officialhqd_001", "officialhqd 001", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_002.webp", "aliases": ["officialhqd_002", "officialhqd 002", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_003.webp", "aliases": ["officialhqd_003", "officialhqd 003", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_004.webp", "aliases": ["officialhqd_004", "officialhqd 004", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_005.webp", "aliases": ["officialhqd_005", "officialhqd 005", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_006.webp", "aliases": ["officialhqd_006", "officialhqd 006", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_007.webp", "aliases": ["officialhqd_007", "officialhqd 007", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_008.webp", "monochrome": "black", "aliases": ["officialhqd_008", "officialhqd 008", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_009.webp", "monochrome": "black", "aliases": ["officialhqd_009", "officialhqd 009", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_010.webp", "aliases": ["officialhqd_010", "officialhqd 010", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_011.webp", "aliases": ["officialhqd_011", "officialhqd 011", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_012.webp", "aliases": ["officialhqd_012", "officialhqd 012", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_013.webp", "aliases": ["officialhqd_013", "officialhqd 013", "логотип", "hqd", "вейп"] },
+    { "file": "officialhqd_014.webp", "aliases": ["officialhqd_014", "officialhqd 014", "логотип", "hqd", "вейп"] }
   ]
 }
