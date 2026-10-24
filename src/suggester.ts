@@ -106,7 +106,6 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		this.ensureGridNavigation();
 
 		const name = emoji.kind === "custom" ? `:${emoji.displayName}:` : emoji.displayName;
-		el.title = name;
 		el.setAttr("aria-label", name);
 
 		if (emoji.kind === "custom") {
