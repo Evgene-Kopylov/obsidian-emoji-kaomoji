@@ -1,6 +1,6 @@
 {
   "name": "local-custom-emojis",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Local custom emoji collections for Obsidian",
   "main": "main.js",
   "scripts": {
