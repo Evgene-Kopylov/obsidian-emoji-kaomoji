@@ -161,4 +161,12 @@ describe("поиск каомодзи", () => {
 		const results = matchEntries(entries, "cat", includesSearch("cat"));
 		expect(results[0]?.entry.char).toBe("(=^･ω･^=)");
 	});
+
+	it("находит многословный алиас через подчёркивание и слитно", () => {
+		const viaUnderscore = matchEntries(entries, "мягкая_улыбка", includesSearch("мягкая_улыбка"));
+		expect(viaUnderscore[0]?.entry.char).toBe("(^-^)");
+
+		const viaJoined = matchEntries(entries, "мягкаяулыбка", includesSearch("мягкаяулыбка"));
+		expect(viaJoined[0]?.entry.char).toBe("(^-^)");
+	});
 });

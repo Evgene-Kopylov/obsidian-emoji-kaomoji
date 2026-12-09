@@ -9,6 +9,17 @@ export interface EntryMatch {
 }
 
 /**
+ * Формы алиаса, по которым ищем. Если в алиасе есть пробелы, его нельзя
+ * набрать единым shortcode (триггер `:` не пропускает пробел), поэтому
+ * дополнительно ищем те же слова через `_` и слитно: `:мягкая_улыбка` и
+ * `:мягкаяулыбка` находят алиас «мягкая улыбка».
+ */
+function aliasForms(alias: string): string[] {
+	if (!/\s/.test(alias)) return [alias];
+	return [alias, alias.replace(/\s+/g, "_"), alias.replace(/\s+/g, "")];
+}
+
+/**
  * Общий поиск для пикера и inline-подсказок: алиасы — единственный источник.
  * Точное совпадение алиаса всегда выше, при равенстве — сначала кастомные.
  */
@@ -25,20 +36,25 @@ export function matchEntries(
 	for (const entry of entries) {
 		let best: SearchResult | null = null;
 		let bestAlias = "";
+		let exact = false;
 
 		for (const alias of entry.aliases) {
-			const result = search(alias);
-			if (!result) continue;
+			for (const form of aliasForms(alias)) {
+				const result = search(form);
+				if (!result) continue;
 
-			if (!best || result.score > best.score) {
-				best = result;
-				bestAlias = alias;
+				if (!best || result.score > best.score) {
+					best = result;
+					bestAlias = alias;
+				}
+				if (form.toLowerCase() === needle) {
+					best = result;
+					bestAlias = alias;
+					exact = true;
+					break;
+				}
 			}
-			if (alias.toLowerCase() === needle) {
-				best = result;
-				bestAlias = alias;
-				break;
-			}
+			if (exact) break;
 		}
 
 		if (!best) continue;
@@ -46,7 +62,7 @@ export function matchEntries(
 			entry,
 			score: best.score,
 			alias: bestAlias,
-			exact: bestAlias.toLowerCase() === needle,
+			exact,
 		});
 	}
 
