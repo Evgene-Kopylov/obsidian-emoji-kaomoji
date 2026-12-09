@@ -7,8 +7,9 @@ import {
 	type EditorSuggestTriggerInfo,
 	type TFile,
 } from "obsidian";
-import { EMOJI_GRID_COLUMNS } from "./constants";
-import { gridDirection, moveGridIndex, type GridDirection } from "./grid";
+import { EMOJI_GRID_COLUMNS, KAOMOJI_SUGGEST_SPAN } from "./constants";
+import { gridDirection, moveGridIndexBySpans, type GridDirection } from "./grid";
+import { entryInsertText } from "./insert";
 import { matchEntries } from "./search";
 import type { EmojiSuggestion, EmojiHost } from "./types";
 
@@ -91,6 +92,7 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 
 	override renderSuggestion(emoji: EmojiSuggestion, el: HTMLElement): void {
 		el.addClass("ces-emoji-suggestion");
+		if (emoji.kind === "standard" && emoji.wide) el.addClass("ces-emoji-wide");
 
 		// Попап может отрисовать элемент до вставки в список — ловим родителя и сразу, и после вставки.
 		const attachList = () => {
@@ -158,10 +160,20 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		bind("ArrowUp");
 	}
 
+	private gridSpans(): number[] {
+		return this.entries.map((entry) =>
+			entry.kind === "standard" && entry.wide ? KAOMOJI_SUGGEST_SPAN : 1,
+		);
+	}
+
 	private moveSelection(direction: GridDirection, event: KeyboardEvent): void {
-		const total = this.entries.length;
-		if (total === 0) return;
-		const next = moveGridIndex(this.selectedIndex, direction, total, EMOJI_GRID_COLUMNS);
+		if (this.entries.length === 0) return;
+		const next = moveGridIndexBySpans(
+			this.selectedIndex,
+			direction,
+			this.gridSpans(),
+			EMOJI_GRID_COLUMNS,
+		);
 		this.nativeSuggest?.setSelectedItem(next, event);
 		this.updateStatus(this.entries[next]);
 	}
@@ -177,7 +189,14 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 
 	private updateStatus(entry: EmojiSuggestion | undefined): void {
 		if (!this.statusEl) return;
-		this.statusEl.setText(entry ? `:${entry.displayName}:` : "");
+		if (!entry) {
+			this.statusEl.setText("");
+			return;
+		}
+
+		// У каомодзи нет shortcode: показываем сам смайлик, а не имя-алиас.
+		const label = entry.kind === "standard" && entry.wide ? entry.char : `:${entry.displayName}:`;
+		this.statusEl.setText(label);
 	}
 
 	override selectSuggestion(emoji: EmojiSuggestion, _evt: MouseEvent | KeyboardEvent): void {
@@ -185,14 +204,8 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		if (!context) return;
 
 		const { editor, start, end } = context;
-		if (emoji.kind === "custom") {
-			const inserted = `:${emoji.displayName}: `;
-			editor.replaceRange(inserted, start, end);
-			editor.setCursor({ line: start.line, ch: start.ch + inserted.length });
-			return;
-		}
-
-		editor.replaceRange(emoji.char, start, end);
-		editor.setCursor({ line: start.line, ch: start.ch + emoji.char.length });
+		const inserted = entryInsertText(emoji);
+		editor.replaceRange(inserted, start, end);
+		editor.setCursor({ line: start.line, ch: start.ch + inserted.length });
 	}
 }

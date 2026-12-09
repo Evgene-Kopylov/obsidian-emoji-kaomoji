@@ -174,4 +174,57 @@ describe("EmojiSuggest: навигация по сетке и вставка", (
 
 		expect(editor.replaceRange).toHaveBeenCalledWith("✝", { line: 0, ch: 0 }, { line: 0, ch: 6 });
 	});
+
+	it("каомодзи вставляется с экранированием Markdown", () => {
+		const kaomoji = {
+			kind: "standard",
+			char: "(*^▽^*)",
+			displayName: "grin",
+			aliases: ["grin"],
+			collection: "Радость",
+			wide: true,
+		};
+
+		suggest.selectSuggestion(kaomoji as never, {} as MouseEvent);
+
+		expect(editor.replaceRange).toHaveBeenCalledWith(
+			"(\\*^▽^\\*)",
+			{ line: 0, ch: 0 },
+			{ line: 0, ch: 6 },
+		);
+	});
+
+	it("помечает каомодзи широкой ячейкой", () => {
+		const element = makeFakeElement();
+		const kaomoji = {
+			kind: "standard",
+			char: "(＾▽＾)",
+			displayName: "happy",
+			aliases: ["радость"],
+			collection: "Радость",
+			wide: true,
+		};
+
+		suggest.renderSuggestion(kaomoji as never, element as unknown as HTMLElement);
+
+		expect(element.classes.has("ces-emoji-wide")).toBe(true);
+	});
+
+	it("стрелка вниз учитывает ширину каомодзи", () => {
+		const wideEntries = Array.from({ length: 4 }, (_, i) => ({
+			kind: "standard" as const,
+			char: `(^_^)${i}`,
+			displayName: `kaomoji-${i}`,
+			aliases: [`kaomoji-${i}`],
+			collection: "Радость",
+			wide: true,
+		}));
+		(suggest as unknown as { entries: typeof wideEntries }).entries = wideEntries;
+		native.selectedItem = 0;
+
+		press("ArrowDown");
+
+		// Две каомодзи в ряду — вниз идёт вторая, а не девятая.
+		expect(native.selectedItem).toBe(2);
+	});
 });

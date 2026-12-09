@@ -1,5 +1,7 @@
 import { MarkdownView, Modal, Notice, prepareFuzzySearch, type App } from "obsidian";
-import { EMOJI_GRID_COLUMNS } from "./constants";
+import { EMOJI_GRID_COLUMNS, KAOMOJI_PICKER_SPAN } from "./constants";
+import { gridDirection, moveGridIndexBySpans } from "./grid";
+import { entryInsertText } from "./insert";
 import { matchEntries } from "./search";
 import type { EmojiEntry, EmojiHost } from "./types";
 
@@ -78,6 +80,7 @@ export class EmojiPickerModal extends Modal {
 			const item = document.createElement("button");
 			item.type = "button";
 			item.className = "ces-picker-item";
+			if (entry.kind === "standard" && entry.wide) item.classList.add("ces-picker-wide");
 			item.dataset.index = String(index);
 			item.title =
 				entry.kind === "custom"
@@ -111,38 +114,31 @@ export class EmojiPickerModal extends Modal {
 
 	/** Стрелки в поле поиска: вниз/вверх — ряд, влево/вправо — сосед. */
 	private onSearchKeyDown(event: KeyboardEvent): void {
-		switch (event.key) {
-			case "ArrowDown":
-				event.preventDefault();
-				this.moveSelection(
-					this.selectedIndex < 0 ? 0 : this.selectedIndex + EMOJI_GRID_COLUMNS,
-				);
-				break;
-			case "ArrowUp":
-				event.preventDefault();
-				this.moveSelection(
-					this.selectedIndex < 0
-						? this.results.length - 1
-						: this.selectedIndex - EMOJI_GRID_COLUMNS,
-				);
-				break;
-			case "ArrowLeft":
-				if (this.selectedIndex < 0) return;
-				event.preventDefault();
-				this.moveSelection(this.selectedIndex - 1);
-				break;
-			case "ArrowRight":
-				if (this.selectedIndex < 0) return;
-				event.preventDefault();
-				this.moveSelection(this.selectedIndex + 1);
-				break;
-			case "Enter": {
-				event.preventDefault();
-				const entry = this.results[this.selectedIndex] ?? this.results[0];
-				if (entry) this.insert(entry);
-				break;
+		const direction = gridDirection(event.key);
+		if (direction) {
+			event.preventDefault();
+
+			if (this.selectedIndex < 0) {
+				if (direction === "down") this.moveSelection(0);
+				if (direction === "up") this.moveSelection(this.results.length - 1);
+				return;
 			}
+
+			this.moveSelection(
+				moveGridIndexBySpans(
+					this.selectedIndex,
+					direction,
+					this.gridSpans(),
+					EMOJI_GRID_COLUMNS,
+				),
+			);
+			return;
 		}
+
+		if (event.key !== "Enter") return;
+		event.preventDefault();
+		const entry = this.results[this.selectedIndex] ?? this.results[0];
+		if (entry) this.insert(entry);
 	}
 
 	/** Стрелки, когда фокус уже на кнопке-эмодзи (например, после Tab). */
@@ -153,17 +149,20 @@ export class EmojiPickerModal extends Modal {
 		const index = Number(item.dataset.index);
 		if (Number.isNaN(index)) return;
 
-		const deltas: Record<string, number> = {
-			ArrowLeft: -1,
-			ArrowRight: 1,
-			ArrowUp: -EMOJI_GRID_COLUMNS,
-			ArrowDown: EMOJI_GRID_COLUMNS,
-		};
-		const delta = deltas[event.key];
-		if (delta === undefined) return;
+		const direction = gridDirection(event.key);
+		if (!direction) return;
 
 		event.preventDefault();
-		this.moveSelection(index + delta, true);
+		this.moveSelection(
+			moveGridIndexBySpans(index, direction, this.gridSpans(), EMOJI_GRID_COLUMNS),
+			true,
+		);
+	}
+
+	private gridSpans(): number[] {
+		return this.results.map((entry) =>
+			entry.kind === "standard" && entry.wide ? KAOMOJI_PICKER_SPAN : 1,
+		);
 	}
 
 	private moveSelection(index: number, focus = false): void {
@@ -190,7 +189,7 @@ export class EmojiPickerModal extends Modal {
 			return;
 		}
 
-		const text = entry.kind === "custom" ? `:${entry.displayName}: ` : entry.char;
+		const text = entryInsertText(entry);
 		view.editor.replaceSelection(text);
 		view.editor.focus();
 		this.close();

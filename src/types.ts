@@ -17,7 +17,7 @@ export interface CustomEmojiSettings {
 }
 
 interface EmojiEntryBase {
-	/** Каноническое имя: имя файла у кастомных, shortcode у стандартных. */
+	/** Каноническое имя: имя файла у кастомных, shortcode или имя записи у стандартных. */
 	displayName: string;
 	/** Единственный источник поиска. */
 	aliases: string[];
@@ -42,6 +42,8 @@ export interface CustomEmojiEntry extends EmojiEntryBase {
 export interface StandardEmojiEntry extends EmojiEntryBase {
 	kind: "standard";
 	char: string;
+	/** Многосимвольный текстовый смайлик: в сетке занимает несколько колонок. */
+	wide?: boolean;
 }
 
 export type EmojiEntry = CustomEmojiEntry | StandardEmojiEntry;

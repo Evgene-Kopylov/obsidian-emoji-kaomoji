@@ -20,47 +20,93 @@ export function gridDirection(key: string): GridDirection | null {
 	}
 }
 
+/** Положение записи в сетке: ряд, начальная колонка и ширина в колонках. */
+export interface GridPlacement {
+	row: number;
+	col: number;
+	span: number;
+}
+
 /**
- * Новый линейный индекс после перемещения по сетке.
- *
- * Сетка раскладывается по строкам: позиция `i` — это строка `floor(i / columns)`
- * и колонка `i % columns`. Перемещение считается явно из этих координат,
- * без опоры на порядок элементов в DOM Obsidian.
- *
- * Границы не «перетекают»: с последнего ряда вниз или с края ряда вбок
- * индекс остаётся на месте. В неполном последнем ряду колонка прижимается
- * к фактическому числу элементов ряда.
+ * Раскладка записей разной ширины по строкам — так же, как это делает CSS Grid
+ * с `grid-auto-flow: row` без `dense`: запись переносится целиком, если не
+ * помещается в остаток ряда.
  */
-export function moveGridIndex(
+export function layoutGrid(spans: number[], columns: number): GridPlacement[] {
+	const width = Math.max(1, Math.floor(columns));
+	const placements: GridPlacement[] = [];
+	let row = 0;
+	let col = 0;
+
+	for (const rawSpan of spans) {
+		const span = Math.min(Math.max(Math.floor(rawSpan), 1), width);
+		if (col + span > width) {
+			row += 1;
+			col = 0;
+		}
+
+		placements.push({ row, col, span });
+		col += span;
+
+		if (col >= width) {
+			row += 1;
+			col = 0;
+		}
+	}
+
+	return placements;
+}
+
+/**
+ * Перемещение по сетке с записями разной ширины (каомодзи шире эмодзи).
+ * Вбок — только на соседа в том же ряду, вверх/вниз — на запись в соседнем
+ * ряду с ближайшим центром. Так подсветка и вставка не расходятся.
+ */
+export function moveGridIndexBySpans(
 	current: number,
 	direction: GridDirection,
-	total: number,
+	spans: number[],
 	columns: number,
 ): number {
+	const total = spans.length;
 	if (total <= 0) return 0;
 
 	const index = Math.min(Math.max(current, 0), total - 1);
-	const col = index % columns;
-	const row = Math.floor(index / columns);
-	const rows = Math.ceil(total / columns);
-	const lastRowCount = total - (rows - 1) * columns;
+	const placements = layoutGrid(spans, columns);
+	const item = placements[index];
 
 	switch (direction) {
-		case "up":
-			return row === 0 ? index : (row - 1) * columns + col;
-
-		case "down": {
-			if (row >= rows - 1) return index;
-			const nextCol = row + 1 === rows - 1 ? Math.min(col, lastRowCount - 1) : col;
-			return (row + 1) * columns + nextCol;
+		case "left": {
+			if (index === 0) return index;
+			const previous = placements[index - 1];
+			return previous.row === item.row && previous.col + previous.span === item.col
+				? index - 1
+				: index;
 		}
 
-		case "left":
-			return col === 0 ? index : index - 1;
-
 		case "right": {
-			if (col === columns - 1 || index + 1 >= total) return index;
-			return index + 1;
+			if (index + 1 >= total) return index;
+			const next = placements[index + 1];
+			return next.row === item.row && next.col === item.col + item.span ? index + 1 : index;
+		}
+
+		case "up":
+		case "down": {
+			const targetRow = item.row + (direction === "up" ? -1 : 1);
+			const center = item.col + item.span / 2;
+			let best = index;
+			let bestDistance = Infinity;
+
+			placements.forEach((placement, position) => {
+				if (placement.row !== targetRow) return;
+				const distance = Math.abs(placement.col + placement.span / 2 - center);
+				if (distance < bestDistance) {
+					best = position;
+					bestDistance = distance;
+				}
+			});
+
+			return best;
 		}
 	}
 }

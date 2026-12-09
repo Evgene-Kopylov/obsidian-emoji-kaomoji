@@ -21,4 +21,10 @@ export const EMOJI_INDEX_FILE = "index.json";
 /** Сколько эмодзи в ряду — столько же колонок в CSS-сетке. */
 export const EMOJI_GRID_COLUMNS = 8;
 
+/** Каомодзи в подсказках занимают половину ряда из 8 ячеек. */
+export const KAOMOJI_SUGGEST_SPAN = 4;
+
+/** Каомодзи в пикере занимают три ячейки из восьми. */
+export const KAOMOJI_PICKER_SPAN = 3;
+
 export const STANDARD_COLLECTION = "Standard";

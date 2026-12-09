@@ -90,6 +90,20 @@
 	line-height: 1;
 }
 
+/* Каомодзи длиннее одного знака: занимают полряда и не переносятся.
+   Ширина в колонках должна совпадать с KAOMOJI_SUGGEST_SPAN. */
+.ces-suggest-grid .suggestion-item.ces-emoji-wide {
+	grid-column: span 4;
+	width: auto;
+}
+
+.ces-emoji-wide .ces-emoji-char {
+	font-family: var(--font-monospace);
+	font-size: 11px;
+	letter-spacing: -0.02em;
+	white-space: nowrap;
+}
+
 /* Текстовый код выделенного эмодзи под сеткой подсказок. */
 .ces-suggest-status {
 	flex: 0 0 auto;
@@ -155,4 +169,19 @@
 .ces-picker-char {
 	font-size: 24px;
 	line-height: 1;
+}
+
+/* Каомодзи в пикере: три колонки из восьми, без квадратной ячейки.
+   Ширина должна совпадать с KAOMOJI_PICKER_SPAN. */
+.ces-picker-item.ces-picker-wide {
+	grid-column: span 3;
+	aspect-ratio: auto;
+	min-height: 44px;
+}
+
+.ces-picker-wide .ces-picker-char {
+	font-family: var(--font-monospace);
+	font-size: 11px;
+	letter-spacing: -0.02em;
+	white-space: nowrap;
 }

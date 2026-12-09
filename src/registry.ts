@@ -1,4 +1,5 @@
 import { normalizePath, type App } from "obsidian";
+import kaomojiData from "./data/kaomoji.json";
 import standardData from "./data/standard-emoji.json";
 import textSymbols from "./data/text-symbols.json";
 import { EMOJI_INDEX_FILE, IMAGE_EXTENSIONS, STANDARD_COLLECTION } from "./constants";
@@ -34,10 +35,10 @@ function buildStandardEntries(): StandardEmojiEntry[] {
 	}));
 }
 
-/** Текстовые символы — вторая стандартная библиотека, по коллекциям. */
-function buildTextSymbolEntries(): StandardEmojiEntry[] {
+/** Текстовые библиотеки (символы Unicode и каомодзи) — по коллекциям. */
+function buildTextEntries(data: TextSymbolsFile, wide = false): StandardEmojiEntry[] {
 	const result: StandardEmojiEntry[] = [];
-	for (const collection of (textSymbols as TextSymbolsFile).collections) {
+	for (const collection of data.collections) {
 		for (const symbol of collection.symbols) {
 			result.push({
 				kind: "standard",
@@ -45,6 +46,7 @@ function buildTextSymbolEntries(): StandardEmojiEntry[] {
 				displayName: symbol.name,
 				aliases: symbol.aliases,
 				collection: collection.title,
+				wide: wide || undefined,
 			});
 		}
 	}
@@ -184,6 +186,11 @@ export async function loadRegistry(app: App, folderPath: string): Promise<EmojiR
 	const uniqueCustom = disambiguateShortcodes(customEntries);
 	const customByShortcode = new Map(uniqueCustom.map((entry) => [entry.displayName, entry]));
 
-	const entries: EmojiEntry[] = [...buildStandardEntries(), ...buildTextSymbolEntries(), ...uniqueCustom];
+	const entries: EmojiEntry[] = [
+		...buildStandardEntries(),
+		...buildTextEntries(textSymbols as TextSymbolsFile),
+		...buildTextEntries(kaomojiData as TextSymbolsFile, true),
+		...uniqueCustom,
+	];
 	return { entries, customByShortcode };
 }
