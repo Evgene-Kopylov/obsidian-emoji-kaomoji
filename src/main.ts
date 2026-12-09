@@ -1,7 +1,8 @@
 import { MarkdownView, Notice, Plugin, normalizePath } from "obsidian";
 import type { EditorView } from "@codemirror/view";
-import { DEFAULT_SETTINGS, SHORTCODE_RE } from "./constants";
+import { DEFAULT_DISABLED_KAOMOJI, DEFAULT_SETTINGS, SHORTCODE_RE } from "./constants";
 import { buildEditorExtension, forceRefreshEffect } from "./editor";
+import { normalizeCustomKaomoji, normalizeDisabledKaomoji } from "./kaomoji";
 import { EmojiPickerModal } from "./picker";
 import { loadRegistry } from "./registry";
 import { CustomEmojiSettingTab } from "./settings";
@@ -93,6 +94,17 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	async loadSettings(): Promise<void> {
 		const data = (await this.loadData()) as Partial<CustomEmojiSettings> | null;
 		this.settings = Object.assign({}, DEFAULT_SETTINGS, data ?? {});
+		this.settings.customKaomoji = normalizeCustomKaomoji(this.settings.customKaomoji);
+
+		// У старых установок умолчания ещё не применены: оставляем 1–2 ходовых
+		// каомодзи на коллекцию, остальные прячем.
+		if (!this.settings.kaomojiDefaultsApplied) {
+			this.settings.disabledKaomoji = [...DEFAULT_DISABLED_KAOMOJI];
+			this.settings.kaomojiDefaultsApplied = true;
+			await this.saveData(this.settings);
+		}
+
+		this.settings.disabledKaomoji = normalizeDisabledKaomoji(this.settings.disabledKaomoji);
 	}
 
 	async saveSettings(): Promise<void> {
@@ -133,7 +145,11 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 
 	async refreshEmojiRegistry(): Promise<void> {
 		try {
-			this.registry = await loadRegistry(this.app, this.settings.folderPath);
+			this.registry = await loadRegistry(this.app, this.settings.folderPath, {
+				includeKaomoji: this.settings.enableKaomoji,
+				customKaomoji: this.settings.customKaomoji,
+				disabledKaomoji: this.settings.disabledKaomoji,
+			});
 		} catch (error) {
 			const message = error instanceof Error ? error.message : String(error);
 			new Notice(message);

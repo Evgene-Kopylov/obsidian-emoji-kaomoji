@@ -2,10 +2,16 @@ import { normalizePath, type App } from "obsidian";
 import kaomojiData from "./data/kaomoji.json";
 import standardData from "./data/standard-emoji.json";
 import textSymbols from "./data/text-symbols.json";
-import { EMOJI_INDEX_FILE, IMAGE_EXTENSIONS, STANDARD_COLLECTION } from "./constants";
+import {
+	CUSTOM_KAOMOJI_COLLECTION,
+	EMOJI_INDEX_FILE,
+	IMAGE_EXTENSIONS,
+	STANDARD_COLLECTION,
+} from "./constants";
 import { disambiguateShortcodes, slugify } from "./shortcode";
 import type {
 	CustomEmojiEntry,
+	CustomKaomoji,
 	EmojiEntry,
 	EmojiIndexEntry,
 	EmojiIndexFile,
@@ -51,6 +57,17 @@ function buildTextEntries(data: TextSymbolsFile, wide = false): StandardEmojiEnt
 		}
 	}
 	return result;
+}
+
+function buildCustomKaomojiEntries(items: CustomKaomoji[]): StandardEmojiEntry[] {
+	return items.map((item) => ({
+		kind: "standard",
+		char: item.char,
+		displayName: item.aliases[0] ?? item.char,
+		aliases: item.aliases,
+		collection: CUSTOM_KAOMOJI_COLLECTION,
+		wide: true,
+	}));
 }
 
 function normalizeAliases(value: unknown): string[] {
@@ -179,17 +196,38 @@ async function loadCustomEntries(app: App, folder: string): Promise<CustomEmojiE
  * Реестр = стандартные эмодзи из локального индекса + кастомные из коллекций.
  * Кастомные попадают в реестр только через index.json.
  */
-export async function loadRegistry(app: App, folderPath: string): Promise<EmojiRegistry> {
+export interface RegistryOptions {
+	/** Показывать встроенные и добавленные каомодзи. */
+	includeKaomoji?: boolean;
+	customKaomoji?: CustomKaomoji[];
+	/** Символы встроенных каомодзи, которые нужно скрыть. */
+	disabledKaomoji?: string[];
+}
+
+export async function loadRegistry(
+	app: App,
+	folderPath: string,
+	options: RegistryOptions = {},
+): Promise<EmojiRegistry> {
+	const { includeKaomoji = true, customKaomoji = [], disabledKaomoji = [] } = options;
 	const folder = normalizePath(folderPath);
 	const customEntries = await loadCustomEntries(app, folder);
 
 	const uniqueCustom = disambiguateShortcodes(customEntries);
 	const customByShortcode = new Map(uniqueCustom.map((entry) => [entry.displayName, entry]));
 
+	const disabled = new Set(disabledKaomoji);
+	const builtInKaomoji = buildTextEntries(kaomojiData as TextSymbolsFile, true).filter(
+		(entry) => !disabled.has(entry.char),
+	);
+	const kaomojiEntries = includeKaomoji
+		? [...builtInKaomoji, ...buildCustomKaomojiEntries(customKaomoji)]
+		: [];
+
 	const entries: EmojiEntry[] = [
 		...buildStandardEntries(),
 		...buildTextEntries(textSymbols as TextSymbolsFile),
-		...buildTextEntries(kaomojiData as TextSymbolsFile, true),
+		...kaomojiEntries,
 		...uniqueCustom,
 	];
 	return { entries, customByShortcode };

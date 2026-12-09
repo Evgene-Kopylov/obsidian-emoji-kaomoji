@@ -1,6 +1,10 @@
 import { MarkdownView, Modal, Notice, prepareFuzzySearch, type App } from "obsidian";
-import { EMOJI_GRID_COLUMNS, KAOMOJI_PICKER_SPAN } from "./constants";
-import { gridDirection, moveGridIndexBySpans } from "./grid";
+import {
+	EMOJI_GRID_COLUMNS,
+	KAOMOJI_PICKER_CHARS_PER_SPAN,
+	KAOMOJI_PICKER_SPAN,
+} from "./constants";
+import { gridDirection, kaomojiGridSpan, moveGridIndexBySpans } from "./grid";
 import { entryInsertText } from "./insert";
 import { matchEntries } from "./search";
 import type { EmojiEntry, EmojiHost } from "./types";
@@ -80,7 +84,14 @@ export class EmojiPickerModal extends Modal {
 			const item = document.createElement("button");
 			item.type = "button";
 			item.className = "ces-picker-item";
-			if (entry.kind === "standard" && entry.wide) item.classList.add("ces-picker-wide");
+			if (entry.kind === "standard" && entry.wide) {
+				item.classList.add("ces-picker-wide");
+				item.style.gridColumn = `span ${kaomojiGridSpan(
+					entry.char,
+					KAOMOJI_PICKER_SPAN,
+					KAOMOJI_PICKER_CHARS_PER_SPAN,
+				)}`;
+			}
 			item.dataset.index = String(index);
 			item.title =
 				entry.kind === "custom"
@@ -161,7 +172,13 @@ export class EmojiPickerModal extends Modal {
 
 	private gridSpans(): number[] {
 		return this.results.map((entry) =>
-			entry.kind === "standard" && entry.wide ? KAOMOJI_PICKER_SPAN : 1,
+			entry.kind === "standard" && entry.wide
+				? kaomojiGridSpan(
+						entry.char,
+						KAOMOJI_PICKER_SPAN,
+						KAOMOJI_PICKER_CHARS_PER_SPAN,
+					)
+				: 1,
 		);
 	}
 

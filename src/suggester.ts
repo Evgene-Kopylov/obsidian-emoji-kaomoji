@@ -7,8 +7,17 @@ import {
 	type EditorSuggestTriggerInfo,
 	type TFile,
 } from "obsidian";
-import { EMOJI_GRID_COLUMNS, KAOMOJI_SUGGEST_SPAN } from "./constants";
-import { gridDirection, moveGridIndexBySpans, type GridDirection } from "./grid";
+import {
+	EMOJI_GRID_COLUMNS,
+	KAOMOJI_SUGGEST_CHARS_PER_SPAN,
+	KAOMOJI_SUGGEST_SPAN,
+} from "./constants";
+import {
+	gridDirection,
+	kaomojiGridSpan,
+	moveGridIndexBySpans,
+	type GridDirection,
+} from "./grid";
 import { entryInsertText } from "./insert";
 import { matchEntries } from "./search";
 import type { EmojiSuggestion, EmojiHost } from "./types";
@@ -92,7 +101,14 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 
 	override renderSuggestion(emoji: EmojiSuggestion, el: HTMLElement): void {
 		el.addClass("ces-emoji-suggestion");
-		if (emoji.kind === "standard" && emoji.wide) el.addClass("ces-emoji-wide");
+		if (emoji.kind === "standard" && emoji.wide) {
+			el.addClass("ces-emoji-wide");
+			el.style.gridColumn = `span ${kaomojiGridSpan(
+				emoji.char,
+				KAOMOJI_SUGGEST_SPAN,
+				KAOMOJI_SUGGEST_CHARS_PER_SPAN,
+			)}`;
+		}
 
 		// Попап может отрисовать элемент до вставки в список — ловим родителя и сразу, и после вставки.
 		const attachList = () => {
@@ -162,7 +178,13 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 
 	private gridSpans(): number[] {
 		return this.entries.map((entry) =>
-			entry.kind === "standard" && entry.wide ? KAOMOJI_SUGGEST_SPAN : 1,
+			entry.kind === "standard" && entry.wide
+				? kaomojiGridSpan(
+						entry.char,
+						KAOMOJI_SUGGEST_SPAN,
+						KAOMOJI_SUGGEST_CHARS_PER_SPAN,
+					)
+				: 1,
 		);
 	}
 

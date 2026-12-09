@@ -20,6 +20,18 @@ export function gridDirection(key: string): GridDirection | null {
 	}
 }
 
+/**
+ * Ширина каомодзи в колонках: короткие занимают одну ячейку, длинные —
+ * столько, сколько нужно по длине, но не больше `maxSpan`.
+ */
+export function kaomojiGridSpan(
+	char: string,
+	maxSpan: number,
+	charsPerSpan: number,
+): number {
+	return Math.min(maxSpan, Math.max(1, Math.ceil(char.length / charsPerSpan)));
+}
+
 /** Положение записи в сетке: ряд, начальная колонка и ширина в колонках. */
 export interface GridPlacement {
 	row: number;

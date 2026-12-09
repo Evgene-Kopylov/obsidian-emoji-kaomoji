@@ -1,10 +1,13 @@
 import type { SearchResult } from "obsidian";
 import { describe, expect, it } from "vitest";
+import { DEFAULT_DISABLED_KAOMOJI, KAOMOJI_MAX_LENGTH } from "../src/constants";
 import kaomoji from "../src/data/kaomoji.json";
+import { normalizeCustomKaomoji, normalizeDisabledKaomoji } from "../src/kaomoji";
 import { matchEntries } from "../src/search";
 import type { EmojiEntry } from "../src/types";
 
 interface TextSymbolsFile {
+	defaultEnabled: string[];
 	collections: Array<{
 		title: string;
 		symbols: Array<{ char: string; name: string; aliases: string[] }>;
@@ -70,6 +73,74 @@ describe("kaomoji.json", () => {
 		for (const symbol of allSymbols()) {
 			expect(symbol.char.length).toBeLessThanOrEqual(18);
 		}
+	});
+});
+
+describe("умолчания каомодзи", () => {
+	it("включает только записи из defaultEnabled", () => {
+		const disabled = new Set(DEFAULT_DISABLED_KAOMOJI);
+		const enabled = allSymbols()
+			.filter((symbol) => !disabled.has(symbol.char))
+			.map((symbol) => symbol.name);
+
+		expect(new Set(enabled)).toEqual(new Set(data.defaultEnabled));
+	});
+
+	it("оставляет 1–2 ходовых в каждой коллекции", () => {
+		const disabled = new Set(DEFAULT_DISABLED_KAOMOJI);
+		for (const collection of data.collections) {
+			const enabled = collection.symbols.filter((symbol) => !disabled.has(symbol.char));
+			expect(enabled.length).toBeGreaterThanOrEqual(1);
+			expect(enabled.length).toBeLessThanOrEqual(2);
+		}
+	});
+});
+
+describe("normalizeCustomKaomoji", () => {
+	it("возвращает пустой массив, если настроек ещё нет", () => {
+		expect(normalizeCustomKaomoji(undefined)).toEqual([]);
+	});
+
+	it("обрезает пробелы и выбрасывает пустые алиасы", () => {
+		expect(
+			normalizeCustomKaomoji([{ char: " (^_^) ", aliases: [" happy ", "", "радость"] }]),
+		).toEqual([{ char: "(^_^)", aliases: ["happy", "радость"] }]);
+	});
+
+	it("падает на пустом или слишком длинном каомодзи", () => {
+		expect(() => normalizeCustomKaomoji([{ char: " ", aliases: ["x"] }])).toThrow(
+			/char пустой/,
+		);
+		expect(() =>
+			normalizeCustomKaomoji([
+				{ char: "x".repeat(KAOMOJI_MAX_LENGTH + 1), aliases: ["x"] },
+			]),
+		).toThrow(/длиннее/);
+	});
+
+	it("падает без алиасов и на неверном значении", () => {
+		expect(() => normalizeCustomKaomoji([{ char: "(^_^)", aliases: [] }])).toThrow(
+			/без алиасов/,
+		);
+		expect(() => normalizeCustomKaomoji({})).toThrow(/массивом/);
+	});
+});
+
+describe("normalizeDisabledKaomoji", () => {
+	it("возвращает пустой список, если настроек ещё нет", () => {
+		expect(normalizeDisabledKaomoji(undefined)).toEqual([]);
+	});
+
+	it("принимает непустые строки", () => {
+		expect(normalizeDisabledKaomoji(["(^_^)", "¯\\_(ツ)_/¯"])).toEqual([
+			"(^_^)",
+			"¯\\_(ツ)_/¯",
+		]);
+	});
+
+	it("падает на пустой строке и неверном значении", () => {
+		expect(() => normalizeDisabledKaomoji([""])).toThrow(/непустой строкой/);
+		expect(() => normalizeDisabledKaomoji("x")).toThrow(/массивом/);
 	});
 });
 

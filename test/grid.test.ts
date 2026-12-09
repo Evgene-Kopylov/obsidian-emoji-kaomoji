@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { gridDirection, layoutGrid, moveGridIndexBySpans } from "../src/grid";
+import {
+	gridDirection,
+	kaomojiGridSpan,
+	layoutGrid,
+	moveGridIndex,
+	moveGridIndexBySpans,
+} from "../src/grid";
 
 const COLS = 8;
 
@@ -109,6 +115,19 @@ describe("moveGridIndexBySpans", () => {
 		expect(moveGridIndexBySpans(0, "down", [], COLS)).toBe(0);
 		expect(moveGridIndexBySpans(0, "down", [1], COLS)).toBe(0);
 		expect(moveGridIndexBySpans(99, "down", [1, 1], COLS)).toBe(1);
+	});
+});
+
+describe("kaomojiGridSpan", () => {
+	it("короткий каомодзи занимает одну колонку", () => {
+		expect(kaomojiGridSpan("(^_^)", 4, 5)).toBe(1);
+		expect(kaomojiGridSpan("(＾▽＾)", 3, 6)).toBe(1);
+	});
+
+	it("длинный занимает больше колонок, но не больше максимума", () => {
+		expect(kaomojiGridSpan("(╯°□°）╯︵ ┻━┻", 4, 5)).toBe(3);
+		expect(kaomojiGridSpan("x".repeat(30), 4, 5)).toBe(4);
+		expect(kaomojiGridSpan("x".repeat(30), 3, 6)).toBe(3);
 	});
 });
 

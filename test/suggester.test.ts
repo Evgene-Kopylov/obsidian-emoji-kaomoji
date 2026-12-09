@@ -88,6 +88,7 @@ function makeFakeElement() {
 	return {
 		parentElement: null as unknown,
 		title: "",
+		style: {} as Record<string, string>,
 		classes: new Set<string>(),
 		addClass: function (cls: string) {
 			this.classes.add(cls);
@@ -208,10 +209,11 @@ describe("EmojiSuggest: навигация по сетке и вставка", (
 		suggest.renderSuggestion(kaomoji as never, element as unknown as HTMLElement);
 
 		expect(element.classes.has("ces-emoji-wide")).toBe(true);
+		expect(element.style.gridColumn).toBe("span 1");
 	});
 
 	it("стрелка вниз учитывает ширину каомодзи", () => {
-		const wideEntries = Array.from({ length: 4 }, (_, i) => ({
+		const wideEntries = Array.from({ length: 8 }, (_, i) => ({
 			kind: "standard" as const,
 			char: `(^_^)${i}`,
 			displayName: `kaomoji-${i}`,
@@ -224,7 +226,7 @@ describe("EmojiSuggest: навигация по сетке и вставка", (
 
 		press("ArrowDown");
 
-		// Две каомодзи в ряду — вниз идёт вторая, а не девятая.
-		expect(native.selectedItem).toBe(2);
+		// Короткие каомодзи занимают по две колонки: в ряду четыре, вниз идёт пятая.
+		expect(native.selectedItem).toBe(4);
 	});
 });

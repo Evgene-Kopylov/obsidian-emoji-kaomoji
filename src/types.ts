@@ -8,12 +8,26 @@ export type AnimationMode = "never" | "hover" | "always";
 /** Тон монохромной картинки: её инвертируем в противоположной теме. */
 export type MonochromeTone = "black" | "white" | "none";
 
+/** Каомодзи, добавленный пользователем в настройках. */
+export interface CustomKaomoji {
+	char: string;
+	aliases: string[];
+}
+
 export interface CustomEmojiSettings {
 	folderPath: string;
 	imageHeight: string;
 	enableSuggester: boolean;
 	editingRenderMode: EditingRenderMode;
 	animation: AnimationMode;
+	/** Показывать встроенные и добавленные каомодзи. */
+	enableKaomoji: boolean;
+	/** Свои каомодзи из настроек. */
+	customKaomoji: CustomKaomoji[];
+	/** Символы встроенных каомодзи, которые пользователь отключил. */
+	disabledKaomoji: string[];
+	/** Применены ли умолчания: 1–2 ходовых каомодзи на коллекцию. */
+	kaomojiDefaultsApplied: boolean;
 }
 
 interface EmojiEntryBase {

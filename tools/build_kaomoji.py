@@ -20,6 +20,38 @@ OUT = ROOT / "src" / "data" / "kaomoji.json"
 MAX_CHARS = 18
 NAME_RE = re.compile(r"^[a-z0-9_]+$")
 
+# Самые ходовые каомодзи: включены по умолчанию. Остальные отключены
+# и в настройках свёрнуты, пока пользователь их не раскроет.
+DEFAULT_ENABLED = {
+    "happy",
+    "smile",
+    "cry",
+    "sad",
+    "angry",
+    "rage",
+    "in_love",
+    "hug",
+    "surprised",
+    "shock",
+    "cat",
+    "bear",
+    "wave",
+    "ok",
+    "table_flip",
+    "table_restore",
+    "shrug",
+    "sleepy",
+    "zzz",
+    "embarrassed",
+    "blush",
+    "fight",
+    "give",
+    "yummy",
+    "tea",
+    "party",
+    "sparkles",
+}
+
 # (заголовок коллекции, [(каомодзи, имя, [алиасы])])
 COLLECTIONS = [
     (
@@ -323,12 +355,24 @@ def validate() -> None:
     if total < 150:
         raise ValueError(f"Слишком мало каомодзи: {total} < 150")
 
-    print(f"Проверено каомодзи: {total}")
+    missing = DEFAULT_ENABLED - set(seen_names)
+    if missing:
+        raise ValueError(f"Неизвестные defaultEnabled: {sorted(missing)}")
+
+    for title, entries in COLLECTIONS:
+        enabled = sum(1 for _, name, _ in entries if name in DEFAULT_ENABLED)
+        if not 1 <= enabled <= 2:
+            raise ValueError(
+                f"В коллекции «{title}» включено по умолчанию {enabled}, нужно 1–2"
+            )
+
+    print(f"Проверено каомодзи: {total}, включено по умолчанию: {len(DEFAULT_ENABLED)}")
 
 
 def build() -> None:
     payload = {
         "version": 1,
+        "defaultEnabled": sorted(DEFAULT_ENABLED),
         "collections": [
             {
                 "title": title,
