@@ -237,6 +237,7 @@ COLLECTIONS = [
             ("┐(︶▽︶)┌", "shrug_happy", ["happy shrug", "не знаю", "пох"]),
             ("╮(╯▽╰)╭", "shrug_whatever", ["whatever", "всё равно", "пох"]),
             ("╮( ˘ ､ ˘ )╭", "shrug_calm", ["calm shrug", "спокойно", "всё равно"]),
+            ("╮(︶︿︶)╭", "shrug_gloomy", ["gloomy shrug", "грустно", "не знаю", "пох"]),
         ],
     ),
     (
