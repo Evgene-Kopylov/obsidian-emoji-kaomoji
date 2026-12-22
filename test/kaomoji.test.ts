@@ -86,12 +86,12 @@ describe("умолчания каомодзи", () => {
 		expect(new Set(enabled)).toEqual(new Set(data.defaultEnabled));
 	});
 
-	it("оставляет 1–2 ходовых в каждой коллекции", () => {
+	it("оставляет 1–5 ходовых в каждой коллекции", () => {
 		const disabled = new Set(DEFAULT_DISABLED_KAOMOJI);
 		for (const collection of data.collections) {
 			const enabled = collection.symbols.filter((symbol) => !disabled.has(symbol.char));
 			expect(enabled.length).toBeGreaterThanOrEqual(1);
-			expect(enabled.length).toBeLessThanOrEqual(2);
+			expect(enabled.length).toBeLessThanOrEqual(5);
 		}
 	});
 });

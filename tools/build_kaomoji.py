@@ -23,33 +23,58 @@ NAME_RE = re.compile(r"^[a-z0-9_]+$")
 # Самые ходовые каомодзи: включены по умолчанию. Остальные отключены
 # и в настройках свёрнуты, пока пользователь их не раскроет.
 DEFAULT_ENABLED = {
-    "happy",
-    "smile",
-    "cry",
-    "sad",
     "angry",
-    "rage",
-    "in_love",
-    "hug",
-    "surprised",
-    "shock",
-    "cat",
+    "annoyed",
     "bear",
-    "wave",
-    "ok",
-    "table_flip",
-    "table_restore",
-    "shrug",
-    "sleepy",
-    "zzz",
-    "embarrassed",
     "blush",
+    "bunny",
+    "cat",
+    "celebrate",
+    "coffee",
+    "cry",
+    "dog",
+    "embarrassed",
+    "excited",
     "fight",
+    "finger_guns",
+    "furious",
     "give",
-    "yummy",
-    "tea",
+    "grin",
+    "happy",
+    "heart_eyes",
+    "heartbroken",
+    "hug",
+    "hungry",
+    "in_love",
+    "jaw_drop",
+    "kiss",
+    "lenny",
+    "ok",
     "party",
+    "rage",
+    "sad",
+    "shock",
+    "shocked",
+    "shrug",
+    "shrug_gloomy",
+    "shrug_whatever",
+    "shy",
+    "sleepy",
+    "smile",
+    "smirk",
     "sparkles",
+    "stare",
+    "surprised",
+    "table_flip",
+    "table_flip_cry",
+    "table_restore",
+    "tea",
+    "tears",
+    "wave",
+    "yawn",
+    "yay",
+    "yummy",
+    "zzz",
 }
 
 # (заголовок коллекции, [(каомодзи, имя, [алиасы])])
@@ -362,9 +387,9 @@ def validate() -> None:
 
     for title, entries in COLLECTIONS:
         enabled = sum(1 for _, name, _ in entries if name in DEFAULT_ENABLED)
-        if not 1 <= enabled <= 2:
+        if not 1 <= enabled <= 5:
             raise ValueError(
-                f"В коллекции «{title}» включено по умолчанию {enabled}, нужно 1–2"
+                f"В коллекции «{title}» включено по умолчанию {enabled}, нужно 1–5"
             )
 
     print(f"Проверено каомодзи: {total}, включено по умолчанию: {len(DEFAULT_ENABLED)}")
