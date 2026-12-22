@@ -18,6 +18,7 @@
     "furious",
     "give",
     "grin",
+    "gun",
     "happy",
     "heart_eyes",
     "heartbroken",
@@ -40,6 +41,7 @@
     "sleepy",
     "smile",
     "smirk",
+    "sniper",
     "sparkles",
     "stare",
     "surprised",
@@ -1701,6 +1703,148 @@
             "flip small",
             "перевернуть стол",
             "ярость"
+          ]
+        },
+        {
+          "char": "︻デ═一",
+          "name": "gun",
+          "aliases": [
+            "gun",
+            "ружьё",
+            "ружье",
+            "автомат",
+            "оружие"
+          ]
+        },
+        {
+          "char": "▄︻デ══━一",
+          "name": "sniper",
+          "aliases": [
+            "sniper",
+            "снайпер",
+            "винтовка",
+            "ружьё",
+            "ружье"
+          ]
+        },
+        {
+          "char": "▄︻┻═┳一",
+          "name": "rifle",
+          "aliases": [
+            "rifle",
+            "винтовка",
+            "ружьё",
+            "ружье",
+            "автомат"
+          ]
+        },
+        {
+          "char": "╾━╤デ╦︻",
+          "name": "gun_scoped",
+          "aliases": [
+            "scoped gun",
+            "прицел",
+            "ружьё",
+            "ружье",
+            "автомат"
+          ]
+        },
+        {
+          "char": "⌐╦╦═─",
+          "name": "gun_alt",
+          "aliases": [
+            "gun alt",
+            "ружьё",
+            "ружье",
+            "автомат"
+          ]
+        },
+        {
+          "char": "ᡕᠵデ气亠",
+          "name": "weapon",
+          "aliases": [
+            "weapon",
+            "оружие",
+            "автомат",
+            "ружьё",
+            "ружье"
+          ]
+        },
+        {
+          "char": "︻╦╤─",
+          "name": "gun_short",
+          "aliases": [
+            "short gun",
+            "пистолет",
+            "ружьё",
+            "ружье",
+            "оружие"
+          ]
+        },
+        {
+          "char": "︻┳═一",
+          "name": "gun_long",
+          "aliases": [
+            "long gun",
+            "винтовка",
+            "ружьё",
+            "ружье",
+            "автомат"
+          ]
+        },
+        {
+          "char": "╦̵̵̿╤─",
+          "name": "gun_sight",
+          "aliases": [
+            "gun sight",
+            "прицел",
+            "ружьё",
+            "ружье",
+            "оружие"
+          ]
+        },
+        {
+          "char": "▄︻═デ┻┳═",
+          "name": "rifle_scoped",
+          "aliases": [
+            "scoped rifle",
+            "винтовка",
+            "ружьё",
+            "ружье",
+            "автомат"
+          ]
+        },
+        {
+          "char": "▄︻═╦═══",
+          "name": "rifle_auto",
+          "aliases": [
+            "auto rifle",
+            "автомат",
+            "ружьё",
+            "ружье",
+            "оружие"
+          ]
+        },
+        {
+          "char": "▄︻═════",
+          "name": "rifle_cannon",
+          "aliases": [
+            "cannon",
+            "пушка",
+            "ружьё",
+            "ружье",
+            "оружие"
+          ]
+        },
+        {
+          "char": "▄︻芫══━一",
+          "name": "rifle_decor",
+          "aliases": [
+            "decor rifle",
+            "винтовка",
+            "ружьё",
+            "ружье",
+            "автомат"
           ]
         }
       ]
