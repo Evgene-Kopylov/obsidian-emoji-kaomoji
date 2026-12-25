@@ -1,9 +1,19 @@
-import { Notice, PluginSettingTab, Setting, type App } from "obsidian";
+import {
+	Notice,
+	PluginSettingTab,
+	Setting,
+	type App,
+	type ButtonComponent,
+	type SettingDefinition,
+	type SettingDefinitionItem,
+} from "obsidian";
 import { DEFAULT_SETTINGS, KAOMOJI_MAX_LENGTH } from "./constants";
 import kaomojiData from "./data/kaomoji.json";
 import type CustomEmojiPlugin from "./main";
 import { SKIN_TONE_OPTIONS, normalizeSkinTone } from "./skin-tone";
 import type { AnimationMode, EditingRenderMode } from "./types";
+
+const KAOMOJI_TOGGLE_KEY_PREFIX = "kaomoji:";
 
 interface KaomojiFile {
 	collections: Array<{
@@ -24,10 +34,21 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 		this.plugin = plugin;
 	}
 
+	private rerenderSettings(): void {
+		const tab = this as CustomEmojiSettingTab & { update?: () => void };
+		if (typeof tab.update === "function") tab.update();
+		else this.renderImperative();
+	}
+
+	private setDestructive(button: ButtonComponent): void {
+		const modern = button as ButtonComponent & { setDestructive?: () => ButtonComponent };
+		if (typeof modern.setDestructive === "function") modern.setDestructive();
+	}
+
 	private async refreshKaomoji(rerender = true): Promise<void> {
 		await this.plugin.refreshEmojiRegistry();
 		await this.plugin.saveSettings();
-		if (rerender) this.display();
+		if (rerender) this.rerenderSettings();
 	}
 
 	private async setKaomojiEnabled(char: string, enabled: boolean): Promise<void> {
@@ -36,6 +57,20 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 		else disabled.add(char);
 		this.plugin.settings.disabledKaomoji = [...disabled];
 		await this.refreshKaomoji(false);
+	}
+
+	private async deleteCustomKaomoji(index: number): Promise<void> {
+		this.plugin.settings.customKaomoji = this.plugin.settings.customKaomoji.filter(
+			(_, position) => position !== index,
+		);
+		await this.refreshKaomoji();
+	}
+
+	private async refreshNow(): Promise<void> {
+		await this.plugin.refreshEmojiRegistry();
+		this.plugin.refreshOpenViews();
+		new Notice(`Custom emojis refreshed (${this.plugin.registry.customByShortcode.size} found)`);
+		this.rerenderSettings();
 	}
 
 	private async addKaomoji(): Promise<void> {
@@ -76,7 +111,243 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 		await this.refreshKaomoji();
 	}
 
+	override getControlValue(key: string): unknown {
+		if (key.startsWith(KAOMOJI_TOGGLE_KEY_PREFIX)) {
+			const char = key.slice(KAOMOJI_TOGGLE_KEY_PREFIX.length);
+			return !this.plugin.settings.disabledKaomoji.includes(char);
+		}
+		switch (key) {
+			case "folderPath":
+				return this.plugin.settings.folderPath;
+			case "imageHeight":
+				return this.plugin.settings.imageHeight;
+			case "animation":
+				return this.plugin.settings.animation;
+			case "defaultSkinTone":
+				return String(this.plugin.settings.defaultSkinTone);
+			case "enableSuggester":
+				return this.plugin.settings.enableSuggester;
+			case "enableKaomoji":
+				return this.plugin.settings.enableKaomoji;
+			case "editingRenderMode":
+				return this.plugin.settings.editingRenderMode;
+			default:
+				return undefined;
+		}
+	}
+
+	override async setControlValue(key: string, value: unknown): Promise<void> {
+		if (key.startsWith(KAOMOJI_TOGGLE_KEY_PREFIX)) {
+			const char = key.slice(KAOMOJI_TOGGLE_KEY_PREFIX.length);
+			await this.setKaomojiEnabled(char, Boolean(value));
+			return;
+		}
+		switch (key) {
+			case "folderPath":
+				this.plugin.settings.folderPath =
+					typeof value === "string" && value.trim()
+						? value.trim()
+						: DEFAULT_SETTINGS.folderPath;
+				await this.plugin.ensureEmojiFolder();
+				await this.plugin.refreshEmojiRegistry();
+				await this.plugin.saveSettings();
+				return;
+			case "imageHeight":
+				this.plugin.settings.imageHeight =
+					typeof value === "string" && value.trim()
+						? value.trim()
+						: DEFAULT_SETTINGS.imageHeight;
+				await this.plugin.saveSettings();
+				return;
+			case "animation":
+				this.plugin.settings.animation = value as AnimationMode;
+				await this.plugin.saveSettings();
+				return;
+			case "defaultSkinTone":
+				this.plugin.settings.defaultSkinTone = normalizeSkinTone(Number(value));
+				await this.plugin.saveSettings();
+				return;
+			case "enableSuggester":
+				this.plugin.settings.enableSuggester = Boolean(value);
+				await this.plugin.saveSettings();
+				return;
+			case "enableKaomoji":
+				this.plugin.settings.enableKaomoji = Boolean(value);
+				await this.refreshKaomoji();
+				return;
+			case "editingRenderMode":
+				this.plugin.settings.editingRenderMode = value as EditingRenderMode;
+				await this.plugin.saveSettings();
+				return;
+		}
+	}
+
+	override getSettingDefinitions(): SettingDefinitionItem[] {
+		const builtIn = (kaomojiData as KaomojiFile).collections;
+		const builtInItems: SettingDefinition[] = [];
+		for (const collection of builtIn) {
+			for (const symbol of collection.symbols) {
+				builtInItems.push({
+					name: symbol.char,
+					desc: `${symbol.aliases.join(", ")} — ${collection.title}`,
+					control: {
+						type: "toggle",
+						key: `${KAOMOJI_TOGGLE_KEY_PREFIX}${symbol.char}`,
+					},
+				});
+			}
+		}
+
+		const skinToneOptions: Record<string, string> = {};
+		for (const option of SKIN_TONE_OPTIONS) {
+			skinToneOptions[String(option.value)] = option.label;
+		}
+
+		return [
+			{
+				name: "Emoji folder",
+				desc: "Vault folder containing your emoji images. Each collection is a subfolder with an index.json; the filename without extension is the :shortcode: name.",
+				control: {
+					type: "text",
+					key: "folderPath",
+					placeholder: "emojis",
+					defaultValue: DEFAULT_SETTINGS.folderPath,
+				},
+			},
+			{
+				name: "Image height",
+				desc: "CSS height for rendered emoji, e.g. 28px or 1.4em.",
+				control: {
+					type: "text",
+					key: "imageHeight",
+					placeholder: "28px",
+					defaultValue: DEFAULT_SETTINGS.imageHeight,
+				},
+			},
+			{
+				name: "Emoji animation",
+				desc: "By default emoji are static. Hover plays the animation only while the pointer is over it.",
+				control: {
+					type: "dropdown",
+					key: "animation",
+					options: { never: "Never", hover: "On hover", always: "Always" },
+					defaultValue: DEFAULT_SETTINGS.animation,
+				},
+			},
+			{
+				name: "Default skin tone",
+				desc: "Skin tone for standard emojis by default. Clicking a tone tile in the picker inserts that tone once.",
+				control: {
+					type: "dropdown",
+					key: "defaultSkinTone",
+					options: skinToneOptions,
+					defaultValue: String(DEFAULT_SETTINGS.defaultSkinTone),
+				},
+			},
+			{
+				name: "Show typeahead suggestions",
+				desc: "Pop up a suggestion list while typing a shortcode.",
+				control: {
+					type: "toggle",
+					key: "enableSuggester",
+					defaultValue: DEFAULT_SETTINGS.enableSuggester,
+				},
+			},
+			{
+				name: "Show kaomoji",
+				desc: "Built-in and custom kaomoji in search and the picker.",
+				control: {
+					type: "toggle",
+					key: "enableKaomoji",
+					defaultValue: DEFAULT_SETTINGS.enableKaomoji,
+				},
+			},
+			{
+				name: "Render while editing",
+				desc: "Reading mode always renders regardless of this setting.",
+				control: {
+					type: "dropdown",
+					key: "editingRenderMode",
+					options: {
+						always: "Always",
+						livePreview: "Live Preview only",
+						never: "Never",
+					},
+					defaultValue: DEFAULT_SETTINGS.editingRenderMode,
+				},
+			},
+			{
+				name: "Add kaomoji",
+				desc: `Kaomoji text and comma-separated aliases. Max ${KAOMOJI_MAX_LENGTH} characters.`,
+				render: (setting) => {
+					setting
+						.addText((text) =>
+							text
+								.setPlaceholder("(＾▽＾)")
+								.setValue(this.draftKaomojiChar)
+								.onChange((value) => {
+									this.draftKaomojiChar = value;
+								}),
+						)
+						.addText((text) =>
+							text
+								.setPlaceholder("радость, happy")
+								.setValue(this.draftKaomojiAliases)
+								.onChange((value) => {
+									this.draftKaomojiAliases = value;
+								}),
+						)
+						.addButton((button) =>
+							button
+								.setButtonText("Add")
+								.setCta()
+								.onClick(() => void this.addKaomoji()),
+						);
+				},
+			},
+			{
+				type: "list",
+				heading: "Custom kaomoji",
+				emptyState: "No custom kaomoji yet.",
+				items: this.plugin.settings.customKaomoji.map((item) => ({
+					name: item.char,
+					desc: item.aliases.join(", "),
+				})),
+				onDelete: (index) => {
+					void this.deleteCustomKaomoji(index);
+				},
+			},
+			{
+				type: "group",
+				heading: "Built-in kaomoji",
+				search: {
+					placeholder: "Filter kaomoji…",
+					match: (def, query) => {
+						const needle = query.trim().toLowerCase();
+						if (!needle) return true;
+						const desc = typeof def.desc === "string" ? def.desc : "";
+						return `${def.name} ${desc}`.toLowerCase().includes(needle);
+					},
+				},
+				items: builtInItems,
+			},
+			{
+				name: "Refresh now",
+				desc: `Сейчас загружено: ${this.plugin.registry.entries.length} эмодзи (${this.plugin.registry.customByShortcode.size} кастомных).`,
+				render: (setting) => {
+					setting.addButton((button) =>
+						button.setButtonText("Refresh").onClick(() => void this.refreshNow()),
+					);
+				},
+			},
+		];
+	}
+
 	override display(): void {
+		this.renderImperative();
+	}
+
+	private renderImperative(): void {
 		const { containerEl } = this;
 		containerEl.empty();
 
@@ -209,18 +480,12 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 				new Setting(containerEl)
 					.setName(item.char)
 					.setDesc(item.aliases.join(", "))
-					.addButton((button) =>
+					.addButton((button) => {
+						this.setDestructive(button);
 						button
 							.setButtonText("Delete")
-							.setWarning()
-							.onClick(async () => {
-								this.plugin.settings.customKaomoji =
-									this.plugin.settings.customKaomoji.filter(
-										(_, position) => position !== index,
-									);
-								await this.refreshKaomoji();
-							}),
-					);
+							.onClick(() => void this.deleteCustomKaomoji(index));
+					});
 			});
 		}
 
@@ -356,14 +621,7 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 				`Сейчас загружено: ${this.plugin.registry.entries.length} эмодзи (${this.plugin.registry.customByShortcode.size} кастомных).`,
 			)
 			.addButton((button) =>
-				button.setButtonText("Refresh").onClick(async () => {
-					await this.plugin.refreshEmojiRegistry();
-					this.plugin.refreshOpenViews();
-					new Notice(
-						`Custom emojis refreshed (${this.plugin.registry.customByShortcode.size} found)`,
-					);
-					this.display();
-				}),
+				button.setButtonText("Refresh").onClick(() => void this.refreshNow()),
 			);
 	}
 }
