@@ -2,7 +2,7 @@
 set -e
 
 VERSION="${VERSION:-$(node -p "require('./package.json').version")}"
-REPO="${GITHUB_OWNER:-Evgene-Kopylov}/${GITHUB_REPO:-obsidian-emoji-kaomoji-text-symbols}"
+REPO="${GITHUB_OWNER:-Evgene-Kopylov}/${GITHUB_REPO:-obsidian-emoji-kaomoji}"
 
 echo "Releasing version ${VERSION} to github.com/${REPO}"
 

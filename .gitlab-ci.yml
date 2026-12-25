@@ -8,7 +8,7 @@ variables:
     NODE_VERSION: "24-alpine"
     NPM_CONFIG_CACHE: "${CI_PROJECT_DIR}/.npm"
     GITHUB_OWNER: "Evgene-Kopylov"
-    GITHUB_REPO: "obsidian-emoji-kaomoji-text-symbols"
+    GITHUB_REPO: "obsidian-emoji-kaomoji"
 
 cache:
     key: "${CI_COMMIT_REF_SLUG}"

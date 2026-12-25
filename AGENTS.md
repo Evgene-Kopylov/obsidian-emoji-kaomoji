@@ -162,7 +162,7 @@ npm run build
 Vault для проверки:
 
 ```sh
-ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/obsidian-emoji-kaomoji-text-symbols"
+ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/obsidian-emoji-kaomoji"
 ```
 
 После `npm run build` плагин нужно перезагрузить (выключить/включить или перезапустить Obsidian).

@@ -79,7 +79,7 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 	override display(): void {
 		const { containerEl } = this;
 		containerEl.empty();
-		containerEl.createEl("h2", { text: "Emoji Kaomoji Text Symbols" });
+		containerEl.createEl("h2", { text: "emoji-kaomoji" });
 
 		new Setting(containerEl)
 			.setName("Emoji folder")

@@ -1,6 +1,6 @@
-# Emoji Kaomoji Text Symbols для Obsidian
+# emoji-kaomoji для Obsidian
 
-**Emoji Kaomoji Text Symbols** — инструмент для работы с эмодзи в Obsidian: поиск по `:` и вставка стандартных эмодзи, текстовых символов, каомодзи и, при желании, собственных коллекций картинок. Работает офлайн, заметка остаётся обычным текстом.
+**emoji-kaomoji** — инструмент для работы с эмодзи в Obsidian: поиск по `:` и вставка стандартных эмодзи, текстовых символов, каомодзи и, при желании, собственных коллекций картинок. Работает офлайн, заметка остаётся обычным текстом.
 
 ## Зачем это
 
@@ -112,7 +112,7 @@ npm test        # тесты, включая проверку читаемост
 Детали, формат индекса и статус требований — в [AGENTS.md](AGENTS.md). Скрипт для скачивания наборов из Telegram — `tools/tg_emoji.py`, сборка индексов — `tools/build_indexes.py`.
 
 ```sh
-ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/obsidian-emoji-kaomoji-text-symbols"
+ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/obsidian-emoji-kaomoji"
 ```
 
 ## Лицензия
