@@ -1,4 +1,4 @@
-# Local Custom Emojis для Obsidian
+# Emoji Kaomoji Text Symbols для Obsidian
 
 Плагин добавляет в Obsidian локальные эмодзи: стандартные эмодзи Unicode, текстовые символы, каомодзи и, при желании, собственные коллекции картинок. Сеть не используется.
 

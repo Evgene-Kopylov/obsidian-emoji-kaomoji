@@ -3,7 +3,7 @@ import process from "node:process";
 import { builtinModules } from "node:module";
 
 const banner = `/*
-Local Custom Emojis for Obsidian — GPL-3.0
+Emoji Kaomoji Text Symbols for Obsidian — GPL-3.0
 Собрано esbuild из src/. Не редактируйте main.js вручную.
 */`;
 

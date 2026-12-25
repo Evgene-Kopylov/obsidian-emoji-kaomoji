@@ -1,7 +1,7 @@
 {
-  "name": "local-custom-emojis",
+  "name": "emoji-kaomoji-text-symbols",
   "version": "1.3.0",
-  "description": "Local custom emoji collections for Obsidian",
+  "description": "Offline emoji library for Obsidian: standard emoji, text symbols, kaomoji and custom image collections",
   "main": "main.js",
   "scripts": {
     "dev": "node esbuild.config.mjs",

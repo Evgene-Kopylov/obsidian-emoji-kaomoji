@@ -1,9 +1,9 @@
 {
 	"id": "local-custom-emojis",
-	"name": "Local Custom Emojis",
+	"name": "Emoji Kaomoji Text Symbols",
 	"version": "1.3.0",
 	"minAppVersion": "1.5.0",
-	"description": "Render :shortcode: as an image from your vault folder, fully offline. The note stays as plain text.",
+	"description": "Offline emoji library for Obsidian: standard emoji, text symbols, kaomoji and optional custom image collections. The note stays as plain text.",
 	"author": "Evgene Kopylov",
 	"isDesktopOnly": false
 }
