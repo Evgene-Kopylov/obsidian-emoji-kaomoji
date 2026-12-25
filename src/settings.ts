@@ -35,14 +35,16 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 	}
 
 	private rerenderSettings(): void {
-		const tab = this as CustomEmojiSettingTab & { update?: () => void };
-		if (typeof tab.update === "function") tab.update();
+		// update() появился в Obsidian 1.13; на старых версиях перерисовываем вручную.
+		const update = (this as unknown as Record<string, unknown>)["update"];
+		if (typeof update === "function") update.call(this);
 		else this.renderImperative();
 	}
 
 	private setDestructive(button: ButtonComponent): void {
-		const modern = button as ButtonComponent & { setDestructive?: () => ButtonComponent };
-		if (typeof modern.setDestructive === "function") modern.setDestructive();
+		// setDestructive() появился в Obsidian 1.13; на старых версиях остаётся обычная кнопка.
+		const setDestructive = (button as unknown as Record<string, unknown>)["setDestructive"];
+		if (typeof setDestructive === "function") setDestructive.call(button);
 	}
 
 	private async refreshKaomoji(rerender = true): Promise<void> {
