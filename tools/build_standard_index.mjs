@@ -77,7 +77,7 @@ const data = {
 };
 
 mkdirSync("src/data", { recursive: true });
-writeFileSync("src/data/standard-emoji.json", JSON.stringify(data));
+writeFileSync("src/data/standard-emoji.json", `${JSON.stringify(data, null, 2)}\n`);
 
 const aliasesCount = emojis.reduce((sum, entry) => sum + entry.aliases.length, 0);
 console.log(`emoji: ${emojis.length}, aliases: ${aliasesCount}`);
