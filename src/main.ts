@@ -24,7 +24,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	override settings: CustomEmojiSettings = { ...DEFAULT_SETTINGS };
 	registry: EmojiRegistry = { entries: [], customByShortcode: new Map() };
 
-	private refreshTimer: ReturnType<typeof setTimeout> | null = null;
+	private refreshTimer: number | null = null;
 	/** Статичные первые кадры анимированных эмодзи: URL картинки -> data URL. */
 	private readonly stills = new Map<string, string>();
 
@@ -88,7 +88,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	}
 
 	override onunload(): void {
-		if (this.refreshTimer) clearTimeout(this.refreshTimer);
+		if (this.refreshTimer !== null) window.clearTimeout(this.refreshTimer);
 		document.documentElement.style.removeProperty("--ces-emoji-height");
 	}
 
@@ -138,10 +138,9 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 
 	scheduleRefresh(): void {
 		// Debounce, чтобы массовый импорт не вызывал пересканирование на каждый файл.
-		if (this.refreshTimer) clearTimeout(this.refreshTimer);
-		this.refreshTimer = setTimeout(async () => {
-			await this.refreshEmojiRegistry();
-			this.refreshOpenViews();
+		if (this.refreshTimer !== null) window.clearTimeout(this.refreshTimer);
+		this.refreshTimer = window.setTimeout(() => {
+			void this.refreshEmojiRegistry().then(() => this.refreshOpenViews());
 		}, 200);
 	}
 
@@ -187,7 +186,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 			try {
 				const buffer = await this.app.vault.adapter.readBinary(entry.path);
 				const bitmap = await createImageBitmap(new Blob([buffer], { type: mimeType(entry.path) }));
-				const canvas = document.createElement("canvas");
+				const canvas = createEl("canvas");
 				canvas.width = bitmap.width;
 				canvas.height = bitmap.height;
 
@@ -207,7 +206,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	}
 
 	createEmojiImg(emoji: CustomEmojiEntry): HTMLImageElement {
-		const img = document.createElement("img");
+		const img = createEl("img");
 		img.className = "ces-emoji";
 		if (emoji.monochrome) img.addClass(`is-mono-${emoji.monochrome}`);
 
@@ -268,7 +267,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 			let match: RegExpExecArray | null;
 			let lastIndex = 0;
 			let hasMatch = false;
-			const frag = document.createDocumentFragment();
+			const frag = createFragment();
 
 			while ((match = SHORTCODE_RE.exec(text))) {
 				const emoji = this.getEmoji(match[1]);
@@ -294,7 +293,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	 * текстом `:shortcode:`. Так копирование и средняя кнопка дают текст, а не URL.
 	 */
 	createReadingEmoji(emoji: CustomEmojiEntry): HTMLSpanElement {
-		const span = document.createElement("span");
+		const span = createEl("span");
 		span.className = "ces-emoji ces-emoji-reading";
 		if (emoji.monochrome) span.addClass(`is-mono-${emoji.monochrome}`);
 

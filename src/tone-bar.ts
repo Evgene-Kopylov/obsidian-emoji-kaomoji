@@ -14,11 +14,10 @@ export interface ToneBar {
 
 /** Узкие плитки тонов кожи: клик вставляет эмодзи с этим тоном. */
 export function createToneBar(onSelect: (tone: number) => void): ToneBar {
-	const el = document.createElement("div");
-	el.className = "ces-tone-bar";
+	const el = createDiv({ cls: "ces-tone-bar" });
 
 	for (let tone = 1; tone <= SKIN_TONE_COUNT; tone++) {
-		const button = document.createElement("button");
+		const button = createEl("button");
 		button.type = "button";
 		button.className = "ces-tone-swatch";
 		button.style.backgroundColor = SKIN_TONE_COLORS[tone - 1];

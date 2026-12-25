@@ -227,7 +227,7 @@ export async function loadRegistry(
 
 	const entries: EmojiEntry[] = [
 		...buildStandardEntries(),
-		...buildTextEntries(textSymbols as TextSymbolsFile),
+		...buildTextEntries(textSymbols),
 		...kaomojiEntries,
 		...uniqueCustom,
 	];

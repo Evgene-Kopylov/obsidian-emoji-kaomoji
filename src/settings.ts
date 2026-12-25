@@ -79,7 +79,7 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 	override display(): void {
 		const { containerEl } = this;
 		containerEl.empty();
-		containerEl.createEl("h2", { text: "emoji-kaomoji" });
+		new Setting(containerEl).setName("emoji-kaomoji").setHeading();
 
 		new Setting(containerEl)
 			.setName("Emoji folder")
@@ -178,7 +178,7 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 					}),
 			);
 
-		containerEl.createEl("h3", { text: "Custom kaomoji" });
+		new Setting(containerEl).setName("Custom kaomoji").setHeading();
 
 		new Setting(containerEl)
 			.setName("Add kaomoji")
@@ -253,7 +253,9 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 		}> = [];
 
 		for (const collection of builtIn) {
-			const heading = details.createEl("h4", { text: collection.title });
+			const heading = new Setting(details)
+				.setName(collection.title)
+				.setHeading().settingEl;
 			const enabledContainer = details.createDiv({ cls: "ces-kaomoji-group" });
 			const disabledDetails = details.createEl("details", {
 				cls: "ces-kaomoji-disabled",
@@ -320,7 +322,7 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 					const isDisabled = disabledNow.has(row.char);
 					if (isDisabled) groupDisabledCount += 1;
 					const matches = !query || row.text.includes(query);
-					row.el.style.display = matches ? "" : "none";
+					row.el.toggle(matches);
 					if (matches) {
 						if (isDisabled) disabledVisible = true;
 						else enabledVisible = true;
@@ -329,16 +331,16 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 
 				disabledCount += groupDisabledCount;
 				group.disabledSummary.setText(`Disabled (${groupDisabledCount})`);
-				group.disabledDetails.style.display = groupDisabledCount === 0 ? "none" : "";
+				group.disabledDetails.toggle(groupDisabledCount !== 0);
 
 				if (query) {
-					group.heading.style.display = enabledVisible || disabledVisible ? "" : "none";
-					group.enabled.style.display = enabledVisible ? "" : "none";
-					group.disabledDetails.style.display = disabledVisible ? "" : "none";
+					group.heading.toggle(enabledVisible || disabledVisible);
+					group.enabled.toggle(enabledVisible);
+					group.disabledDetails.toggle(disabledVisible);
 					group.disabledDetails.open = disabledVisible;
 				} else {
-					group.heading.style.display = "";
-					group.enabled.style.display = "";
+					group.heading.show();
+					group.enabled.show();
 					group.disabledDetails.open = this.openDisabledGroups.has(group.title);
 				}
 			}

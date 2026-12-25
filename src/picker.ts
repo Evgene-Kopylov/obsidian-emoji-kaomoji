@@ -95,9 +95,9 @@ export class EmojiPickerModal extends Modal {
 		this.selectedIndex = -1;
 		this.gridEl.empty();
 
-		const fragment = document.createDocumentFragment();
+		const fragment = createFragment();
 		entries.forEach((entry, index) => {
-			const item = document.createElement("button");
+			const item = createEl("button");
 			item.type = "button";
 			item.className = "ces-picker-item";
 			if (entry.kind === "standard" && entry.wide) {
@@ -119,7 +119,7 @@ export class EmojiPickerModal extends Modal {
 				img.addClass("ces-picker-img");
 				item.appendChild(img);
 			} else {
-				const span = document.createElement("span");
+				const span = createEl("span");
 				span.className = "ces-picker-char";
 				span.textContent = entryCharWithTone(entry, this.defaultTone);
 				item.appendChild(span);

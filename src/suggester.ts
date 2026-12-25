@@ -76,7 +76,7 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		const line = editor.getLine(cursor.line).slice(0, cursor.ch);
 
 		// Алиасы могут быть кириллическими, поэтому буквы — любые Unicode.
-		const match = line.match(/:([\p{L}\p{N}_+\-]+)$/u);
+		const match = line.match(/:([\p{L}\p{N}_+-]+)$/u);
 		if (!match) return null;
 
 		// Триггерим только на границе слова.
