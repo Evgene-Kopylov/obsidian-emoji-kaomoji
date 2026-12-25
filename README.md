@@ -112,7 +112,7 @@ npm test        # тесты, включая проверку читаемост
 Детали, формат индекса и статус требований — в [AGENTS.md](AGENTS.md). Скрипт для скачивания наборов из Telegram — `tools/tg_emoji.py`, сборка индексов — `tools/build_indexes.py`.
 
 ```sh
-ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/my-obsidian-custom-emojis"
+ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/obsidian-emoji-kaomoji-text-symbols"
 ```
 
 ## Лицензия

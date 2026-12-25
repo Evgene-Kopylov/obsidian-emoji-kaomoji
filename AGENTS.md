@@ -121,6 +121,8 @@ python3 tools/build_kaomoji.py
 - `src/data/kaomoji.json` — каомодзи по коллекциям; записи помечены `wide` для сетки.
 - `main.js` — артефакт сборки (esbuild), его загружает Obsidian; в git не хранится — собирается `npm run build`.
 - `esbuild.config.mjs`, `tsconfig.json`, `package.json` — сборка и зависимости.
+- `.gitlab-ci.yml` — CI: тесты, typecheck, сборка и релиз на GitHub.
+- `scripts/release-to-github.sh` — создание GitHub release и загрузка `main.js`, `manifest.json`, `styles.css`.
 - `styles.css` — стили эмодзи, подсказок и пикера.
 - `emoji_collections/` — скачанные коллекции; коммитятся вместе с `index.json`.
 - `tools/tg_emoji.py` — скачивание кастомных эмодзи из Telegram и конвертация в локальные форматы (`.tgs`/`.webm` → анимированный WebP). Поддерживает прокси через `--proxy` или `TG_PROXY=socks5://host:port` (нужен `python-socks`).
@@ -160,7 +162,7 @@ npm run build
 Vault для проверки:
 
 ```sh
-ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/my-obsidian-custom-emojis"
+ln -s "$PWD" "/home/death/obsidian-vault/.obsidian/plugins/obsidian-emoji-kaomoji-text-symbols"
 ```
 
 После `npm run build` плагин нужно перезагрузить (выключить/включить или перезапустить Obsidian).
@@ -186,6 +188,14 @@ npm run build
 node --check main.js
 python3 -m py_compile tools/build_indexes.py tools/build_kaomoji.py
 ```
+
+## CI и релизы
+
+GitLab CI запускает тесты, typecheck и production-сборку. На push в основную ветку берётся последний тег, и `scripts/release-to-github.sh` публикует GitHub release с `main.js`, `manifest.json` и `styles.css`; затем ветка пушится в GitHub.
+
+- Тег должен совпадать с версией в `manifest.json` без префикса `v` (в `.npmrc` уже `tag-version-prefix=`).
+- В GitLab CI/CD должна быть задана переменная `GITHUB_TOKEN` с доступом к репозиторию.
+- Владелец и имя GitHub-репозитория заданы в переменных `GITHUB_OWNER` и `GITHUB_REPO` в `.gitlab-ci.yml`.
 
 ## Планы
 
