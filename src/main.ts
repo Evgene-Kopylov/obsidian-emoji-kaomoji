@@ -293,7 +293,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	 * текстом `:shortcode:`. Так копирование и средняя кнопка дают текст, а не URL.
 	 */
 	createReadingEmoji(emoji: CustomEmojiEntry): HTMLSpanElement {
-		const span = createEl("span");
+		const span = createSpan();
 		span.className = "ces-emoji ces-emoji-reading";
 		if (emoji.monochrome) span.addClass(`is-mono-${emoji.monochrome}`);
 

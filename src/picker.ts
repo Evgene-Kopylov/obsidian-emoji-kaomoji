@@ -119,7 +119,7 @@ export class EmojiPickerModal extends Modal {
 				img.addClass("ces-picker-img");
 				item.appendChild(img);
 			} else {
-				const span = createEl("span");
+				const span = createSpan();
 				span.className = "ces-picker-char";
 				span.textContent = entryCharWithTone(entry, this.defaultTone);
 				item.appendChild(span);
