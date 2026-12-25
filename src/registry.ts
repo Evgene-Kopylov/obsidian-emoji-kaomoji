@@ -21,7 +21,7 @@ import type {
 } from "./types";
 
 interface StandardIndexFile {
-	emojis: Array<{ emoji: string; name: string; aliases: string[] }>;
+	emojis: Array<{ emoji: string; name: string; aliases: string[]; skinTones?: string[] }>;
 }
 
 interface TextSymbolsFile {
@@ -38,6 +38,7 @@ function buildStandardEntries(): StandardEmojiEntry[] {
 		displayName: entry.name,
 		aliases: entry.aliases,
 		collection: STANDARD_COLLECTION,
+		skinTones: entry.skinTones,
 	}));
 }
 

@@ -7,6 +7,8 @@ import {
 import { gridDirection, kaomojiGridSpan, moveGridIndexBySpans } from "./grid";
 import { entryInsertText } from "./insert";
 import { matchEntries } from "./search";
+import { entryCharWithTone } from "./skin-tone";
+import { createToneBar, type ToneBar } from "./tone-bar";
 import type { EmojiEntry, EmojiHost } from "./types";
 
 const SEARCH_DEBOUNCE_MS = 120;
@@ -19,8 +21,13 @@ export class EmojiPickerModal extends Modal {
 	private readonly host: EmojiHost;
 	private searchEl!: HTMLInputElement;
 	private gridEl!: HTMLElement;
+	private statusEl!: HTMLElement;
+	private statusTextEl!: HTMLElement;
+	private toneBar!: ToneBar;
 	private results: EmojiEntry[] = [];
 	private selectedIndex = -1;
+	private currentEntry: EmojiEntry | undefined;
+	private tone = 0;
 	private filterTimer: number | null = null;
 
 	constructor(app: App, host: EmojiHost) {
@@ -45,6 +52,12 @@ export class EmojiPickerModal extends Modal {
 
 		this.gridEl = contentEl.createDiv({ cls: "ces-picker-grid" });
 		this.gridEl.addEventListener("keydown", (event) => this.onGridKeyDown(event));
+
+		this.statusEl = contentEl.createDiv({ cls: "ces-picker-status" });
+		this.statusTextEl = this.statusEl.createSpan({ cls: "ces-picker-status-text" });
+		this.toneBar = createToneBar((tone) => this.setTone(tone));
+		this.statusEl.appendChild(this.toneBar.el);
+
 		this.render(this.host.registry.entries);
 		this.searchEl.focus();
 	}
@@ -105,15 +118,45 @@ export class EmojiPickerModal extends Modal {
 			} else {
 				const span = document.createElement("span");
 				span.className = "ces-picker-char";
-				span.textContent = entry.char;
+				span.textContent = entryCharWithTone(entry, this.tone);
 				item.appendChild(span);
 			}
 
+			item.addEventListener("mouseenter", () => this.showStatus(entry));
 			item.addEventListener("click", () => this.insert(entry));
 			fragment.appendChild(item);
 		});
 
 		this.gridEl.appendChild(fragment);
+		this.showStatus(entries[0]);
+	}
+
+	private showStatus(entry: EmojiEntry | undefined): void {
+		this.currentEntry = entry;
+		this.statusTextEl.setText(entry ? this.statusLabel(entry) : "");
+		this.toneBar.update(entry, this.tone);
+	}
+
+	private statusLabel(entry: EmojiEntry): string {
+		if (entry.kind === "standard" && entry.wide) return entry.char;
+		return `:${entry.displayName}:`;
+	}
+
+	private setTone(tone: number): void {
+		if (this.tone === tone) return;
+		this.tone = tone;
+		this.updateTonePreviews();
+		this.toneBar.update(this.currentEntry, this.tone);
+	}
+
+	private updateTonePreviews(): void {
+		const items = this.gridEl.querySelectorAll<HTMLElement>(".ces-picker-item");
+		items.forEach((item, index) => {
+			const entry = this.results[index];
+			if (!entry || entry.kind !== "standard") return;
+			const charEl = item.querySelector<HTMLElement>(".ces-picker-char");
+			if (charEl) charEl.textContent = entryCharWithTone(entry, this.tone);
+		});
 	}
 
 	private clearSelection(): void {
@@ -197,6 +240,7 @@ export class EmojiPickerModal extends Modal {
 		const target = items[clamped];
 		target?.scrollIntoView({ block: "nearest" });
 		if (focus) target?.focus();
+		this.showStatus(this.results[clamped]);
 	}
 
 	private insert(entry: EmojiEntry): void {
@@ -206,7 +250,7 @@ export class EmojiPickerModal extends Modal {
 			return;
 		}
 
-		const text = entryInsertText(entry);
+		const text = entryInsertText(entry, this.tone);
 		view.editor.replaceSelection(text);
 		view.editor.focus();
 		this.close();

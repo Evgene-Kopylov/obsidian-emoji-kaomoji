@@ -60,7 +60,14 @@ for (const entry of ordered) {
 	const name = (names[0] ?? entry.hexcode).toLowerCase();
 	if (aliases.size === 0) aliases.add(name);
 
-	emojis.push({ emoji: entry.emoji, name, aliases: [...aliases] });
+	const record = { emoji: entry.emoji, name, aliases: [...aliases] };
+	const skinTones = (entry.skins ?? [])
+		.filter((skin) => skin.tone >= 1 && skin.tone <= 5)
+		.sort((a, b) => a.tone - b.tone)
+		.map((skin) => skin.emoji);
+	if (skinTones.length === 5) record.skinTones = skinTones;
+
+	emojis.push(record);
 }
 
 const data = {

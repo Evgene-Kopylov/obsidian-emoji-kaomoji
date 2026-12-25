@@ -74,6 +74,25 @@ describe("реестр", () => {
 		).toBe(true);
 	});
 
+	it("добавляет варианты тонов кожи к поддерживающим эмодзи", async () => {
+		const registry = await loadRegistry(app as never, "emojis");
+		const thumbsUp = registry.entries.find(
+			(entry) => entry.kind === "standard" && entry.char === "👍",
+		);
+		const herb = registry.entries.find(
+			(entry) => entry.kind === "standard" && entry.char === "🌿",
+		);
+
+		expect(thumbsUp?.kind === "standard" ? thumbsUp.skinTones : undefined).toEqual([
+			"👍🏻",
+			"👍🏼",
+			"👍🏽",
+			"👍🏾",
+			"👍🏿",
+		]);
+		expect(herb?.kind === "standard" ? herb.skinTones : undefined).toBeUndefined();
+	});
+
 	it("добавляет свои каомодзи отдельной коллекцией", async () => {
 		const registry = await loadRegistry(app as never, "emojis", {
 			customKaomoji: [{ char: "(^своя^)", aliases: ["своя", "custom"] }],

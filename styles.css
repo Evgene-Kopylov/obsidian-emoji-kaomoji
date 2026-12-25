@@ -103,14 +103,22 @@
 	white-space: nowrap;
 }
 
-/* Текстовый код выделенного эмодзи под сеткой подсказок. */
+/* Текстовый код выделенного эмодзи и тоны кожи под сеткой подсказок. */
 .ces-suggest-status {
 	flex: 0 0 auto;
+	display: flex;
+	align-items: center;
+	gap: 8px;
 	padding: 6px 10px;
 	font-size: 14px;
 	line-height: 1.4;
 	color: var(--text-muted);
 	border-top: 1px solid var(--background-modifier-border);
+}
+
+.ces-suggest-status-text {
+	flex: 1 1 auto;
+	min-width: 0;
 	text-align: left;
 	user-select: text;
 	white-space: nowrap;
@@ -168,6 +176,64 @@
 .ces-picker-char {
 	font-size: 24px;
 	line-height: 1;
+}
+
+/* Строка текстовой расшифровки под сеткой окна выбора. */
+.ces-picker-status {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-top: 0.5em;
+	padding-top: 0.5em;
+	border-top: 1px solid var(--background-modifier-border);
+	font-size: 14px;
+	line-height: 1.4;
+	color: var(--text-muted);
+	min-height: 1.4em;
+}
+
+.ces-picker-status-text {
+	flex: 1 1 auto;
+	min-width: 0;
+	user-select: text;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+/* Узкие плитки тона кожи: прижаты к правому краю строки. */
+.ces-tone-bar {
+	display: flex;
+	align-items: center;
+	gap: 2px;
+	margin-left: auto;
+	flex: 0 0 auto;
+}
+
+.ces-tone-bar.is-hidden {
+	display: none;
+}
+
+.ces-tone-swatch {
+	width: 12px;
+	height: 20px;
+	min-width: 0;
+	padding: 0;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: 3px;
+	box-shadow: none;
+	cursor: pointer;
+	flex: 0 0 auto;
+}
+
+.ces-tone-swatch:hover {
+	filter: brightness(1.06);
+}
+
+.ces-tone-swatch.is-active {
+	box-shadow: 0 0 0 2px var(--interactive-accent);
+	position: relative;
+	z-index: 1;
 }
 
 /* Каомодзи в пикере: ширина по длине, не больше KAOMOJI_PICKER_SPAN. */

@@ -1,15 +1,17 @@
 import { describe, expect, it } from "vitest";
 import { entryInsertText } from "../src/insert";
 import { escapeKaomoji } from "../src/kaomoji";
+import { entryCharWithTone, hasSkinTones } from "../src/skin-tone";
 import type { CustomEmojiEntry, StandardEmojiEntry } from "../src/types";
 
-function standard(char: string, wide = false): StandardEmojiEntry {
+function standard(char: string, wide = false, skinTones?: string[]): StandardEmojiEntry {
 	return {
 		kind: "standard",
 		char,
 		displayName: "test",
 		aliases: ["test"],
 		collection: "Test",
+		skinTones,
 		wide: wide || undefined,
 	};
 }
@@ -54,5 +56,28 @@ describe("entryInsertText", () => {
 
 	it("широкая запись без спецсимволов не меняется", () => {
 		expect(entryInsertText(standard("(＾▽＾)", true))).toBe("(＾▽＾)");
+	});
+
+	it("эмодзи с тоном кожи вставляет выбранный вариант", () => {
+		const tones = ["👍🏻", "👍🏼", "👍🏽", "👍🏾", "👍🏿"];
+		expect(entryInsertText(standard("👍", false, tones), 3)).toBe("👍🏽");
+		expect(entryInsertText(standard("👍", false, tones), 0)).toBe("👍");
+	});
+});
+
+describe("skin-tone", () => {
+	const tones = ["👍🏻", "👍🏼", "👍🏽", "👍🏾", "👍🏿"];
+
+	it("определяет поддержку тона кожи", () => {
+		expect(hasSkinTones(standard("👍", false, tones))).toBe(true);
+		expect(hasSkinTones(standard("✝"))).toBe(false);
+	});
+
+	it("возвращает вариант тона и откатывается к базовому символу", () => {
+		const entry = standard("👍", false, tones);
+		expect(entryCharWithTone(entry, 1)).toBe("👍🏻");
+		expect(entryCharWithTone(entry, 5)).toBe("👍🏿");
+		expect(entryCharWithTone(entry, 0)).toBe("👍");
+		expect(entryCharWithTone(entry, 6)).toBe("👍");
 	});
 });

@@ -56,6 +56,8 @@ export interface CustomEmojiEntry extends EmojiEntryBase {
 export interface StandardEmojiEntry extends EmojiEntryBase {
 	kind: "standard";
 	char: string;
+	/** Пять вариантов тона кожи (🏻🏼🏽🏾🏿) для эмодзи, которые их поддерживают. */
+	skinTones?: string[];
 	/** Многосимвольный текстовый смайлик: в сетке занимает несколько колонок. */
 	wide?: boolean;
 }

@@ -176,6 +176,21 @@ describe("EmojiSuggest: навигация по сетке и вставка", (
 		expect(editor.replaceRange).toHaveBeenCalledWith("✝", { line: 0, ch: 0 }, { line: 0, ch: 6 });
 	});
 
+	it("вставляет выбранный тон кожи", () => {
+		const standard = {
+			kind: "standard",
+			char: "👍",
+			displayName: "+1",
+			aliases: ["like"],
+			collection: "Standard",
+			skinTones: ["👍🏻", "👍🏼", "👍🏽", "👍🏾", "👍🏿"],
+		};
+		(suggest as unknown as { tone: number }).tone = 2;
+		suggest.selectSuggestion(standard as never, {} as MouseEvent);
+
+		expect(editor.replaceRange).toHaveBeenCalledWith("👍🏼", { line: 0, ch: 0 }, { line: 0, ch: 6 });
+	});
+
 	it("каомодзи вставляется с экранированием Markdown", () => {
 		const kaomoji = {
 			kind: "standard",
