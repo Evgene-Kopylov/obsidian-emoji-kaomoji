@@ -7,8 +7,6 @@ stages:
 variables:
     NODE_VERSION: "24-alpine"
     NPM_CONFIG_CACHE: "${CI_PROJECT_DIR}/.npm"
-    GITHUB_OWNER: "Evgene-Kopylov"
-    GITHUB_REPO: "obsidian-emoji-kaomoji"
 
 cache:
     key: "${CI_COMMIT_REF_SLUG}"
@@ -72,7 +70,9 @@ release_to_github:
     rules:
         - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"
     variables:
-        GIT_DEPTH: 0
+        GITHUB_OWNER: "Evgene-Kopylov"
+        GITHUB_REPO: "obsidian-emoji-kaomoji"
+        GIT_DEPTH: 0 # Чтобы git fetch --tags видел все теги
     needs:
         - plugin-build
     before_script:
@@ -80,6 +80,8 @@ release_to_github:
         - apk add --no-cache git curl jq file bash
     script: |
         git fetch --tags
+        git remote add github "https://oauth2:${GITHUB_TOKEN}@github.com/${GITHUB_OWNER}/${GITHUB_REPO}"
+        git push github --tags --force
         LATEST_TAG=$(git tag --sort=-v:refname | head -n1)
         echo "Последний тег: $LATEST_TAG"
         export VERSION="$LATEST_TAG"
@@ -97,12 +99,14 @@ push_to_github:
     variables:
         GIT_STRATEGY: clone
         GIT_DEPTH: 0
-        REPO_OWNER: "${GITHUB_OWNER}"
-        REPO_NAME: "${GITHUB_REPO}"
+        REPO_OWNER: "Evgene-Kopylov"
+        REPO_NAME: "obsidian-emoji-kaomoji"
     before_script:
         - apk update
         - apk add --no-cache git curl jq zip
     script:
+        - git fetch --tags
         - git remote add github "https://oauth2:${GITHUB_TOKEN}@github.com/${REPO_OWNER}/${REPO_NAME}"
         - git push github HEAD:refs/heads/main --force
+        - git push github --tags --force
     timeout: 10m
