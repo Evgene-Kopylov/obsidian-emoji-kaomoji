@@ -6,6 +6,7 @@ import { normalizeCustomKaomoji, normalizeDisabledKaomoji } from "./kaomoji";
 import { EmojiPickerModal } from "./picker";
 import { loadRegistry } from "./registry";
 import { CustomEmojiSettingTab } from "./settings";
+import { normalizeSkinTone } from "./skin-tone";
 import { EmojiSuggest } from "./suggester";
 import type { CustomEmojiEntry, CustomEmojiSettings, EmojiHost, EmojiRegistry } from "./types";
 
@@ -105,6 +106,7 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 		}
 
 		this.settings.disabledKaomoji = normalizeDisabledKaomoji(this.settings.disabledKaomoji);
+		this.settings.defaultSkinTone = normalizeSkinTone(this.settings.defaultSkinTone);
 	}
 
 	async saveSettings(): Promise<void> {

@@ -28,6 +28,7 @@ export const DEFAULT_SETTINGS: CustomEmojiSettings = {
 	customKaomoji: [],
 	disabledKaomoji: [...DEFAULT_DISABLED_KAOMOJI],
 	kaomojiDefaultsApplied: false,
+	defaultSkinTone: 0,
 };
 
 export const IMAGE_EXTENSIONS = new Set(["png", "gif", "jpg", "jpeg", "webp", "svg", "avif"]);

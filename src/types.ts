@@ -28,6 +28,8 @@ export interface CustomEmojiSettings {
 	disabledKaomoji: string[];
 	/** Применены ли умолчания: 1–2 ходовых каомодзи на коллекцию. */
 	kaomojiDefaultsApplied: boolean;
+	/** Тон кожи по умолчанию для стандартных эмодзи: 0 — без тона, 1–5 — оттенки. */
+	defaultSkinTone: number;
 }
 
 interface EmojiEntryBase {

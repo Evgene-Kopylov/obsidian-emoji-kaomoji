@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { entryInsertText } from "../src/insert";
 import { escapeKaomoji } from "../src/kaomoji";
-import { entryCharWithTone, hasSkinTones } from "../src/skin-tone";
+import { entryCharWithTone, hasSkinTones, normalizeSkinTone } from "../src/skin-tone";
 import type { CustomEmojiEntry, StandardEmojiEntry } from "../src/types";
 
 function standard(char: string, wide = false, skinTones?: string[]): StandardEmojiEntry {
@@ -79,5 +79,14 @@ describe("skin-tone", () => {
 		expect(entryCharWithTone(entry, 5)).toBe("👍🏿");
 		expect(entryCharWithTone(entry, 0)).toBe("👍");
 		expect(entryCharWithTone(entry, 6)).toBe("👍");
+	});
+
+	it("нормализует тон из настроек", () => {
+		expect(normalizeSkinTone(0)).toBe(0);
+		expect(normalizeSkinTone(5)).toBe(5);
+		expect(normalizeSkinTone(6)).toBe(0);
+		expect(normalizeSkinTone(-1)).toBe(0);
+		expect(normalizeSkinTone(1.5)).toBe(0);
+		expect(normalizeSkinTone(undefined)).toBe(0);
 	});
 });

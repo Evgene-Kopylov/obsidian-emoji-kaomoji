@@ -2,6 +2,7 @@ import { Notice, PluginSettingTab, Setting, type App } from "obsidian";
 import { DEFAULT_SETTINGS, KAOMOJI_MAX_LENGTH } from "./constants";
 import kaomojiData from "./data/kaomoji.json";
 import type CustomEmojiPlugin from "./main";
+import { SKIN_TONE_OPTIONS, normalizeSkinTone } from "./skin-tone";
 import type { AnimationMode, EditingRenderMode } from "./types";
 
 interface KaomojiFile {
@@ -124,6 +125,23 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 						await this.plugin.saveSettings();
 					}),
 			);
+
+		new Setting(containerEl)
+			.setName("Default skin tone")
+			.setDesc(
+				"Skin tone for standard emojis by default. Clicking a tone tile in the picker inserts that tone once.",
+			)
+			.addDropdown((dropdown) => {
+				for (const option of SKIN_TONE_OPTIONS) {
+					dropdown.addOption(String(option.value), option.label);
+				}
+				dropdown
+					.setValue(String(this.plugin.settings.defaultSkinTone))
+					.onChange(async (value) => {
+						this.plugin.settings.defaultSkinTone = normalizeSkinTone(Number(value));
+						await this.plugin.saveSettings();
+					});
+			});
 
 		new Setting(containerEl)
 			.setName("Show typeahead suggestions")

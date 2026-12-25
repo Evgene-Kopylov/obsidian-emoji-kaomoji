@@ -77,6 +77,7 @@ function makeHost(entries: CustomEmojiEntry[]): EmojiHost {
 			enableSuggester: true,
 			editingRenderMode: "always",
 			animation: "never",
+			defaultSkinTone: 0,
 		},
 		registry: { entries, customByShortcode: new Map(entries.map((e) => [e.displayName, e])) },
 		getEmoji: () => undefined,
@@ -176,7 +177,7 @@ describe("EmojiSuggest: навигация по сетке и вставка", (
 		expect(editor.replaceRange).toHaveBeenCalledWith("✝", { line: 0, ch: 0 }, { line: 0, ch: 6 });
 	});
 
-	it("вставляет выбранный тон кожи", () => {
+	it("вставляет тон кожи по умолчанию", () => {
 		const standard = {
 			kind: "standard",
 			char: "👍",
@@ -185,7 +186,7 @@ describe("EmojiSuggest: навигация по сетке и вставка", (
 			collection: "Standard",
 			skinTones: ["👍🏻", "👍🏼", "👍🏽", "👍🏾", "👍🏿"],
 		};
-		(suggest as unknown as { tone: number }).tone = 2;
+		host.settings.defaultSkinTone = 2;
 		suggest.selectSuggestion(standard as never, {} as MouseEvent);
 
 		expect(editor.replaceRange).toHaveBeenCalledWith("👍🏼", { line: 0, ch: 0 }, { line: 0, ch: 6 });

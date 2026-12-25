@@ -7,7 +7,7 @@ import {
 import { gridDirection, kaomojiGridSpan, moveGridIndexBySpans } from "./grid";
 import { entryInsertText } from "./insert";
 import { matchEntries } from "./search";
-import { entryCharWithTone } from "./skin-tone";
+import { entryCharWithTone, normalizeSkinTone } from "./skin-tone";
 import { createToneBar, type ToneBar } from "./tone-bar";
 import type { EmojiEntry, EmojiHost } from "./types";
 
@@ -27,8 +27,11 @@ export class EmojiPickerModal extends Modal {
 	private results: EmojiEntry[] = [];
 	private selectedIndex = -1;
 	private currentEntry: EmojiEntry | undefined;
-	private tone = 0;
 	private filterTimer: number | null = null;
+
+	private get defaultTone(): number {
+		return normalizeSkinTone(this.host.settings.defaultSkinTone);
+	}
 
 	constructor(app: App, host: EmojiHost) {
 		super(app);
@@ -55,7 +58,7 @@ export class EmojiPickerModal extends Modal {
 
 		this.statusEl = contentEl.createDiv({ cls: "ces-picker-status" });
 		this.statusTextEl = this.statusEl.createSpan({ cls: "ces-picker-status-text" });
-		this.toneBar = createToneBar((tone) => this.setTone(tone));
+		this.toneBar = createToneBar((tone) => this.spawnWithTone(tone));
 		this.statusEl.appendChild(this.toneBar.el);
 
 		this.render(this.host.registry.entries);
@@ -118,7 +121,7 @@ export class EmojiPickerModal extends Modal {
 			} else {
 				const span = document.createElement("span");
 				span.className = "ces-picker-char";
-				span.textContent = entryCharWithTone(entry, this.tone);
+				span.textContent = entryCharWithTone(entry, this.defaultTone);
 				item.appendChild(span);
 			}
 
@@ -134,7 +137,7 @@ export class EmojiPickerModal extends Modal {
 	private showStatus(entry: EmojiEntry | undefined): void {
 		this.currentEntry = entry;
 		this.statusTextEl.setText(entry ? this.statusLabel(entry) : "");
-		this.toneBar.update(entry, this.tone);
+		this.toneBar.update(entry);
 	}
 
 	private statusLabel(entry: EmojiEntry): string {
@@ -142,21 +145,9 @@ export class EmojiPickerModal extends Modal {
 		return `:${entry.displayName}:`;
 	}
 
-	private setTone(tone: number): void {
-		if (this.tone === tone) return;
-		this.tone = tone;
-		this.updateTonePreviews();
-		this.toneBar.update(this.currentEntry, this.tone);
-	}
-
-	private updateTonePreviews(): void {
-		const items = this.gridEl.querySelectorAll<HTMLElement>(".ces-picker-item");
-		items.forEach((item, index) => {
-			const entry = this.results[index];
-			if (!entry || entry.kind !== "standard") return;
-			const charEl = item.querySelector<HTMLElement>(".ces-picker-char");
-			if (charEl) charEl.textContent = entryCharWithTone(entry, this.tone);
-		});
+	private spawnWithTone(tone: number): void {
+		const entry = this.currentEntry ?? this.results[this.selectedIndex] ?? this.results[0];
+		if (entry) this.insert(entry, tone);
 	}
 
 	private clearSelection(): void {
@@ -243,14 +234,14 @@ export class EmojiPickerModal extends Modal {
 		this.showStatus(this.results[clamped]);
 	}
 
-	private insert(entry: EmojiEntry): void {
+	private insert(entry: EmojiEntry, tone = this.defaultTone): void {
 		const view = this.app.workspace.getActiveViewOfType(MarkdownView);
 		if (!view) {
 			new Notice("Нет активного редактора");
 			return;
 		}
 
-		const text = entryInsertText(entry, this.tone);
+		const text = entryInsertText(entry, tone);
 		view.editor.replaceSelection(text);
 		view.editor.focus();
 		this.close();

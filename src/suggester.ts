@@ -20,7 +20,7 @@ import {
 } from "./grid";
 import { entryInsertText } from "./insert";
 import { matchEntries } from "./search";
-import { entryCharWithTone } from "./skin-tone";
+import { entryCharWithTone, normalizeSkinTone } from "./skin-tone";
 import { createToneBar, type ToneBar } from "./tone-bar";
 import type { EmojiSuggestion, EmojiHost } from "./types";
 
@@ -47,12 +47,14 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 	private statusTextEl: HTMLElement | null = null;
 	private statusEntry: EmojiSuggestion | undefined;
 	private toneBar: ToneBar | null = null;
-	private tone = 0;
-	private charEls = new Map<EmojiSuggestion, HTMLElement>();
 	private gridKeysRegistered = false;
 
 	constructor(private readonly host: EmojiHost) {
 		super(host.app);
+	}
+
+	private get defaultTone(): number {
+		return normalizeSkinTone(this.host.settings.defaultSkinTone);
 	}
 
 	private get nativeSuggest(): NativeSuggest | undefined {
@@ -98,7 +100,6 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		);
 
 		// Показываем в пределах лимита Obsidian (по умолчанию 100); лишнее прокручивается.
-		this.charEls.clear();
 		this.entries = matches.slice(0, this.limit).map((match) => ({
 			...match.entry,
 			matchedAlias: match.alias,
@@ -141,11 +142,10 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 			img.alt = "";
 			el.appendChild(img);
 		} else {
-			const span = el.createSpan({
+			el.createSpan({
 				cls: "ces-emoji-char",
-				text: entryCharWithTone(emoji, this.tone),
+				text: entryCharWithTone(emoji, this.defaultTone),
 			});
-			this.charEls.set(emoji, span);
 		}
 
 		el.addEventListener("mouseenter", () => this.updateStatus(emoji));
@@ -219,7 +219,7 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		if (this.statusEl?.parentElement === container) return;
 		this.statusEl = container.createDiv({ cls: "ces-suggest-status" });
 		this.statusTextEl = this.statusEl.createSpan({ cls: "ces-suggest-status-text" });
-		this.toneBar = createToneBar((tone) => this.setTone(tone));
+		this.toneBar = createToneBar((tone) => this.spawnWithTone(tone));
 		this.statusEl.appendChild(this.toneBar.el);
 		this.updateStatus(this.statusEntry ?? this.entries[0]);
 	}
@@ -229,34 +229,33 @@ export class EmojiSuggest extends EditorSuggest<EmojiSuggestion> {
 		if (!this.statusEl || !this.statusTextEl) return;
 		if (!entry) {
 			this.statusTextEl.setText("");
-			this.toneBar?.update(undefined, this.tone);
+			this.toneBar?.update(undefined);
 			return;
 		}
 
 		// У каомодзи нет shortcode: показываем сам смайлик, а не имя-алиас.
 		const label = entry.kind === "standard" && entry.wide ? entry.char : `:${entry.displayName}:`;
 		this.statusTextEl.setText(label);
-		this.toneBar?.update(entry, this.tone);
+		this.toneBar?.update(entry);
 	}
 
-	private setTone(tone: number): void {
-		if (this.tone === tone) return;
-		this.tone = tone;
-		for (const [entry, charEl] of this.charEls) {
-			if (entry.kind === "standard") {
-				charEl.textContent = entryCharWithTone(entry, this.tone);
-			}
-		}
-		this.updateStatus(this.statusEntry);
-	}
-
-	override selectSuggestion(emoji: EmojiSuggestion, _evt: MouseEvent | KeyboardEvent): void {
+	private insertEntry(entry: EmojiSuggestion, tone: number): void {
 		const context = this.context;
 		if (!context) return;
 
 		const { editor, start, end } = context;
-		const inserted = entryInsertText(emoji, this.tone);
+		const inserted = entryInsertText(entry, tone);
 		editor.replaceRange(inserted, start, end);
 		editor.setCursor({ line: start.line, ch: start.ch + inserted.length });
+	}
+
+	private spawnWithTone(tone: number): void {
+		if (!this.statusEntry) return;
+		this.insertEntry(this.statusEntry, tone);
+		this.close();
+	}
+
+	override selectSuggestion(emoji: EmojiSuggestion, _evt: MouseEvent | KeyboardEvent): void {
+		this.insertEntry(emoji, this.defaultTone);
 	}
 }

@@ -230,10 +230,9 @@
 	filter: brightness(1.06);
 }
 
-.ces-tone-swatch.is-active {
-	box-shadow: 0 0 0 2px var(--interactive-accent);
-	position: relative;
-	z-index: 1;
+.ces-tone-swatch:focus-visible {
+	outline: 2px solid var(--interactive-accent);
+	outline-offset: 1px;
 }
 
 /* Каомодзи в пикере: ширина по длине, не больше KAOMOJI_PICKER_SPAN. */
