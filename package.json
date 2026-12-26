@@ -1,6 +1,6 @@
 {
   "name": "emoji-kaomoji",
-  "version": "1.3.8",
+  "version": "1.3.9",
   "description": "Emoji toolkit: search and insert standard emoji, text symbols, kaomoji, skin tones and custom image collections. Works offline",
   "main": "main.js",
   "scripts": {
