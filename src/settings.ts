@@ -2,9 +2,10 @@ import {
 	Notice,
 	PluginSettingTab,
 	Setting,
+	SettingPage,
+	requireApiVersion,
 	type App,
 	type ButtonComponent,
-	type SettingDefinition,
 	type SettingDefinitionItem,
 } from "obsidian";
 import { DEFAULT_SETTINGS, KAOMOJI_MAX_LENGTH } from "./constants";
@@ -183,22 +184,23 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 		}
 	}
 
-	override getSettingDefinitions(): SettingDefinitionItem[] {
-		const builtIn = (kaomojiData as KaomojiFile).collections;
-		const builtInItems: SettingDefinition[] = [];
-		for (const collection of builtIn) {
-			for (const symbol of collection.symbols) {
-				builtInItems.push({
-					name: symbol.char,
-					desc: `${symbol.aliases.join(", ")} — ${collection.title}`,
-					control: {
-						type: "toggle",
-						key: `${KAOMOJI_TOGGLE_KEY_PREFIX}${symbol.char}`,
-					},
-				});
-			}
-		}
+	private createKaomojiSettingsPage(): SettingPage {
+		if (requireApiVersion("1.13.0")) {
+			const tab = this;
+			class KaomojiSettingsPage extends SettingPage {
+			override title = "Kaomoji";
 
+				display(): void {
+					this.containerEl.empty();
+					tab.renderKaomojiSettings(this.containerEl);
+				}
+			}
+			return new KaomojiSettingsPage();
+		}
+		throw new Error("Kaomoji settings page requires Obsidian 1.13.0 or later");
+	}
+
+	override getSettingDefinitions(): SettingDefinitionItem[] {
 		const skinToneOptions: Record<string, string> = {};
 		for (const option of SKIN_TONE_OPTIONS) {
 			skinToneOptions[String(option.value)] = option.label;
@@ -255,15 +257,6 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 				},
 			},
 			{
-				name: "Show kaomoji",
-				desc: "Built-in and custom kaomoji in search and the picker.",
-				control: {
-					type: "toggle",
-					key: "enableKaomoji",
-					defaultValue: DEFAULT_SETTINGS.enableKaomoji,
-				},
-			},
-			{
 				name: "Render while editing",
 				desc: "Reading mode always renders regardless of this setting.",
 				control: {
@@ -278,59 +271,25 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 				},
 			},
 			{
-				name: "Add kaomoji",
-				desc: `Kaomoji text and comma-separated aliases. Max ${KAOMOJI_MAX_LENGTH} characters.`,
-				render: (setting) => {
-					setting
-						.addText((text) =>
-							text
-								.setPlaceholder("(＾▽＾)")
-								.setValue(this.draftKaomojiChar)
-								.onChange((value) => {
-									this.draftKaomojiChar = value;
-								}),
-						)
-						.addText((text) =>
-							text
-								.setPlaceholder("радость, happy")
-								.setValue(this.draftKaomojiAliases)
-								.onChange((value) => {
-									this.draftKaomojiAliases = value;
-								}),
-						)
-						.addButton((button) =>
-							button
-								.setButtonText("Add")
-								.setCta()
-								.onClick(() => void this.addKaomoji()),
-						);
-				},
-			},
-			{
-				type: "list",
-				heading: "Custom kaomoji",
-				emptyState: "No custom kaomoji yet.",
-				items: this.plugin.settings.customKaomoji.map((item) => ({
-					name: item.char,
-					desc: item.aliases.join(", "),
-				})),
-				onDelete: (index) => {
-					void this.deleteCustomKaomoji(index);
-				},
-			},
-			{
 				type: "group",
-				heading: "Built-in kaomoji",
-				search: {
-					placeholder: "Filter kaomoji…",
-					match: (def, query) => {
-						const needle = query.trim().toLowerCase();
-						if (!needle) return true;
-						const desc = typeof def.desc === "string" ? def.desc : "";
-						return `${def.name} ${desc}`.toLowerCase().includes(needle);
+				heading: "Kaomoji",
+				items: [
+					{
+						name: "Show kaomoji",
+						desc: "Built-in and custom kaomoji in search and the picker.",
+						control: {
+							type: "toggle",
+							key: "enableKaomoji",
+							defaultValue: DEFAULT_SETTINGS.enableKaomoji,
+						},
 					},
-				},
-				items: builtInItems,
+					{
+						type: "page",
+						name: "Custom and built-in kaomoji",
+						desc: "Add custom kaomoji and choose which built-in kaomoji are enabled.",
+						page: () => this.createKaomojiSettingsPage(),
+					},
+				],
 			},
 			{
 				name: "Refresh now",
@@ -424,16 +383,6 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 			);
 
 		new Setting(containerEl)
-			.setName("Show kaomoji")
-			.setDesc("Built-in and custom kaomoji in search and the picker.")
-			.addToggle((toggle) =>
-				toggle.setValue(this.plugin.settings.enableKaomoji).onChange(async (value) => {
-					this.plugin.settings.enableKaomoji = value;
-					await this.refreshKaomoji();
-				}),
-			);
-
-		new Setting(containerEl)
 			.setName("Render while editing")
 			.setDesc("Reading mode always renders regardless of this setting.")
 			.addDropdown((dropdown) =>
@@ -448,6 +397,31 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 					}),
 			);
 
+		new Setting(containerEl).setName("Kaomoji").setHeading();
+
+		new Setting(containerEl)
+			.setName("Show kaomoji")
+			.setDesc("Built-in and custom kaomoji in search and the picker.")
+			.addToggle((toggle) =>
+				toggle.setValue(this.plugin.settings.enableKaomoji).onChange(async (value) => {
+					this.plugin.settings.enableKaomoji = value;
+					await this.refreshKaomoji();
+				}),
+			);
+
+		this.renderKaomojiSettings(containerEl);
+
+		new Setting(containerEl)
+			.setName("Refresh now")
+			.setDesc(
+				`Сейчас загружено: ${this.plugin.registry.entries.length} эмодзи (${this.plugin.registry.customByShortcode.size} кастомных).`,
+			)
+			.addButton((button) =>
+				button.setButtonText("Refresh").onClick(() => void this.refreshNow()),
+			);
+	}
+
+	private renderKaomojiSettings(containerEl: HTMLElement): void {
 		new Setting(containerEl).setName("Custom kaomoji").setHeading();
 
 		new Setting(containerEl)
@@ -614,14 +588,5 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 
 		filterEl.addEventListener("input", applyVisibility);
 		applyVisibility();
-
-		new Setting(containerEl)
-			.setName("Refresh now")
-			.setDesc(
-				`Сейчас загружено: ${this.plugin.registry.entries.length} эмодзи (${this.plugin.registry.customByShortcode.size} кастомных).`,
-			)
-			.addButton((button) =>
-				button.setButtonText("Refresh").onClick(() => void this.refreshNow()),
-			);
 	}
 }
