@@ -28,26 +28,26 @@ start:
     script:
         - echo "Pipeline started"
 
-# unit-tests:
-#     stage: test
-#     <<: *rules
-#     image: node:${NODE_VERSION}
-#     before_script:
-#         - node --version
-#         - npm --version
-#     script:
-#         - npm ci --prefer-offline
-#         - npm test
-#     timeout: 10m
+unit-tests:
+    stage: test
+    <<: *rules
+    image: node:${NODE_VERSION}
+    before_script:
+        - node --version
+        - npm --version
+    script:
+        - npm ci --prefer-offline
+        - npm test
+    timeout: 10m
 
-# typescript-check:
-#     stage: test
-#     image: node:${NODE_VERSION}
-#     script:
-#         - npm ci --prefer-offline
-#         - npx tsc --noEmit --skipLibCheck
-#     <<: *rules
-#     timeout: 10m
+typescript-check:
+    stage: test
+    image: node:${NODE_VERSION}
+    script:
+        - npm ci --prefer-offline
+        - npx tsc --noEmit --skipLibCheck
+    <<: *rules
+    timeout: 10m
 
 plugin-build:
     stage: build
