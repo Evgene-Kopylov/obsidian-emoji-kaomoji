@@ -18,7 +18,6 @@ cache:
 .rules: &rules
     rules:
         - if: $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == $CI_DEFAULT_BRANCH
-        - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"
         - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "pipeline" || $CI_PIPELINE_SOURCE == "parent_pipeline" || $CI_PIPELINE_SOURCE == "trigger" || $CI_PIPELINE_SOURCE == "web")
 
 trigger_main:
@@ -46,7 +45,7 @@ trigger_main:
             exit 1
         fi
         curl --fail --silent --show-error --request POST \
-            --header "JOB-TOKEN: ${CI_JOB_TOKEN}" \
+            --form "token=${CI_JOB_TOKEN}" \
             --form "ref=main" \
             --form "variables[RELEASE_TAG]=${CI_COMMIT_TAG}" \
             "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/trigger/pipeline"

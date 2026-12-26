@@ -191,7 +191,7 @@ python3 -m py_compile tools/build_indexes.py tools/build_kaomoji.py
 
 ## CI и релизы
 
-GitLab CI запускает тесты, typecheck и production-сборку на MR, push в основную ветку и по ручному запуску. Push тега запускает полный пайплайн на защищённой ветке `main` через триггер из `.gitlab-ci.yml`: `trigger_main` ждёт, пока коммит тега окажется на `main`, и стартует пайплайн на `main` с `RELEASE_TAG`. В этом пайплайне `scripts/release-to-github.sh` публикует GitHub release для тега с `main.js`, `manifest.json` и `styles.css`; затем ветка и теги пушатся в GitHub.
+GitLab CI запускает тесты, typecheck и production-сборку на MR и по ручному запуску; простой push в `main` пайплайн не запускает. Push тега запускает полный пайплайн на защищённой ветке `main` через триггер из `.gitlab-ci.yml`: `trigger_main` ждёт, пока коммит тега окажется на `main`, и стартует пайплайн на `main` с `RELEASE_TAG`. В этом пайплайне `scripts/release-to-github.sh` публикует GitHub release для тега с `main.js`, `manifest.json` и `styles.css`; затем ветка и теги пушатся в GitHub.
 
 - Тег должен совпадать с версией в `manifest.json` без префикса `v` (в `.npmrc` уже `tag-version-prefix=`).
 - В GitLab CI/CD должна быть задана переменная `GITHUB_TOKEN` с доступом к репозиторию.
