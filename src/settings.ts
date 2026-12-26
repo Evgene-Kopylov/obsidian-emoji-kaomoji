@@ -150,7 +150,6 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 					typeof value === "string" && value.trim()
 						? value.trim()
 						: DEFAULT_SETTINGS.folderPath;
-				await this.plugin.ensureEmojiFolder();
 				await this.plugin.refreshEmojiRegistry();
 				await this.plugin.saveSettings();
 				return;
@@ -212,7 +211,7 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 				control: {
 					type: "text",
 					key: "folderPath",
-					placeholder: "emojis",
+					placeholder: "emoji_collections",
 					defaultValue: DEFAULT_SETTINGS.folderPath,
 				},
 			},
@@ -360,11 +359,10 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 			)
 			.addText((text) =>
 				text
-					.setPlaceholder("emojis")
+					.setPlaceholder("emoji_collections")
 					.setValue(this.plugin.settings.folderPath)
 					.onChange(async (value) => {
 						this.plugin.settings.folderPath = value.trim() || DEFAULT_SETTINGS.folderPath;
-						await this.plugin.ensureEmojiFolder();
 						await this.plugin.refreshEmojiRegistry();
 						await this.plugin.saveSettings();
 					}),

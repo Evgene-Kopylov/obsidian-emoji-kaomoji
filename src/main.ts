@@ -31,7 +31,6 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 	override async onload(): Promise<void> {
 		await this.loadSettings();
 
-		await this.ensureEmojiFolder();
 		await this.refreshEmojiRegistry();
 		this.applyStyleVars();
 
@@ -118,17 +117,6 @@ export default class CustomEmojiPlugin extends Plugin implements EmojiHost {
 
 	applyStyleVars(): void {
 		document.documentElement.style.setProperty("--ces-emoji-height", this.settings.imageHeight);
-	}
-
-	async ensureEmojiFolder(): Promise<void> {
-		const path = normalizePath(this.settings.folderPath);
-		if (!this.app.vault.getAbstractFileByPath(path)) {
-			try {
-				await this.app.vault.createFolder(path);
-			} catch {
-				// Папка уже существует или её создал кто-то другой.
-			}
-		}
 	}
 
 	isUnderEmojiFolder(path: string): boolean {

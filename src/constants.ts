@@ -16,7 +16,7 @@ export const DEFAULT_DISABLED_KAOMOJI = kaomojiDefaults.collections
 	.map((symbol) => symbol.char);
 
 export const DEFAULT_SETTINGS: CustomEmojiSettings = {
-	folderPath: "emojis",
+	folderPath: "emoji_collections",
 	imageHeight: "28px",
 	enableSuggester: true,
 	// В source mode текст :shortcode: виден; в Live Preview — картинка.
