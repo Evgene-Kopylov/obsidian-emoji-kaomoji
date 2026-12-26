@@ -191,7 +191,7 @@ python3 -m py_compile tools/build_indexes.py tools/build_kaomoji.py
 
 ## CI и релизы
 
-GitLab CI запускает тесты, typecheck и production-сборку. На push в основную ветку берётся последний тег, и `scripts/release-to-github.sh` публикует GitHub release с `main.js`, `manifest.json` и `styles.css`; затем ветка пушится в GitHub.
+GitLab CI запускает тесты, typecheck и production-сборку на MR, push в основную ветку и push тега. Push тега запускает релиз: `scripts/release-to-github.sh` публикует GitHub release с `main.js`, `manifest.json` и `styles.css` для этого тега; затем коммит тега пушится в `main` на GitHub вместе с тегами.
 
 - Тег должен совпадать с версией в `manifest.json` без префикса `v` (в `.npmrc` уже `tag-version-prefix=`).
 - В GitLab CI/CD должна быть задана переменная `GITHUB_TOKEN` с доступом к репозиторию.

@@ -1,5 +1,4 @@
 stages:
-    - gate
     - test
     - build
     - release
@@ -19,14 +18,7 @@ cache:
     rules:
         - if: $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == $CI_DEFAULT_BRANCH
         - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"
-
-start:
-    stage: gate
-    when: manual
-    allow_failure: false
-    <<: *rules
-    script:
-        - echo "Pipeline started"
+        - if: $CI_COMMIT_TAG
 
 unit-tests:
     stage: test
@@ -68,7 +60,7 @@ release_to_github:
     stage: release
     image: alpine:latest
     rules:
-        - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && $CI_PIPELINE_SOURCE == "push"
+        - if: $CI_COMMIT_TAG
     variables:
         GITHUB_OWNER: "Evgene-Kopylov"
         GITHUB_REPO: "obsidian-emoji-kaomoji"
@@ -82,9 +74,8 @@ release_to_github:
         git fetch --tags
         git remote add github "https://oauth2:${GITHUB_TOKEN}@github.com/${GITHUB_OWNER}/${GITHUB_REPO}"
         git push github --tags --force
-        LATEST_TAG=$(git tag --sort=-v:refname | head -n1)
-        echo "Последний тег: $LATEST_TAG"
-        export VERSION="$LATEST_TAG"
+        export VERSION="$CI_COMMIT_TAG"
+        echo "Релиз версии: $VERSION"
         chmod +x scripts/release-to-github.sh
         ./scripts/release-to-github.sh
     timeout: 10m
@@ -93,7 +84,7 @@ push_to_github:
     stage: release
     image: alpine:latest
     rules:
-        - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+        - if: $CI_COMMIT_TAG
     needs:
         - release_to_github
     variables:
