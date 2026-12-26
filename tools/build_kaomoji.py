@@ -61,9 +61,9 @@ DEFAULT_ENABLED = {
     "shrug_whatever",
     "shy",
     "sleepy",
-    "smile",
     "smirk",
     "sniper",
+    "soft_content",
     "sparkles",
     "stare",
     "surprised",
@@ -84,6 +84,7 @@ COLLECTIONS = [
     (
         "Радость",
         [
+            ("(•ᴗ•)", "soft_content", ["smile", "улыбка", "спокойная радость", "довольный", "радость"]),
             ("(＾▽＾)", "happy", ["happy", "joy", "smile", "радость", "весело", "счастье"]),
             ("(^_^)", "smile", ["smile", "смайл", "улыбка", "улыбаюсь"]),
             ("(^-^)", "smile_soft", ["smile soft", "мягкая улыбка", "добрая улыбка"]),

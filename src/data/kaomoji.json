@@ -39,9 +39,9 @@
     "shrug_whatever",
     "shy",
     "sleepy",
-    "smile",
     "smirk",
     "sniper",
+    "soft_content",
     "sparkles",
     "stare",
     "surprised",
@@ -60,6 +60,17 @@
     {
       "title": "Радость",
       "symbols": [
+        {
+          "char": "(•ᴗ•)",
+          "name": "soft_content",
+          "aliases": [
+            "smile",
+            "улыбка",
+            "спокойная радость",
+            "довольный",
+            "радость"
+          ]
+        },
         {
           "char": "(＾▽＾)",
           "name": "happy",
