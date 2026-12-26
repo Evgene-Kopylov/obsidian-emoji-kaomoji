@@ -1,7 +1,7 @@
 {
 	"id": "local-custom-emojis",
 	"name": "emoji-kaomoji",
-	"version": "1.3.6",
+	"version": "1.3.7",
 	"minAppVersion": "1.5.0",
 	"description": "Emoji toolkit: search and insert standard emoji, text symbols, kaomoji, skin tones and optional custom image collections. Works fully offline; the note stays as plain text.",
 	"author": "Evgene Kopylov",
