@@ -3116,7 +3116,10 @@
           "name": "left_s_shaped_bag_delimiter",
           "aliases": [
             "left s shaped bag delimiter",
-            "left_s_shaped_bag_delimiter"
+            "left_s_shaped_bag_delimiter",
+            "s-образная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3124,7 +3127,10 @@
           "name": "right_s_shaped_bag_delimiter",
           "aliases": [
             "right s shaped bag delimiter",
-            "right_s_shaped_bag_delimiter"
+            "right_s_shaped_bag_delimiter",
+            "s-образная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3380,7 +3386,12 @@
           "name": "mathematical_left_white_square_bracket",
           "aliases": [
             "mathematical left white square bracket",
-            "mathematical_left_white_square_bracket"
+            "mathematical_left_white_square_bracket",
+            "открывающая двойная квадратная скобка",
+            "двойная квадратная скобка",
+            "квадратная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3388,7 +3399,12 @@
           "name": "mathematical_right_white_square_bracket",
           "aliases": [
             "mathematical right white square bracket",
-            "mathematical_right_white_square_bracket"
+            "mathematical_right_white_square_bracket",
+            "закрывающая двойная квадратная скобка",
+            "двойная квадратная скобка",
+            "квадратная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3396,7 +3412,11 @@
           "name": "mathematical_left_angle_bracket",
           "aliases": [
             "mathematical left angle bracket",
-            "mathematical_left_angle_bracket"
+            "mathematical_left_angle_bracket",
+            "открывающая угловая скобка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3404,7 +3424,11 @@
           "name": "mathematical_right_angle_bracket",
           "aliases": [
             "mathematical right angle bracket",
-            "mathematical_right_angle_bracket"
+            "mathematical_right_angle_bracket",
+            "закрывающая угловая скобка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3412,7 +3436,12 @@
           "name": "mathematical_left_double_angle_bracket",
           "aliases": [
             "mathematical left double angle bracket",
-            "mathematical_left_double_angle_bracket"
+            "mathematical_left_double_angle_bracket",
+            "открывающая двойная угловая скобка",
+            "двойная угловая скобка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3420,7 +3449,12 @@
           "name": "mathematical_right_double_angle_bracket",
           "aliases": [
             "mathematical right double angle bracket",
-            "mathematical_right_double_angle_bracket"
+            "mathematical_right_double_angle_bracket",
+            "закрывающая двойная угловая скобка",
+            "двойная угловая скобка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3428,7 +3462,11 @@
           "name": "mathematical_left_white_tortoise_shell_bracket",
           "aliases": [
             "mathematical left white tortoise shell bracket",
-            "mathematical_left_white_tortoise_shell_bracket"
+            "mathematical_left_white_tortoise_shell_bracket",
+            "открывающая черепашья скобка",
+            "черепашья скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3436,7 +3474,11 @@
           "name": "mathematical_right_white_tortoise_shell_bracket",
           "aliases": [
             "mathematical right white tortoise shell bracket",
-            "mathematical_right_white_tortoise_shell_bracket"
+            "mathematical_right_white_tortoise_shell_bracket",
+            "закрывающая черепашья скобка",
+            "черепашья скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3444,7 +3486,12 @@
           "name": "mathematical_left_flattened_parenthesis",
           "aliases": [
             "mathematical left flattened parenthesis",
-            "mathematical_left_flattened_parenthesis"
+            "mathematical_left_flattened_parenthesis",
+            "открывающая плоская скобка",
+            "плоская скобка",
+            "плоская круглая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -3452,7 +3499,12 @@
           "name": "mathematical_right_flattened_parenthesis",
           "aliases": [
             "mathematical right flattened parenthesis",
-            "mathematical_right_flattened_parenthesis"
+            "mathematical_right_flattened_parenthesis",
+            "закрывающая плоская скобка",
+            "плоская скобка",
+            "плоская круглая скобка",
+            "скобка",
+            "скобки"
           ]
         }
       ]
@@ -8131,7 +8183,12 @@
           "name": "medium_left_parenthesis_ornament",
           "aliases": [
             "medium left parenthesis ornament",
-            "medium_left_parenthesis_ornament"
+            "medium_left_parenthesis_ornament",
+            "средняя круглая скобка",
+            "круглая скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8139,7 +8196,12 @@
           "name": "medium_right_parenthesis_ornament",
           "aliases": [
             "medium right parenthesis ornament",
-            "medium_right_parenthesis_ornament"
+            "medium_right_parenthesis_ornament",
+            "средняя круглая скобка",
+            "круглая скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8147,7 +8209,12 @@
           "name": "medium_flattened_left_parenthesis_ornament",
           "aliases": [
             "medium flattened left parenthesis ornament",
-            "medium_flattened_left_parenthesis_ornament"
+            "medium_flattened_left_parenthesis_ornament",
+            "средняя плоская скобка",
+            "плоская скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8155,7 +8222,12 @@
           "name": "medium_flattened_right_parenthesis_ornament",
           "aliases": [
             "medium flattened right parenthesis ornament",
-            "medium_flattened_right_parenthesis_ornament"
+            "medium_flattened_right_parenthesis_ornament",
+            "средняя плоская скобка",
+            "плоская скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8163,7 +8235,12 @@
           "name": "medium_left_pointing_angle_bracket_ornament",
           "aliases": [
             "medium left pointing angle bracket ornament",
-            "medium_left_pointing_angle_bracket_ornament"
+            "medium_left_pointing_angle_bracket_ornament",
+            "средняя угловая скобка",
+            "угловая скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8171,7 +8248,12 @@
           "name": "medium_right_pointing_angle_bracket_ornament",
           "aliases": [
             "medium right pointing angle bracket ornament",
-            "medium_right_pointing_angle_bracket_ornament"
+            "medium_right_pointing_angle_bracket_ornament",
+            "средняя угловая скобка",
+            "угловая скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8179,7 +8261,12 @@
           "name": "heavy_left_pointing_angle_quotation_mark_ornament",
           "aliases": [
             "heavy left pointing angle quotation mark ornament",
-            "heavy_left_pointing_angle_quotation_mark_ornament"
+            "heavy_left_pointing_angle_quotation_mark_ornament",
+            "жирная угловая кавычка",
+            "угловая кавычка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8187,7 +8274,12 @@
           "name": "heavy_right_pointing_angle_quotation_mark_ornament",
           "aliases": [
             "heavy right pointing angle quotation mark ornament",
-            "heavy_right_pointing_angle_quotation_mark_ornament"
+            "heavy_right_pointing_angle_quotation_mark_ornament",
+            "жирная угловая кавычка",
+            "угловая кавычка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8195,7 +8287,12 @@
           "name": "heavy_left_pointing_angle_bracket_ornament",
           "aliases": [
             "heavy left pointing angle bracket ornament",
-            "heavy_left_pointing_angle_bracket_ornament"
+            "heavy_left_pointing_angle_bracket_ornament",
+            "жирная угловая скобка",
+            "тяжёлая угловая скобка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8203,7 +8300,12 @@
           "name": "heavy_right_pointing_angle_bracket_ornament",
           "aliases": [
             "heavy right pointing angle bracket ornament",
-            "heavy_right_pointing_angle_bracket_ornament"
+            "heavy_right_pointing_angle_bracket_ornament",
+            "жирная угловая скобка",
+            "тяжёлая угловая скобка",
+            "угловая скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8211,7 +8313,12 @@
           "name": "light_left_tortoise_shell_bracket_ornament",
           "aliases": [
             "light left tortoise shell bracket ornament",
-            "light_left_tortoise_shell_bracket_ornament"
+            "light_left_tortoise_shell_bracket_ornament",
+            "лёгкая черепашья скобка",
+            "черепашья скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8219,7 +8326,12 @@
           "name": "light_right_tortoise_shell_bracket_ornament",
           "aliases": [
             "light right tortoise shell bracket ornament",
-            "light_right_tortoise_shell_bracket_ornament"
+            "light_right_tortoise_shell_bracket_ornament",
+            "лёгкая черепашья скобка",
+            "черепашья скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8227,7 +8339,12 @@
           "name": "medium_left_curly_bracket_ornament",
           "aliases": [
             "medium left curly bracket ornament",
-            "medium_left_curly_bracket_ornament"
+            "medium_left_curly_bracket_ornament",
+            "средняя фигурная скобка",
+            "фигурная скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
@@ -8235,7 +8352,12 @@
           "name": "medium_right_curly_bracket_ornament",
           "aliases": [
             "medium right curly bracket ornament",
-            "medium_right_curly_bracket_ornament"
+            "medium_right_curly_bracket_ornament",
+            "средняя фигурная скобка",
+            "фигурная скобка",
+            "декоративная скобка",
+            "скобка",
+            "скобки"
           ]
         },
         {
