@@ -8095,7 +8095,12 @@
           "name": "heavy_single_turned_comma_quotation_mark_ornament",
           "aliases": [
             "heavy single turned comma quotation mark ornament",
-            "heavy_single_turned_comma_quotation_mark_ornament"
+            "heavy_single_turned_comma_quotation_mark_ornament",
+            "жирная одинарная кавычка",
+            "одинарная кавычка",
+            "декоративная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -8103,7 +8108,12 @@
           "name": "heavy_single_comma_quotation_mark_ornament",
           "aliases": [
             "heavy single comma quotation mark ornament",
-            "heavy_single_comma_quotation_mark_ornament"
+            "heavy_single_comma_quotation_mark_ornament",
+            "жирная одинарная кавычка",
+            "одинарная кавычка",
+            "декоративная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -8111,7 +8121,12 @@
           "name": "heavy_double_turned_comma_quotation_mark_ornament",
           "aliases": [
             "heavy double turned comma quotation mark ornament",
-            "heavy_double_turned_comma_quotation_mark_ornament"
+            "heavy_double_turned_comma_quotation_mark_ornament",
+            "жирная двойная кавычка",
+            "двойная кавычка",
+            "декоративная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -8119,7 +8134,12 @@
           "name": "heavy_double_comma_quotation_mark_ornament",
           "aliases": [
             "heavy double comma quotation mark ornament",
-            "heavy_double_comma_quotation_mark_ornament"
+            "heavy_double_comma_quotation_mark_ornament",
+            "жирная двойная кавычка",
+            "двойная кавычка",
+            "декоративная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -8127,7 +8147,12 @@
           "name": "heavy_low_single_comma_quotation_mark_ornament",
           "aliases": [
             "heavy low single comma quotation mark ornament",
-            "heavy_low_single_comma_quotation_mark_ornament"
+            "heavy_low_single_comma_quotation_mark_ornament",
+            "нижняя одинарная кавычка",
+            "одинарная кавычка",
+            "декоративная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -8135,7 +8160,12 @@
           "name": "heavy_low_double_comma_quotation_mark_ornament",
           "aliases": [
             "heavy low double comma quotation mark ornament",
-            "heavy_low_double_comma_quotation_mark_ornament"
+            "heavy_low_double_comma_quotation_mark_ornament",
+            "нижняя двойная кавычка",
+            "двойная кавычка",
+            "декоративная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -8265,6 +8295,8 @@
             "жирная угловая кавычка",
             "угловая кавычка",
             "угловая скобка",
+            "кавычка",
+            "кавычки",
             "скобка",
             "скобки"
           ]
@@ -8278,6 +8310,8 @@
             "жирная угловая кавычка",
             "угловая кавычка",
             "угловая скобка",
+            "кавычка",
+            "кавычки",
             "скобка",
             "скобки"
           ]
@@ -10435,7 +10469,11 @@
           "name": "left_single_quotation_mark",
           "aliases": [
             "left single quotation mark",
-            "left_single_quotation_mark"
+            "left_single_quotation_mark",
+            "открывающая одинарная кавычка",
+            "одинарная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10443,7 +10481,12 @@
           "name": "right_single_quotation_mark",
           "aliases": [
             "right single quotation mark",
-            "right_single_quotation_mark"
+            "right_single_quotation_mark",
+            "закрывающая одинарная кавычка",
+            "одинарная кавычка",
+            "апостроф",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10451,7 +10494,11 @@
           "name": "single_low_9_quotation_mark",
           "aliases": [
             "single low 9 quotation mark",
-            "single_low_9_quotation_mark"
+            "single_low_9_quotation_mark",
+            "нижняя одинарная кавычка",
+            "одинарная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10459,7 +10506,10 @@
           "name": "single_high_reversed_9_quotation_mark",
           "aliases": [
             "single high reversed 9 quotation mark",
-            "single_high_reversed_9_quotation_mark"
+            "single_high_reversed_9_quotation_mark",
+            "одинарная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10467,7 +10517,11 @@
           "name": "left_double_quotation_mark",
           "aliases": [
             "left double quotation mark",
-            "left_double_quotation_mark"
+            "left_double_quotation_mark",
+            "открывающая двойная кавычка",
+            "двойная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10475,7 +10529,11 @@
           "name": "right_double_quotation_mark",
           "aliases": [
             "right double quotation mark",
-            "right_double_quotation_mark"
+            "right_double_quotation_mark",
+            "закрывающая двойная кавычка",
+            "двойная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10483,7 +10541,12 @@
           "name": "double_low_9_quotation_mark",
           "aliases": [
             "double low 9 quotation mark",
-            "double_low_9_quotation_mark"
+            "double_low_9_quotation_mark",
+            "нижняя двойная кавычка",
+            "немецкая кавычка",
+            "двойная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10491,7 +10554,10 @@
           "name": "double_high_reversed_9_quotation_mark",
           "aliases": [
             "double high reversed 9 quotation mark",
-            "double_high_reversed_9_quotation_mark"
+            "double_high_reversed_9_quotation_mark",
+            "двойная кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10568,6 +10634,34 @@
           "aliases": [
             "hyphenation point",
             "hyphenation_point"
+          ]
+        },
+        {
+          "char": "‹",
+          "name": "single_left_pointing_angle_quotation_mark",
+          "aliases": [
+            "single left pointing angle quotation mark",
+            "single_left_pointing_angle_quotation_mark",
+            "открывающая одинарная угловая кавычка",
+            "одинарная ёлочка",
+            "одинарная угловая кавычка",
+            "угловая кавычка",
+            "кавычка",
+            "кавычки"
+          ]
+        },
+        {
+          "char": "›",
+          "name": "single_right_pointing_angle_quotation_mark",
+          "aliases": [
+            "single right pointing angle quotation mark",
+            "single_right_pointing_angle_quotation_mark",
+            "закрывающая одинарная угловая кавычка",
+            "одинарная ёлочка",
+            "одинарная угловая кавычка",
+            "угловая кавычка",
+            "кавычка",
+            "кавычки"
           ]
         }
       ]
@@ -10708,7 +10802,11 @@
             "left pointing double angle quotation mark",
             "left_pointing_double_angle_quotation_mark",
             "открывающая кавычка",
-            "ёлочка открывающая"
+            "ёлочка открывающая",
+            "ёлочка",
+            "двойная угловая кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
@@ -10829,7 +10927,11 @@
             "right pointing double angle quotation mark",
             "right_pointing_double_angle_quotation_mark",
             "закрывающая кавычка",
-            "ёлочка закрывающая"
+            "ёлочка закрывающая",
+            "ёлочка",
+            "двойная угловая кавычка",
+            "кавычка",
+            "кавычки"
           ]
         },
         {
