@@ -186,13 +186,13 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 
 	private createKaomojiSettingsPage(): SettingPage {
 		if (requireApiVersion("1.13.0")) {
-			const tab = this;
+			const render = this.renderKaomojiSettings.bind(this);
 			class KaomojiSettingsPage extends SettingPage {
-			override title = "Kaomoji";
+				override title = "Kaomoji";
 
 				display(): void {
 					this.containerEl.empty();
-					tab.renderKaomojiSettings(this.containerEl);
+					render(this.containerEl);
 				}
 			}
 			return new KaomojiSettingsPage();
