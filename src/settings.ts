@@ -8,6 +8,7 @@ import {
 	type ButtonComponent,
 	type SettingDefinitionItem,
 } from "obsidian";
+import { aliasesFor } from "./aliases";
 import { DEFAULT_SETTINGS, KAOMOJI_MAX_LENGTH } from "./constants";
 import kaomojiData from "./data/kaomoji.json";
 import type CustomEmojiPlugin from "./main";
@@ -19,7 +20,7 @@ const KAOMOJI_TOGGLE_KEY_PREFIX = "kaomoji:";
 interface KaomojiFile {
 	collections: Array<{
 		title: string;
-		symbols: Array<{ char: string; name: string; aliases: string[] }>;
+		symbols: Array<{ char: string; name: string }>;
 	}>;
 }
 
@@ -515,9 +516,10 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 				const container = disabled.has(symbol.char) ? disabledContainer : enabledContainer;
 				let rowEl: HTMLElement | null = null;
 
+				const aliases = aliasesFor("kaomoji", symbol.name);
 				const setting = new Setting(container)
 					.setName(symbol.char)
-					.setDesc(symbol.aliases.join(", "))
+					.setDesc(aliases.join(", "))
 					.addToggle((toggle) =>
 						toggle.setValue(!disabled.has(symbol.char)).onChange(async (value) => {
 							await this.setKaomojiEnabled(symbol.char, value);
@@ -532,7 +534,7 @@ export class CustomEmojiSettingTab extends PluginSettingTab {
 				rows.push({
 					el: rowEl,
 					char: symbol.char,
-					text: `${symbol.char} ${symbol.name} ${symbol.aliases.join(" ")} ${collection.title}`.toLowerCase(),
+					text: `${symbol.char} ${symbol.name} ${aliases.join(" ")} ${collection.title}`.toLowerCase(),
 				});
 			}
 

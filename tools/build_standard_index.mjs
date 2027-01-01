@@ -3,7 +3,7 @@
  * Запуск: node tools/build_standard_index.mjs
  */
 
-import { mkdirSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 
 const require = createRequire(import.meta.url);
@@ -11,7 +11,18 @@ const en = require("emojibase-data/en/data.json");
 const ru = require("emojibase-data/ru/data.json");
 const shortcodes = require("emojibase-data/en/shortcodes/emojibase.json");
 
+const LANG_EN_PATH = "src/data/lang/en.json";
+const LANG_RU_PATH = "src/data/lang/ru.json";
+
 const ruByHex = new Map(ru.map((entry) => [entry.hexcode, entry]));
+
+function readLang(path) {
+	try {
+		return JSON.parse(readFileSync(path, "utf8"));
+	} catch {
+		return { "standard-emoji": {}, "text-symbols": {}, kaomoji: {} };
+	}
+}
 
 function clean(value) {
 	if (typeof value !== "string") return "";
@@ -30,6 +41,12 @@ function addAlias(set, value) {
 
 const emojis = [];
 const seen = new Set();
+const langEn = readLang(LANG_EN_PATH);
+const langRu = readLang(LANG_RU_PATH);
+const savedEn = langEn["standard-emoji"] ?? {};
+const savedRu = langRu["standard-emoji"] ?? {};
+const enAliases = {};
+const ruAliases = {};
 
 const ordered = [...en].sort(
 	(a, b) => (a.group ?? 0) - (b.group ?? 0) || (a.order ?? 0) - (b.order ?? 0),
@@ -43,24 +60,29 @@ for (const entry of ordered) {
 	}
 	seen.add(entry.emoji);
 
-	const aliases = new Set();
-	addAlias(aliases, entry.label);
-	for (const tag of entry.tags ?? []) addAlias(aliases, tag);
-
 	const rawNames = shortcodes[entry.hexcode];
 	const names = Array.isArray(rawNames) ? rawNames : rawNames ? [rawNames] : [];
-	for (const name of names) addAlias(aliases, name);
+	const name = (names[0] ?? entry.hexcode).toLowerCase();
 
+	const aliasesEn = new Set();
+	addAlias(aliasesEn, entry.label);
+	for (const tag of entry.tags ?? []) addAlias(aliasesEn, tag);
+	for (const shortcode of names) addAlias(aliasesEn, shortcode);
+	for (const alias of savedEn[name] ?? []) addAlias(aliasesEn, alias);
+	if (aliasesEn.size === 0) aliasesEn.add(name);
+
+	const aliasesRu = new Set();
 	const russian = ruByHex.get(entry.hexcode);
 	if (russian) {
-		addAlias(aliases, russian.label);
-		for (const tag of russian.tags ?? []) addAlias(aliases, tag);
+		addAlias(aliasesRu, russian.label);
+		for (const tag of russian.tags ?? []) addAlias(aliasesRu, tag);
 	}
+	for (const alias of savedRu[name] ?? []) addAlias(aliasesRu, alias);
 
-	const name = (names[0] ?? entry.hexcode).toLowerCase();
-	if (aliases.size === 0) aliases.add(name);
+	enAliases[name] = [...aliasesEn];
+	ruAliases[name] = [...aliasesRu];
 
-	const record = { emoji: entry.emoji, name, aliases: [...aliases] };
+	const record = { emoji: entry.emoji, name };
 	const skinTones = (entry.skins ?? [])
 		.filter((skin) => skin.tone >= 1 && skin.tone <= 5)
 		.sort((a, b) => a.tone - b.tone)
@@ -79,5 +101,12 @@ const data = {
 mkdirSync("src/data", { recursive: true });
 writeFileSync("src/data/standard-emoji.json", `${JSON.stringify(data, null, 2)}\n`);
 
-const aliasesCount = emojis.reduce((sum, entry) => sum + entry.aliases.length, 0);
-console.log(`emoji: ${emojis.length}, aliases: ${aliasesCount}`);
+langEn["standard-emoji"] = enAliases;
+langRu["standard-emoji"] = ruAliases;
+mkdirSync("src/data/lang", { recursive: true });
+writeFileSync(LANG_EN_PATH, `${JSON.stringify(langEn, null, 2)}\n`);
+writeFileSync(LANG_RU_PATH, `${JSON.stringify(langRu, null, 2)}\n`);
+
+const enCount = Object.values(enAliases).reduce((sum, list) => sum + list.length, 0);
+const ruCount = Object.values(ruAliases).reduce((sum, list) => sum + list.length, 0);
+console.log(`emoji: ${emojis.length}, en aliases: ${enCount}, ru aliases: ${ruCount}`);

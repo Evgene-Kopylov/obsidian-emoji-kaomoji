@@ -6,13 +6,15 @@ import { describe, expect, it } from "vitest";
 const DATA_DIR = fileURLToPath(new URL("../src/data", import.meta.url));
 
 describe("JSON-данные", () => {
-	const files = readdirSync(DATA_DIR)
-		.filter((name) => name.endsWith(".json"))
-		.sort();
+	const files = [DATA_DIR, join(DATA_DIR, "lang")].flatMap((dir) =>
+		readdirSync(dir)
+			.filter((name) => name.endsWith(".json"))
+			.map((name) => ({ name: dir === DATA_DIR ? name : `lang/${name}`, path: join(dir, name) })),
+	);
 
-	for (const file of files) {
+	for (const { name: file, path } of files) {
 		it(`${file} остаётся человекочитаемым`, () => {
-			const text = readFileSync(join(DATA_DIR, file), "utf8");
+			const text = readFileSync(path, "utf8");
 			let parsed: unknown;
 			expect(() => {
 				parsed = JSON.parse(text);

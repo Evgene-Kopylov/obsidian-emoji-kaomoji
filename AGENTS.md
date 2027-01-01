@@ -66,7 +66,7 @@
 
 ## Индекс стандартных эмодзи
 
-`src/data/standard-emoji.json` — локальный файл без сетевых запросов: эмодзи, английские и русские алиасы. Собирается из npm-пакета `emojibase-data`:
+`src/data/standard-emoji.json` — локальный файл без сетевых запросов: эмодзи, `name` и `skinTones`. Алиасы лежат отдельно по языкам — в `src/data/lang/en.json` и `src/data/lang/ru.json` (секция `standard-emoji`). Собирается из npm-пакета `emojibase-data`:
 
 ```sh
 npm run build:standard
@@ -74,7 +74,7 @@ npm run build:standard
 
 Исключены отдельные записи модификаторов тона кожи, цвет волос и региональные индикаторы. Для эмодзи, которые поддерживают тон кожи, в записи есть поле `skinTones` — пять готовых вариантов 🏻🏼🏽🏾🏿; модификаторы вставляются вместе с базовым символом. Записи попадают в тот же реестр, что и кастомные: их находит и inline-подсказка, и пикер, а вставляется сам символ Unicode.
 
-Дополнительные алиасы дописываются прямо в `src/data/standard-emoji.json`: найти запись по `name` (shortcode) или `emoji` (символ) и добавить строки в `aliases`, затем `npm run build`. `npm run build:standard` пересоздаёт файл из emojibase-data и сбросит ручные алиасы.
+Дополнительные алиасы дописываются в `src/data/lang/en.json` или `ru.json` в список нужного `name` (shortcode), затем `npm run build`. `npm run build:standard` пересоздаёт структуру из emojibase-data и сохраняет существующие алиасы в языковых файлах.
 
 ## Индекс текстовых символов
 
@@ -84,7 +84,13 @@ npm run build:standard
 python3 tools/build_text_symbols.py
 ```
 
-Русские алиасы — в таблице `RUSSIAN` внутри скрипта, остальные берутся из имени Unicode. Дополнительные алиасы можно дописать прямо в `src/data/text-symbols.json` — при пересборке скрипт сохраняет существующие алиасы.
+Английские алиасы берутся из имени Unicode и пишутся в `src/data/lang/en.json` (секция `text-symbols`); русские — в `src/data/lang/ru.json`, скрипт их не трогает. Дополнительные английские алиасы можно дописывать в `en.json` — при пересборке они сохраняются.
+
+## Языковые наборы алиасов
+
+`src/data/lang/en.json` и `src/data/lang/ru.json` — алиасы по языкам для всех встроенных библиотек: секции `standard-emoji`, `text-symbols`, `kaomoji`. Ключ — `name` записи из структурного JSON. `src/aliases.ts` объединяет алиасы всех языков при загрузке реестра, поэтому поиск работает на любом языке.
+
+Тест `test/language-data.test.ts` проверяет, что английский и русский наборы совпадают по ключам со структурой библиотек и что у каждой записи есть непустые алиасы в обоих языках.
 
 ## Индекс каомодзи
 
@@ -94,7 +100,7 @@ python3 tools/build_text_symbols.py
 python3 tools/build_kaomoji.py
 ```
 
-Курируемый список и русские/английские алиасы — в таблице `COLLECTIONS` внутри скрипта. Скрипт проверяет уникальность имён и строк, непустые алиасы и длину не больше 18 знаков. Сеть не используется.
+Курируемый список символов (`char` и `name`) — в таблице `COLLECTIONS` внутри скрипта; алиасы — в `src/data/lang/en.json` и `ru.json` (секция `kaomoji`). Скрипт проверяет уникальность имён и строк и длину не больше 18 знаков. Сеть не используется.
 
 `defaultEnabled` в `kaomoji.json` — имена ходовых записей, включённых по умолчанию (3–5 на коллекцию). Остальные символы вычисляет `DEFAULT_DISABLED_KAOMOJI` в `constants.ts`; для старых установок умолчания применяются один раз по флагу `kaomojiDefaultsApplied`.
 
@@ -106,6 +112,7 @@ python3 tools/build_kaomoji.py
 
 - `src/main.ts` — класс плагина: жизненный цикл, реестр, Reading mode, команды.
 - `src/registry.ts` — стандартные эмодзи + чтение `index.json` коллекций через `vault.adapter` (напрямую с диска, без ожидания индекса Obsidian).
+- `src/aliases.ts` — объединение алиасов из `src/data/lang/*.json`.
 - `src/editor.ts` — CodeMirror-декорации и виджет эмодзи.
 - `src/suggester.ts` — inline-подсказки при вводе `:`: сетка 8 в ряд, только эмодзи.
 - `src/grid.ts` — чистая математика навигации по сетке (индекс ↔ строка/колонка).
@@ -121,6 +128,7 @@ python3 tools/build_kaomoji.py
 - `src/data/standard-emoji.json` — локальный индекс стандартных эмодзи.
 - `src/data/text-symbols.json` — текстовые символы Unicode по коллекциям.
 - `src/data/kaomoji.json` — каомодзи по коллекциям; записи помечены `wide` для сетки.
+- `src/data/lang/en.json`, `src/data/lang/ru.json` — алиасы по языкам для всех встроенных библиотек.
 - `main.js` — артефакт сборки (esbuild), его загружает Obsidian; в git не хранится — собирается `npm run build`.
 - `esbuild.config.mjs`, `tsconfig.json`, `package.json` — сборка и зависимости.
 - `.gitlab-ci.yml` — CI: тесты, typecheck, сборка и релиз на GitHub.

@@ -62,213 +62,91 @@
       "symbols": [
         {
           "char": "(•ᴗ•)",
-          "name": "soft_content",
-          "aliases": [
-            "smile",
-            "улыбка",
-            "спокойная радость",
-            "довольный",
-            "радость"
-          ]
+          "name": "soft_content"
         },
         {
           "char": "(＾▽＾)",
-          "name": "happy",
-          "aliases": [
-            "happy",
-            "joy",
-            "smile",
-            "радость",
-            "весело",
-            "счастье"
-          ]
+          "name": "happy"
         },
         {
           "char": "(^_^)",
-          "name": "smile",
-          "aliases": [
-            "smile",
-            "смайл",
-            "улыбка",
-            "улыбаюсь"
-          ]
+          "name": "smile"
         },
         {
           "char": "(^-^)",
-          "name": "smile_soft",
-          "aliases": [
-            "smile soft",
-            "мягкая улыбка",
-            "добрая улыбка"
-          ]
+          "name": "smile_soft"
         },
         {
           "char": "(≧▽≦)",
-          "name": "excited",
-          "aliases": [
-            "excited",
-            "восторг",
-            "восторженный",
-            "рад"
-          ]
+          "name": "excited"
         },
         {
           "char": "(*^▽^*)",
-          "name": "grin",
-          "aliases": [
-            "grin",
-            "широкая улыбка",
-            "ухмыляюсь"
-          ]
+          "name": "grin"
         },
         {
           "char": "(＾ω＾)",
-          "name": "cheerful",
-          "aliases": [
-            "cheerful",
-            "весёлый",
-            "бодрый"
-          ]
+          "name": "cheerful"
         },
         {
           "char": "(◕‿◕)",
-          "name": "cute_smile",
-          "aliases": [
-            "cute",
-            "милый",
-            "милая улыбка"
-          ]
+          "name": "cute_smile"
         },
         {
           "char": "(｡◕‿◕｡)",
-          "name": "sweet_smile",
-          "aliases": [
-            "sweet",
-            "нежная улыбка",
-            "умиление"
-          ]
+          "name": "sweet_smile"
         },
         {
           "char": "(✿◠‿◠)",
-          "name": "flower_smile",
-          "aliases": [
-            "flower",
-            "цветочек",
-            "цветочная улыбка"
-          ]
+          "name": "flower_smile"
         },
         {
           "char": "ヽ(・∀・)ﾉ",
-          "name": "cheer",
-          "aliases": [
-            "cheer",
-            "ура",
-            "ликование"
-          ]
+          "name": "cheer"
         },
         {
           "char": "＼(^o^)／",
-          "name": "yay",
-          "aliases": [
-            "yay",
-            "ура",
-            "победа",
-            "happy"
-          ]
+          "name": "yay"
         },
         {
           "char": "＼(＾▽＾)／",
-          "name": "yay_wide",
-          "aliases": [
-            "yay wide",
-            "ура",
-            "уря",
-            "победа",
-            "радость"
-          ]
+          "name": "yay_wide"
         },
         {
           "char": "(ﾉ◕ヮ◕)ﾉ*:･ﾟ✧",
-          "name": "sparkle_joy",
-          "aliases": [
-            "sparkle",
-            "искры",
-            "восторг",
-            "магия"
-          ]
+          "name": "sparkle_joy"
         },
         {
           "char": "(๑˃̵ᴗ˂̵)",
-          "name": "satisfied",
-          "aliases": [
-            "satisfied",
-            "доволен",
-            "кайф"
-          ]
+          "name": "satisfied"
         },
         {
           "char": "(^ω^)",
-          "name": "content",
-          "aliases": [
-            "content",
-            "довольный",
-            "спокойная радость"
-          ]
+          "name": "content"
         },
         {
           "char": "(＠＾◡＾)",
-          "name": "pleased",
-          "aliases": [
-            "pleased",
-            "приятно",
-            "польщён"
-          ]
+          "name": "pleased"
         },
         {
           "char": "ヽ(o＾▽＾o)ノ",
-          "name": "happy_dance",
-          "aliases": [
-            "dance",
-            "танец",
-            "танцую",
-            "радость"
-          ]
+          "name": "happy_dance"
         },
         {
           "char": "＼(≧▽≦)／",
-          "name": "excited_shout",
-          "aliases": [
-            "excited shout",
-            "кричу от радости",
-            "восторг"
-          ]
+          "name": "excited_shout"
         },
         {
           "char": "(´｡• ᵕ •｡`)",
-          "name": "cozy",
-          "aliases": [
-            "cozy",
-            "уютно",
-            "тепло"
-          ]
+          "name": "cozy"
         },
         {
           "char": "(◍•ᴗ•◍)",
-          "name": "warm_smile",
-          "aliases": [
-            "warm",
-            "тёплая улыбка",
-            "приятно"
-          ]
+          "name": "warm_smile"
         },
         {
           "char": "٩(◕‿◕)۶",
-          "name": "hooray",
-          "aliases": [
-            "hooray",
-            "ура",
-            "здорово"
-          ]
+          "name": "hooray"
         }
       ]
     },
@@ -277,150 +155,67 @@
       "symbols": [
         {
           "char": "(╥﹏╥)",
-          "name": "cry",
-          "aliases": [
-            "cry",
-            "плачу",
-            "слёзы",
-            "грусть",
-            "sad"
-          ]
+          "name": "cry"
         },
         {
           "char": "(｡•́︿•̀｡)",
-          "name": "sad",
-          "aliases": [
-            "sad",
-            "грустный",
-            "печаль",
-            "расстроен"
-          ]
+          "name": "sad"
         },
         {
           "char": "(T_T)",
-          "name": "tears",
-          "aliases": [
-            "tears",
-            "слёзы",
-            "рыдаю"
-          ]
+          "name": "tears"
         },
         {
           "char": "(;_;)",
-          "name": "cry_basic",
-          "aliases": [
-            "cry basic",
-            "плачу",
-            "слёзы"
-          ]
+          "name": "cry_basic"
         },
         {
           "char": "(ಥ_ಥ)",
-          "name": "sobbing",
-          "aliases": [
-            "sobbing",
-            "рыдаю",
-            "слёзы"
-          ]
+          "name": "sobbing"
         },
         {
           "char": "(个_个)",
-          "name": "tearful",
-          "aliases": [
-            "tearful",
-            "слёзки",
-            "расстроен"
-          ]
+          "name": "tearful"
         },
         {
           "char": "(っ˘̩╭╮˘̩)っ",
-          "name": "lonely_cry",
-          "aliases": [
-            "lonely",
-            "одиноко",
-            "плачу"
-          ]
+          "name": "lonely_cry"
         },
         {
           "char": "(｡╯︵╰｡)",
-          "name": "weeping",
-          "aliases": [
-            "weeping",
-            "рыдаю",
-            "горе"
-          ]
+          "name": "weeping"
         },
         {
           "char": "(╯︵╰,)",
-          "name": "sorrow",
-          "aliases": [
-            "sorrow",
-            "горе",
-            "печаль"
-          ]
+          "name": "sorrow"
         },
         {
           "char": "(´；ω；`)",
-          "name": "wailing",
-          "aliases": [
-            "wailing",
-            "вою",
-            "рыдаю"
-          ]
+          "name": "wailing"
         },
         {
           "char": "(っ- ‸ - ς)",
-          "name": "disappointed",
-          "aliases": [
-            "disappointed",
-            "разочарован",
-            "обидно"
-          ]
+          "name": "disappointed"
         },
         {
           "char": "(◞‸◟)",
-          "name": "melancholy",
-          "aliases": [
-            "melancholy",
-            "меланхолия",
-            "тоска"
-          ]
+          "name": "melancholy"
         },
         {
           "char": "(｡•́︵•̀｡)",
-          "name": "upset",
-          "aliases": [
-            "upset",
-            "расстроен",
-            "обижен"
-          ]
+          "name": "upset"
         },
         {
           "char": "(ಥ﹏ಥ)",
-          "name": "heartbroken",
-          "aliases": [
-            "heartbroken",
-            "разбитое сердце",
-            "больно"
-          ]
+          "name": "heartbroken"
         },
         {
           "char": "(ノ_<。)",
-          "name": "hurt",
-          "aliases": [
-            "hurt",
-            "больно",
-            "обида"
-          ]
+          "name": "hurt"
         },
         {
           "char": "(｡T ω T｡)",
-          "name": "bawling",
-          "aliases": [
-            "bawling",
-            "реву",
-            "слёзы"
-          ]
+          "name": "bawling"
         }
       ]
     },
@@ -429,131 +224,59 @@
       "symbols": [
         {
           "char": "(╬ Ò﹏Ó)",
-          "name": "angry",
-          "aliases": [
-            "angry",
-            "злость",
-            "злой",
-            "ярость"
-          ]
+          "name": "angry"
         },
         {
           "char": "(＃`Д´)",
-          "name": "furious",
-          "aliases": [
-            "furious",
-            "в бешенстве",
-            "злой"
-          ]
+          "name": "furious"
         },
         {
           "char": "( ` ω ´ )",
-          "name": "annoyed",
-          "aliases": [
-            "annoyed",
-            "раздражён",
-            "недоволен"
-          ]
+          "name": "annoyed"
         },
         {
           "char": "ヽ(`Д´)ﾉ",
-          "name": "rage",
-          "aliases": [
-            "rage",
-            "ярость",
-            "злость",
-            "крик"
-          ]
+          "name": "rage"
         },
         {
           "char": "(＃＞＜)",
-          "name": "irritated",
-          "aliases": [
-            "irritated",
-            "раздражение",
-            "бесит"
-          ]
+          "name": "irritated"
         },
         {
           "char": "(¬_¬)",
-          "name": "annoyed_side",
-          "aliases": [
-            "side eye",
-            "косой взгляд",
-            "недоволен"
-          ]
+          "name": "annoyed_side"
         },
         {
           "char": "(；¬_¬)",
-          "name": "suspicious",
-          "aliases": [
-            "suspicious",
-            "подозрение",
-            "сомнение"
-          ]
+          "name": "suspicious"
         },
         {
           "char": "(눈_눈)",
-          "name": "judging",
-          "aliases": [
-            "judging",
-            "осуждаю",
-            "неодобрение"
-          ]
+          "name": "judging"
         },
         {
           "char": "(￣ヘ￣)",
-          "name": "grumpy",
-          "aliases": [
-            "grumpy",
-            "ворчун",
-            "недоволен"
-          ]
+          "name": "grumpy"
         },
         {
           "char": "(≖_≖ )",
-          "name": "unamused",
-          "aliases": [
-            "unamused",
-            "не впечатлён",
-            "скепсис"
-          ]
+          "name": "unamused"
         },
         {
           "char": "(・`ω´・)",
-          "name": "mad",
-          "aliases": [
-            "mad",
-            "злой",
-            "сердит"
-          ]
+          "name": "mad"
         },
         {
           "char": "(＃￣ω￣)",
-          "name": "displeased",
-          "aliases": [
-            "displeased",
-            "недовольство",
-            "раздражён"
-          ]
+          "name": "displeased"
         },
         {
           "char": "(；￣Д￣)",
-          "name": "exasperated",
-          "aliases": [
-            "exasperated",
-            "взбешён",
-            "устал от этого"
-          ]
+          "name": "exasperated"
         },
         {
           "char": "(¬､¬)",
-          "name": "distrust",
-          "aliases": [
-            "distrust",
-            "недоверие",
-            "подозрение"
-          ]
+          "name": "distrust"
         }
       ]
     },
@@ -562,149 +285,67 @@
       "symbols": [
         {
           "char": "(♥ω♥*)",
-          "name": "in_love",
-          "aliases": [
-            "love",
-            "влюблён",
-            "любовь",
-            "сердце"
-          ]
+          "name": "in_love"
         },
         {
           "char": "(´∀｀)♡",
-          "name": "love_smile",
-          "aliases": [
-            "love smile",
-            "влюблённая улыбка",
-            "любовь"
-          ]
+          "name": "love_smile"
         },
         {
           "char": "(｡♥‿♥｡)",
-          "name": "heart_eyes",
-          "aliases": [
-            "heart eyes",
-            "глаза-сердечки",
-            "влюблён"
-          ]
+          "name": "heart_eyes"
         },
         {
           "char": "(♡˙︶˙♡)",
-          "name": "sweet_love",
-          "aliases": [
-            "sweet love",
-            "нежная любовь",
-            "мило"
-          ]
+          "name": "sweet_love"
         },
         {
           "char": "(づ￣ ³￣)づ",
-          "name": "kiss",
-          "aliases": [
-            "kiss",
-            "поцелуй",
-            "целую"
-          ]
+          "name": "kiss"
         },
         {
           "char": "( ˘ ³˘)♥",
-          "name": "kiss_soft",
-          "aliases": [
-            "kiss soft",
-            "воздушный поцелуй",
-            "целую"
-          ]
+          "name": "kiss_soft"
         },
         {
           "char": "(っ˘з(˘⌣˘ )",
-          "name": "kiss_pair",
-          "aliases": [
-            "kiss pair",
-            "пара целуется",
-            "любовь"
-          ]
+          "name": "kiss_pair"
         },
         {
           "char": "(´｡• ω •｡`)♡",
-          "name": "adoring",
-          "aliases": [
-            "adoring",
-            "обожаю",
-            "умиление"
-          ]
+          "name": "adoring"
         },
         {
           "char": "♡( ◡‿◡ )",
-          "name": "loving",
-          "aliases": [
-            "loving",
-            "любящий",
-            "нежность"
-          ]
+          "name": "loving"
         },
         {
           "char": "(灬♥ω♥灬)",
-          "name": "blushing_love",
-          "aliases": [
-            "blushing love",
-            "смущённая любовь",
-            "влюблён"
-          ]
+          "name": "blushing_love"
         },
         {
           "char": "(っ˘ω˘ς )",
-          "name": "cuddle",
-          "aliases": [
-            "cuddle",
-            "обнимаю",
-            "нежность"
-          ]
+          "name": "cuddle"
         },
         {
           "char": "(づ｡◕‿‿◕｡)づ",
-          "name": "hug",
-          "aliases": [
-            "hug",
-            "обнять",
-            "объятия",
-            "обнимаю"
-          ]
+          "name": "hug"
         },
         {
           "char": "ʕっ•ᴥ•ʔっ",
-          "name": "hug_bear",
-          "aliases": [
-            "bear hug",
-            "медвежьи объятия",
-            "обнять"
-          ]
+          "name": "hug_bear"
         },
         {
           "char": "(◍•ᴗ•◍)❤",
-          "name": "loving_eyes",
-          "aliases": [
-            "loving eyes",
-            "влюблённые глаза",
-            "любовь"
-          ]
+          "name": "loving_eyes"
         },
         {
           "char": "(´♡‿♡`)",
-          "name": "lovestruck",
-          "aliases": [
-            "lovestruck",
-            "сражён любовью",
-            "влюблён"
-          ]
+          "name": "lovestruck"
         },
         {
           "char": "( ˘⌣˘)♡(˘⌣˘ )",
-          "name": "couple_love",
-          "aliases": [
-            "couple",
-            "пара",
-            "любовь"
-          ]
+          "name": "couple_love"
         }
       ]
     },
@@ -713,150 +354,67 @@
       "symbols": [
         {
           "char": "(⊙_⊙)",
-          "name": "surprised",
-          "aliases": [
-            "surprised",
-            "удивление",
-            "удивлён",
-            "wow"
-          ]
+          "name": "surprised"
         },
         {
           "char": "(°ロ°)",
-          "name": "shock",
-          "aliases": [
-            "shock",
-            "шок",
-            "ошеломлён"
-          ]
+          "name": "shock"
         },
         {
           "char": "(・o・)",
-          "name": "astonished",
-          "aliases": [
-            "astonished",
-            "изумлён",
-            "удивлён"
-          ]
+          "name": "astonished"
         },
         {
           "char": "(O_O)",
-          "name": "shocked",
-          "aliases": [
-            "shocked",
-            "шок",
-            "глаза по пять копеек"
-          ]
+          "name": "shocked"
         },
         {
           "char": "(o_O)",
-          "name": "confused_shock",
-          "aliases": [
-            "confused",
-            "непонятно",
-            "шок"
-          ]
+          "name": "confused_shock"
         },
         {
           "char": "(〇_ｏ)",
-          "name": "confused_what",
-          "aliases": [
-            "confused what",
-            "че",
-            "что",
-            "непонятно",
-            "не понимаю"
-          ]
+          "name": "confused_what"
         },
         {
           "char": "(◎_◎;)",
-          "name": "dizzy_shock",
-          "aliases": [
-            "dizzy",
-            "голова кругом",
-            "шок"
-          ]
+          "name": "dizzy_shock"
         },
         {
           "char": "(ﾟДﾟ)",
-          "name": "jaw_drop",
-          "aliases": [
-            "jaw drop",
-            "челюсть отпала",
-            "шок"
-          ]
+          "name": "jaw_drop"
         },
         {
           "char": "Σ(°△°|||)",
-          "name": "shock_sweat",
-          "aliases": [
-            "shock sweat",
-            "шок",
-            "пот"
-          ]
+          "name": "shock_sweat"
         },
         {
           "char": "(⊙﹏⊙)",
-          "name": "worried_shock",
-          "aliases": [
-            "worried shock",
-            "испуган",
-            "шок"
-          ]
+          "name": "worried_shock"
         },
         {
           "char": "(゜ロ゜)",
-          "name": "stunned",
-          "aliases": [
-            "stunned",
-            "ошеломлён",
-            "остолбенел"
-          ]
+          "name": "stunned"
         },
         {
           "char": "(O.O)",
-          "name": "wide_eyes",
-          "aliases": [
-            "wide eyes",
-            "большие глаза",
-            "удивлён"
-          ]
+          "name": "wide_eyes"
         },
         {
           "char": "(・◇・)",
-          "name": "puzzled",
-          "aliases": [
-            "puzzled",
-            "озадачен",
-            "непонятно"
-          ]
+          "name": "puzzled"
         },
         {
           "char": "ヽ(°〇°)ﾉ",
-          "name": "alarmed",
-          "aliases": [
-            "alarmed",
-            "тревога",
-            "паника"
-          ]
+          "name": "alarmed"
         },
         {
           "char": "(ﾟοﾟ)",
-          "name": "speechless",
-          "aliases": [
-            "speechless",
-            "нет слов",
-            "удивлён"
-          ]
+          "name": "speechless"
         },
         {
           "char": "(๑•́ ヮ •̀๑)",
-          "name": "amazed",
-          "aliases": [
-            "amazed",
-            "изумление",
-            "вау"
-          ]
+          "name": "amazed"
         }
       ]
     },
@@ -865,187 +423,83 @@
       "symbols": [
         {
           "char": "ʕ•ᴥ•ʔ",
-          "name": "bear",
-          "aliases": [
-            "bear",
-            "медведь",
-            "мишка"
-          ]
+          "name": "bear"
         },
         {
           "char": "ʕ￫ᴥ￩ʔ",
-          "name": "bear_side",
-          "aliases": [
-            "bear side",
-            "медведь",
-            "мишка"
-          ]
+          "name": "bear_side"
         },
         {
           "char": "(=^･ω･^=)",
-          "name": "cat",
-          "aliases": [
-            "cat",
-            "кошка",
-            "кот",
-            "котик",
-            "kitty"
-          ]
+          "name": "cat"
         },
         {
           "char": "(=^･ｪ･^=)",
-          "name": "cat_alt",
-          "aliases": [
-            "cat alt",
-            "кошка",
-            "кот"
-          ]
+          "name": "cat_alt"
         },
         {
           "char": "(ΦωΦ)",
-          "name": "cat_eyes",
-          "aliases": [
-            "cat eyes",
-            "кошачьи глаза",
-            "кошка"
-          ]
+          "name": "cat_eyes"
         },
         {
           "char": "(=ＴェＴ=)",
-          "name": "crying_cat",
-          "aliases": [
-            "crying cat",
-            "плачущий кот",
-            "кошка"
-          ]
+          "name": "crying_cat"
         },
         {
           "char": "/ᐠ｡ꞈ｡ᐟ\\",
-          "name": "cat_small",
-          "aliases": [
-            "small cat",
-            "маленькая кошка",
-            "котик"
-          ]
+          "name": "cat_small"
         },
         {
           "char": "ฅ^•ﻌ•^ฅ",
-          "name": "cat_paws",
-          "aliases": [
-            "cat paws",
-            "кошачьи лапки",
-            "кошка"
-          ]
+          "name": "cat_paws"
         },
         {
           "char": "ᓚᘏᗢ",
-          "name": "cat_sitting",
-          "aliases": [
-            "sitting cat",
-            "сидящая кошка",
-            "кошка"
-          ]
+          "name": "cat_sitting"
         },
         {
           "char": "U・ᴥ・U",
-          "name": "dog",
-          "aliases": [
-            "dog",
-            "собака",
-            "пёс",
-            "пёсик"
-          ]
+          "name": "dog"
         },
         {
           "char": "▽・ᴥ・▽",
-          "name": "dog_alt",
-          "aliases": [
-            "dog alt",
-            "собака",
-            "пёс"
-          ]
+          "name": "dog_alt"
         },
         {
           "char": "(・(ェ)・)",
-          "name": "bear_small",
-          "aliases": [
-            "small bear",
-            "медвежонок",
-            "медведь"
-          ]
+          "name": "bear_small"
         },
         {
           "char": "ʕ•́ᴥ•̀ʔ",
-          "name": "bear_sad",
-          "aliases": [
-            "sad bear",
-            "грустный медведь",
-            "мишка"
-          ]
+          "name": "bear_sad"
         },
         {
           "char": "ʕ￩ᴥ￫ʔ",
-          "name": "bear_curious",
-          "aliases": [
-            "curious bear",
-            "любопытный медведь",
-            "мишка"
-          ]
+          "name": "bear_curious"
         },
         {
           "char": "ʕ·ᴥ·ʔ",
-          "name": "bear_simple",
-          "aliases": [
-            "simple bear",
-            "медведь",
-            "мишка"
-          ]
+          "name": "bear_simple"
         },
         {
           "char": "ʕ•ᴥ•ʔゝ☆",
-          "name": "bear_star",
-          "aliases": [
-            "star bear",
-            "медведь со звездой",
-            "мишка"
-          ]
+          "name": "bear_star"
         },
         {
           "char": "(°ᴥ°)",
-          "name": "dog_surprised",
-          "aliases": [
-            "surprised dog",
-            "удивлённая собака",
-            "пёс"
-          ]
+          "name": "dog_surprised"
         },
         {
           "char": "૮ ˶ᵔ ᵕ ᵔ˶ ა",
-          "name": "bunny",
-          "aliases": [
-            "bunny",
-            "заяц",
-            "кролик",
-            "зайка"
-          ]
+          "name": "bunny"
         },
         {
           "char": "૮₍ ˶•ᴗ•˶ ₎ა",
-          "name": "bunny_cute",
-          "aliases": [
-            "cute bunny",
-            "милый зайка",
-            "кролик"
-          ]
+          "name": "bunny_cute"
         },
         {
           "char": "ʕ•ᴥ•ʔ/",
-          "name": "bear_wave",
-          "aliases": [
-            "bear wave",
-            "медведь машет",
-            "привет"
-          ]
+          "name": "bear_wave"
         }
       ]
     },
@@ -1054,207 +508,91 @@
       "symbols": [
         {
           "char": "(＾▽＾)ゞ",
-          "name": "salute",
-          "aliases": [
-            "salute",
-            "честь",
-            "салют"
-          ]
+          "name": "salute"
         },
         {
           "char": "(￣ω￣)ゞ",
-          "name": "salute_soft",
-          "aliases": [
-            "salute soft",
-            "честь",
-            "слушаюсь"
-          ]
+          "name": "salute_soft"
         },
         {
           "char": "(ಠ_ಠ)",
-          "name": "stare",
-          "aliases": [
-            "stare",
-            "пристальный взгляд",
-            "неодобрение"
-          ]
+          "name": "stare"
         },
         {
           "char": "(¬‿¬)",
-          "name": "smirk",
-          "aliases": [
-            "smirk",
-            "ухмылка",
-            "хитро"
-          ]
+          "name": "smirk"
         },
         {
           "char": "( ͡° ͜ʖ ͡°)",
-          "name": "lenny",
-          "aliases": [
-            "lenny",
-            "ленни",
-            "смайл"
-          ]
+          "name": "lenny"
         },
         {
           "char": "(⌐■_■)",
-          "name": "sunglasses",
-          "aliases": [
-            "sunglasses",
-            "очки",
-            "крутой",
-            "cool"
-          ]
+          "name": "sunglasses"
         },
         {
           "char": "( ´ ▽ ` )ﾉ",
-          "name": "wave",
-          "aliases": [
-            "wave",
-            "привет",
-            "пока",
-            "машу"
-          ]
+          "name": "wave"
         },
         {
           "char": "(＾＾)ﾉ",
-          "name": "wave_soft",
-          "aliases": [
-            "wave soft",
-            "привет",
-            "машу"
-          ]
+          "name": "wave_soft"
         },
         {
           "char": "(￣▽￣)ノ",
-          "name": "wave_casual",
-          "aliases": [
-            "wave casual",
-            "привет",
-            "пока"
-          ]
+          "name": "wave_casual"
         },
         {
           "char": "(・ω・)ノ",
-          "name": "bye",
-          "aliases": [
-            "bye",
-            "пока",
-            "до свидания"
-          ]
+          "name": "bye"
         },
         {
           "char": "(ᵔᴥᵔ)",
-          "name": "ok",
-          "aliases": [
-            "ok",
-            "ок",
-            "хорошо",
-            "okay"
-          ]
+          "name": "ok"
         },
         {
           "char": "(•‿•)",
-          "name": "polite_smile",
-          "aliases": [
-            "polite",
-            "вежливая улыбка",
-            "приятно"
-          ]
+          "name": "polite_smile"
         },
         {
           "char": "(◔_◔)",
-          "name": "side_eye",
-          "aliases": [
-            "side eye",
-            "косой взгляд",
-            "сомнение"
-          ]
+          "name": "side_eye"
         },
         {
           "char": "(๑•̀ㅂ•́)و",
-          "name": "victory",
-          "aliases": [
-            "victory",
-            "победа",
-            "да",
-            "yes"
-          ]
+          "name": "victory"
         },
         {
           "char": "ᕦ(ò_óˇ)ᕤ",
-          "name": "determined",
-          "aliases": [
-            "determined",
-            "решимость",
-            "настроен"
-          ]
+          "name": "determined"
         },
         {
           "char": "(☞ﾟヮﾟ)☞",
-          "name": "point",
-          "aliases": [
-            "point",
-            "указываю",
-            "вот"
-          ]
+          "name": "point"
         },
         {
           "char": "☜(ﾟヮﾟ☜)",
-          "name": "point_left",
-          "aliases": [
-            "point left",
-            "указываю влево",
-            "вот"
-          ]
+          "name": "point_left"
         },
         {
           "char": "(•̀ᴗ•́)و",
-          "name": "go",
-          "aliases": [
-            "go",
-            "вперёд",
-            "погнали"
-          ]
+          "name": "go"
         },
         {
           "char": "(シ_ _)シ",
-          "name": "apologies",
-          "aliases": [
-            "apologies",
-            "извини",
-            "прости",
-            "sorry"
-          ]
+          "name": "apologies"
         },
         {
           "char": "m(_ _)m",
-          "name": "bow",
-          "aliases": [
-            "bow",
-            "поклон",
-            "спасибо",
-            "благодарю"
-          ]
+          "name": "bow"
         },
         {
           "char": "_φ(･_･",
-          "name": "write",
-          "aliases": [
-            "write",
-            "пишу",
-            "записываю"
-          ]
+          "name": "write"
         },
         {
           "char": "┬┴┬┴┤(･_├┬┴┬┴",
-          "name": "peek",
-          "aliases": [
-            "peek",
-            "подглядываю",
-            "выглядываю"
-          ]
+          "name": "peek"
         }
       ]
     },
@@ -1263,67 +601,31 @@
       "symbols": [
         {
           "char": "(╯°□°）╯︵ ┻━┻",
-          "name": "table_flip",
-          "aliases": [
-            "table flip",
-            "стол-флип",
-            "перевернуть стол",
-            "ярость"
-          ]
+          "name": "table_flip"
         },
         {
           "char": "(ﾉಥ益ಥ)ﾉ彡┻━┻",
-          "name": "table_flip_cry",
-          "aliases": [
-            "table flip cry",
-            "перевернуть стол",
-            "плачу и злюсь"
-          ]
+          "name": "table_flip_cry"
         },
         {
           "char": "┬─┬ノ( º _ ºノ)",
-          "name": "table_restore",
-          "aliases": [
-            "table restore",
-            "вернуть стол",
-            "спокойно"
-          ]
+          "name": "table_restore"
         },
         {
           "char": "┬─┬ ノ( ゜-゜ノ)",
-          "name": "table_restore_2",
-          "aliases": [
-            "restore table",
-            "вернуть стол",
-            "порядок"
-          ]
+          "name": "table_restore_2"
         },
         {
           "char": "(╯°□°)╯︵ ┻━┻",
-          "name": "table_flip_alt",
-          "aliases": [
-            "table flip alt",
-            "перевернуть стол",
-            "ярость"
-          ]
+          "name": "table_flip_alt"
         },
         {
           "char": "(┛◉Д◉)┛彡┻━┻",
-          "name": "table_flip_shout",
-          "aliases": [
-            "table flip shout",
-            "перевернуть стол",
-            "крик"
-          ]
+          "name": "table_flip_shout"
         },
         {
           "char": "┻━┻ ︵ヽ(`Д´)ﾉ︵ ┻━┻",
-          "name": "table_flip_double",
-          "aliases": [
-            "double flip",
-            "два стола",
-            "ярость"
-          ]
+          "name": "table_flip_double"
         }
       ]
     },
@@ -1332,104 +634,47 @@
       "symbols": [
         {
           "char": "¯\\_(ツ)_/¯",
-          "name": "shrug",
-          "aliases": [
-            "shrug",
-            "пожимаю плечами",
-            "не знаю",
-            "пох"
-          ]
+          "name": "shrug"
         },
         {
           "char": "¯\\_(シ)_/¯",
-          "name": "shrug_katakana",
-          "aliases": [
-            "shrug katakana",
-            "не знаю",
-            "пох"
-          ]
+          "name": "shrug_katakana"
         },
         {
           "char": "¯\\_(⊙_ʖ⊙)_/¯",
-          "name": "shrug_lenny",
-          "aliases": [
-            "shrug lenny",
-            "не знаю",
-            "пох"
-          ]
+          "name": "shrug_lenny"
         },
         {
           "char": "¯\\_ (ツ) _/¯",
-          "name": "shrug_spaced",
-          "aliases": [
-            "shrug spaced",
-            "не знаю",
-            "пох"
-          ]
+          "name": "shrug_spaced"
         },
         {
           "char": "¯\\(°_o)/¯",
-          "name": "shrug_confused",
-          "aliases": [
-            "confused shrug",
-            "не понимаю",
-            "пох"
-          ]
+          "name": "shrug_confused"
         },
         {
           "char": "┐(´д`)┌",
-          "name": "shrug_sad",
-          "aliases": [
-            "sad shrug",
-            "пожимаю плечами",
-            "не знаю"
-          ]
+          "name": "shrug_sad"
         },
         {
           "char": "┐(￣ヘ￣)┌",
-          "name": "shrug_annoyed",
-          "aliases": [
-            "annoyed shrug",
-            "не знаю",
-            "пох"
-          ]
+          "name": "shrug_annoyed"
         },
         {
           "char": "┐(︶▽︶)┌",
-          "name": "shrug_happy",
-          "aliases": [
-            "happy shrug",
-            "не знаю",
-            "пох"
-          ]
+          "name": "shrug_happy"
         },
         {
           "char": "╮(╯▽╰)╭",
-          "name": "shrug_whatever",
-          "aliases": [
-            "whatever",
-            "всё равно",
-            "пох"
-          ]
+          "name": "shrug_whatever"
         },
         {
           "char": "╮( ˘ ､ ˘ )╭",
-          "name": "shrug_calm",
-          "aliases": [
-            "calm shrug",
-            "спокойно",
-            "всё равно"
-          ]
+          "name": "shrug_calm"
         },
         {
           "char": "╮(︶︿︶)╭",
-          "name": "shrug_gloomy",
-          "aliases": [
-            "gloomy shrug",
-            "грустно",
-            "не знаю",
-            "пох"
-          ]
+          "name": "shrug_gloomy"
         }
       ]
     },
@@ -1438,131 +683,59 @@
       "symbols": [
         {
           "char": "(－_－)",
-          "name": "sleepy",
-          "aliases": [
-            "sleepy",
-            "сон",
-            "спать",
-            "устал",
-            "zzz"
-          ]
+          "name": "sleepy"
         },
         {
           "char": "(￣o￣)",
-          "name": "zzz",
-          "aliases": [
-            "zzz",
-            "сплю",
-            "сон"
-          ]
+          "name": "zzz"
         },
         {
           "char": "(∪.∪ )...zzz",
-          "name": "sleep_dots",
-          "aliases": [
-            "sleep dots",
-            "сплю",
-            "сон"
-          ]
+          "name": "sleep_dots"
         },
         {
           "char": "(－ω－)",
-          "name": "sleepy_soft",
-          "aliases": [
-            "sleepy soft",
-            "сонный",
-            "спать"
-          ]
+          "name": "sleepy_soft"
         },
         {
           "char": "(´-ω-)zZ",
-          "name": "sleepy_soft_2",
-          "aliases": [
-            "sleepy zzz",
-            "сонный",
-            "сплю"
-          ]
+          "name": "sleepy_soft_2"
         },
         {
           "char": "( ˘ω˘ )",
-          "name": "sleeping",
-          "aliases": [
-            "sleeping",
-            "сплю",
-            "сон"
-          ]
+          "name": "sleeping"
         },
         {
           "char": "(＿ ＿*) Z z Z",
-          "name": "deep_sleep",
-          "aliases": [
-            "deep sleep",
-            "глубокий сон",
-            "сплю"
-          ]
+          "name": "deep_sleep"
         },
         {
           "char": "(∪｡∪)｡｡｡zzz",
-          "name": "sleep_long",
-          "aliases": [
-            "sleep long",
-            "сплю",
-            "сон"
-          ]
+          "name": "sleep_long"
         },
         {
           "char": "(－。－)",
-          "name": "sleepy_face",
-          "aliases": [
-            "sleepy face",
-            "сонный",
-            "устал"
-          ]
+          "name": "sleepy_face"
         },
         {
           "char": "(￣ρ￣)",
-          "name": "drool",
-          "aliases": [
-            "drool",
-            "слюни",
-            "сплю"
-          ]
+          "name": "drool"
         },
         {
           "char": "(´〜｀)",
-          "name": "yawn",
-          "aliases": [
-            "yawn",
-            "зеваю",
-            "сонный"
-          ]
+          "name": "yawn"
         },
         {
           "char": "(;-_-)",
-          "name": "sleepy_bored",
-          "aliases": [
-            "bored sleepy",
-            "скучно",
-            "сонно"
-          ]
+          "name": "sleepy_bored"
         },
         {
           "char": "(´,_ゝ`)",
-          "name": "tired_smirk",
-          "aliases": [
-            "tired smirk",
-            "устал",
-            "ухмылка"
-          ]
+          "name": "tired_smirk"
         },
         {
           "char": "(￣▽￣)",
-          "name": "tired_smile",
-          "aliases": [
-            "tired smile",
-            "устал",
-            "улыбаюсь"
-          ]
+          "name": "tired_smile"
         }
       ]
     },
@@ -1571,94 +744,43 @@
       "symbols": [
         {
           "char": "(⁄ ⁄•⁄ω⁄•⁄ ⁄)",
-          "name": "embarrassed",
-          "aliases": [
-            "embarrassed",
-            "смущение",
-            "стыдно",
-            "shy"
-          ]
+          "name": "embarrassed"
         },
         {
           "char": "(///￣ ￣///)",
-          "name": "shy",
-          "aliases": [
-            "shy",
-            "стесняюсь",
-            "смущение"
-          ]
+          "name": "shy"
         },
         {
           "char": "(｡>﹏<｡)",
-          "name": "shy_2",
-          "aliases": [
-            "shy 2",
-            "стесняюсь",
-            "смущение"
-          ]
+          "name": "shy_2"
         },
         {
           "char": "(⁄ ⁄>⁄ ▽ ⁄<⁄ ⁄)",
-          "name": "flustered",
-          "aliases": [
-            "flustered",
-            "раскраснелся",
-            "смущение"
-          ]
+          "name": "flustered"
         },
         {
           "char": "(灬º‿º灬)",
-          "name": "blush",
-          "aliases": [
-            "blush",
-            "румянец",
-            "смущение"
-          ]
+          "name": "blush"
         },
         {
           "char": "(*/ω＼*)",
-          "name": "shy_hide",
-          "aliases": [
-            "hide",
-            "прячу лицо",
-            "стесняюсь"
-          ]
+          "name": "shy_hide"
         },
         {
           "char": "(｡･ω･｡)ﾉ♡",
-          "name": "shy_greet",
-          "aliases": [
-            "shy greet",
-            "стеснительное приветствие",
-            "привет"
-          ]
+          "name": "shy_greet"
         },
         {
           "char": "(´ω｀*)",
-          "name": "pleased_shy",
-          "aliases": [
-            "pleased shy",
-            "довольно смущён",
-            "смущение"
-          ]
+          "name": "pleased_shy"
         },
         {
           "char": "(๑´•.̫ • `๑)",
-          "name": "shy_cute",
-          "aliases": [
-            "cute shy",
-            "милое смущение",
-            "стесняюсь"
-          ]
+          "name": "shy_cute"
         },
         {
           "char": "(〃▽〃)",
-          "name": "bashful",
-          "aliases": [
-            "bashful",
-            "застенчивый",
-            "смущение"
-          ]
+          "name": "bashful"
         }
       ]
     },
@@ -1667,218 +789,87 @@
       "symbols": [
         {
           "char": "(ง'̀-'́)ง",
-          "name": "fight",
-          "aliases": [
-            "fight",
-            "драка",
-            "бой",
-            "подерись"
-          ]
+          "name": "fight"
         },
         {
           "char": "(ง •̀_•́)ง",
-          "name": "fight_soft",
-          "aliases": [
-            "fight soft",
-            "драка",
-            "настроен"
-          ]
+          "name": "fight_soft"
         },
         {
           "char": "༼ つ ◕_◕ ༽つ",
-          "name": "give",
-          "aliases": [
-            "give",
-            "дай",
-            "протягиваю"
-          ]
+          "name": "give"
         },
         {
           "char": "(☞ﾟ∀ﾟ)☞",
-          "name": "finger_guns",
-          "aliases": [
-            "finger guns",
-            "пистолеты",
-            "пиу"
-          ]
+          "name": "finger_guns"
         },
         {
           "char": "(ง︡'-'︠)ง",
-          "name": "angry_fight",
-          "aliases": [
-            "angry fight",
-            "злая драка",
-            "злюсь"
-          ]
+          "name": "angry_fight"
         },
         {
           "char": "(๑•̀ㅂ•́)و✧",
-          "name": "victory_star",
-          "aliases": [
-            "victory star",
-            "победа",
-            "звезда"
-          ]
+          "name": "victory_star"
         },
         {
           "char": "(ง ͠° ͟ل͜ ͡°)ง",
-          "name": "fight_intense",
-          "aliases": [
-            "intense fight",
-            "серьёзная драка",
-            "ярость"
-          ]
+          "name": "fight_intense"
         },
         {
           "char": "(ﾉ≧∇≦)ﾉ ﾐ ┸━┸",
-          "name": "flip_small",
-          "aliases": [
-            "flip small",
-            "перевернуть стол",
-            "ярость"
-          ]
+          "name": "flip_small"
         },
         {
           "char": "︻デ═一",
-          "name": "gun",
-          "aliases": [
-            "gun",
-            "ружьё",
-            "ружье",
-            "автомат",
-            "оружие"
-          ]
+          "name": "gun"
         },
         {
           "char": "▄︻デ══━一",
-          "name": "sniper",
-          "aliases": [
-            "sniper",
-            "снайпер",
-            "винтовка",
-            "ружьё",
-            "ружье"
-          ]
+          "name": "sniper"
         },
         {
           "char": "▄︻┻═┳一",
-          "name": "rifle",
-          "aliases": [
-            "rifle",
-            "винтовка",
-            "ружьё",
-            "ружье",
-            "автомат"
-          ]
+          "name": "rifle"
         },
         {
           "char": "╾━╤デ╦︻",
-          "name": "gun_scoped",
-          "aliases": [
-            "scoped gun",
-            "прицел",
-            "ружьё",
-            "ружье",
-            "автомат"
-          ]
+          "name": "gun_scoped"
         },
         {
           "char": "⌐╦╦═─",
-          "name": "gun_alt",
-          "aliases": [
-            "gun alt",
-            "ружьё",
-            "ружье",
-            "автомат"
-          ]
+          "name": "gun_alt"
         },
         {
           "char": "ᡕᠵデ气亠",
-          "name": "weapon",
-          "aliases": [
-            "weapon",
-            "оружие",
-            "автомат",
-            "ружьё",
-            "ружье"
-          ]
+          "name": "weapon"
         },
         {
           "char": "︻╦╤─",
-          "name": "gun_short",
-          "aliases": [
-            "short gun",
-            "пистолет",
-            "ружьё",
-            "ружье",
-            "оружие"
-          ]
+          "name": "gun_short"
         },
         {
           "char": "︻┳═一",
-          "name": "gun_long",
-          "aliases": [
-            "long gun",
-            "винтовка",
-            "ружьё",
-            "ружье",
-            "автомат"
-          ]
+          "name": "gun_long"
         },
         {
           "char": "╦̵̵̿╤─",
-          "name": "gun_sight",
-          "aliases": [
-            "gun sight",
-            "прицел",
-            "ружьё",
-            "ружье",
-            "оружие"
-          ]
+          "name": "gun_sight"
         },
         {
           "char": "▄︻═デ┻┳═",
-          "name": "rifle_scoped",
-          "aliases": [
-            "scoped rifle",
-            "винтовка",
-            "ружьё",
-            "ружье",
-            "автомат"
-          ]
+          "name": "rifle_scoped"
         },
         {
           "char": "▄︻═╦═══",
-          "name": "rifle_auto",
-          "aliases": [
-            "auto rifle",
-            "автомат",
-            "ружьё",
-            "ружье",
-            "оружие"
-          ]
+          "name": "rifle_auto"
         },
         {
           "char": "▄︻═════",
-          "name": "rifle_cannon",
-          "aliases": [
-            "cannon",
-            "пушка",
-            "ружьё",
-            "ружье",
-            "оружие"
-          ]
+          "name": "rifle_cannon"
         },
         {
           "char": "▄︻芫══━一",
-          "name": "rifle_decor",
-          "aliases": [
-            "decor rifle",
-            "винтовка",
-            "ружьё",
-            "ружье",
-            "автомат"
-          ]
+          "name": "rifle_decor"
         }
       ]
     },
@@ -1887,76 +878,35 @@
       "symbols": [
         {
           "char": "(っ˘ڡ˘ς)",
-          "name": "yummy",
-          "aliases": [
-            "yummy",
-            "вкусно",
-            "еда",
-            "ням"
-          ]
+          "name": "yummy"
         },
         {
           "char": "(๑´ڡ`๑)",
-          "name": "delicious",
-          "aliases": [
-            "delicious",
-            "вкусно",
-            "объедение"
-          ]
+          "name": "delicious"
         },
         {
           "char": "(￣﹃￣)",
-          "name": "hungry",
-          "aliases": [
-            "hungry",
-            "голодный",
-            "хочу есть"
-          ]
+          "name": "hungry"
         },
         {
           "char": "( ˘▽˘)っ♨",
-          "name": "tea",
-          "aliases": [
-            "tea",
-            "чай",
-            "чаёк"
-          ]
+          "name": "tea"
         },
         {
           "char": "( ^▽^)っ旦",
-          "name": "coffee",
-          "aliases": [
-            "coffee",
-            "кофе",
-            "кофеёк"
-          ]
+          "name": "coffee"
         },
         {
           "char": "( ˘ڡ˘ )",
-          "name": "tasty",
-          "aliases": [
-            "tasty",
-            "вкусно",
-            "смакую"
-          ]
+          "name": "tasty"
         },
         {
           "char": "(๑ᵔ⤙ᵔ๑)",
-          "name": "snack",
-          "aliases": [
-            "snack",
-            "перекус",
-            "вкусно"
-          ]
+          "name": "snack"
         },
         {
           "char": "( ˶ˆᗜˆ˵ )",
-          "name": "nom",
-          "aliases": [
-            "nom",
-            "ням",
-            "ем"
-          ]
+          "name": "nom"
         }
       ]
     },
@@ -1965,75 +915,35 @@
       "symbols": [
         {
           "char": "(๑˃ᴗ˂)ﻭ",
-          "name": "party",
-          "aliases": [
-            "party",
-            "праздник",
-            "вечеринка"
-          ]
+          "name": "party"
         },
         {
           "char": "ヽ(＾Д＾)ﾉ",
-          "name": "party_hard",
-          "aliases": [
-            "party hard",
-            "праздник",
-            "веселье"
-          ]
+          "name": "party_hard"
         },
         {
           "char": "＼(๑^ᴗ^๑)／",
-          "name": "celebrate",
-          "aliases": [
-            "celebrate",
-            "праздную",
-            "ура"
-          ]
+          "name": "celebrate"
         },
         {
           "char": "✧◝(⁰▿⁰)◜✧",
-          "name": "sparkles",
-          "aliases": [
-            "sparkles",
-            "искры",
-            "сияние"
-          ]
+          "name": "sparkles"
         },
         {
           "char": "(ﾉ´ヮ`)ﾉ*: ･ﾟ",
-          "name": "confetti",
-          "aliases": [
-            "confetti",
-            "конфетти",
-            "праздник"
-          ]
+          "name": "confetti"
         },
         {
           "char": "ヽ(*⌒▽⌒*)ﾉ",
-          "name": "festival",
-          "aliases": [
-            "festival",
-            "фестиваль",
-            "веселье"
-          ]
+          "name": "festival"
         },
         {
           "char": "٩(｡•́‿•̀｡)۶",
-          "name": "hooray_2",
-          "aliases": [
-            "hooray 2",
-            "ура",
-            "радость"
-          ]
+          "name": "hooray_2"
         },
         {
           "char": "ヽ(>∀<☆)ノ",
-          "name": "star_cheer",
-          "aliases": [
-            "star cheer",
-            "звёздное ура",
-            "радость"
-          ]
+          "name": "star_cheer"
         }
       ]
     }

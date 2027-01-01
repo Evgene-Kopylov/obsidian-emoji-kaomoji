@@ -1,4 +1,5 @@
 import { normalizePath, type App } from "obsidian";
+import { aliasesFor, type AliasLibrary } from "./aliases";
 import kaomojiData from "./data/kaomoji.json";
 import standardData from "./data/standard-emoji.json";
 import textSymbols from "./data/text-symbols.json";
@@ -21,13 +22,13 @@ import type {
 } from "./types";
 
 interface StandardIndexFile {
-	emojis: Array<{ emoji: string; name: string; aliases: string[]; skinTones?: string[] }>;
+	emojis: Array<{ emoji: string; name: string; skinTones?: string[] }>;
 }
 
 interface TextSymbolsFile {
 	collections: Array<{
 		title: string;
-		symbols: Array<{ char: string; name: string; aliases: string[] }>;
+		symbols: Array<{ char: string; name: string }>;
 	}>;
 }
 
@@ -36,14 +37,18 @@ function buildStandardEntries(): StandardEmojiEntry[] {
 		kind: "standard",
 		char: entry.emoji,
 		displayName: entry.name,
-		aliases: entry.aliases,
+		aliases: aliasesFor("standard-emoji", entry.name),
 		collection: STANDARD_COLLECTION,
 		skinTones: entry.skinTones,
 	}));
 }
 
 /** Текстовые библиотеки (символы Unicode и каомодзи) — по коллекциям. */
-function buildTextEntries(data: TextSymbolsFile, wide = false): StandardEmojiEntry[] {
+function buildTextEntries(
+	data: TextSymbolsFile,
+	library: AliasLibrary,
+	wide = false,
+): StandardEmojiEntry[] {
 	const result: StandardEmojiEntry[] = [];
 	for (const collection of data.collections) {
 		for (const symbol of collection.symbols) {
@@ -51,7 +56,7 @@ function buildTextEntries(data: TextSymbolsFile, wide = false): StandardEmojiEnt
 				kind: "standard",
 				char: symbol.char,
 				displayName: symbol.name,
-				aliases: symbol.aliases,
+				aliases: aliasesFor(library, symbol.name),
 				collection: collection.title,
 				wide: wide || undefined,
 			});
@@ -218,16 +223,18 @@ export async function loadRegistry(
 	const customByShortcode = new Map(uniqueCustom.map((entry) => [entry.displayName, entry]));
 
 	const disabled = new Set(disabledKaomoji);
-	const builtInKaomoji = buildTextEntries(kaomojiData as TextSymbolsFile, true).filter(
-		(entry) => !disabled.has(entry.char),
-	);
+	const builtInKaomoji = buildTextEntries(
+		kaomojiData as TextSymbolsFile,
+		"kaomoji",
+		true,
+	).filter((entry) => !disabled.has(entry.char));
 	const kaomojiEntries = includeKaomoji
 		? [...builtInKaomoji, ...buildCustomKaomojiEntries(customKaomoji)]
 		: [];
 
 	const entries: EmojiEntry[] = [
 		...buildStandardEntries(),
-		...buildTextEntries(textSymbols),
+		...buildTextEntries(textSymbols as TextSymbolsFile, "text-symbols"),
 		...kaomojiEntries,
 		...uniqueCustom,
 	];

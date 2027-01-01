@@ -2,6 +2,8 @@ import type { SearchResult } from "obsidian";
 import { describe, expect, it } from "vitest";
 import { DEFAULT_DISABLED_KAOMOJI, KAOMOJI_MAX_LENGTH } from "../src/constants";
 import kaomoji from "../src/data/kaomoji.json";
+import enLang from "../src/data/lang/en.json";
+import ruLang from "../src/data/lang/ru.json";
 import { normalizeCustomKaomoji, normalizeDisabledKaomoji } from "../src/kaomoji";
 import { matchEntries } from "../src/search";
 import type { EmojiEntry } from "../src/types";
@@ -10,14 +12,21 @@ interface TextSymbolsFile {
 	defaultEnabled: string[];
 	collections: Array<{
 		title: string;
-		symbols: Array<{ char: string; name: string; aliases: string[] }>;
+		symbols: Array<{ char: string; name: string }>;
 	}>;
 }
 
 const data = kaomoji as TextSymbolsFile;
+const enAliases = (enLang as unknown as { kaomoji: Record<string, string[]> }).kaomoji;
+const ruAliases = (ruLang as unknown as { kaomoji: Record<string, string[]> }).kaomoji;
 
 function allSymbols() {
-	return data.collections.flatMap((collection) => collection.symbols);
+	return data.collections.flatMap((collection) =>
+		collection.symbols.map((symbol) => ({
+			...symbol,
+			aliases: [...(enAliases[symbol.name] ?? []), ...(ruAliases[symbol.name] ?? [])],
+		})),
+	);
 }
 
 function toEntries(): EmojiEntry[] {
@@ -26,7 +35,10 @@ function toEntries(): EmojiEntry[] {
 			kind: "standard" as const,
 			char: symbol.char,
 			displayName: symbol.name,
-			aliases: symbol.aliases,
+			aliases: [
+				...(enAliases[symbol.name] ?? []),
+				...(ruAliases[symbol.name] ?? []),
+			],
 			collection: collection.title,
 			wide: true,
 		})),
