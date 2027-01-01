@@ -13,7 +13,9 @@
             "leftwards_arrow",
             "стрелка влево",
             "влево",
-            "налево"
+            "налево",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -23,7 +25,9 @@
             "upwards arrow",
             "upwards_arrow",
             "стрелка вверх",
-            "вверх"
+            "вверх",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -34,7 +38,9 @@
             "rightwards_arrow",
             "стрелка вправо",
             "вправо",
-            "направо"
+            "направо",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -44,7 +50,9 @@
             "downwards arrow",
             "downwards_arrow",
             "стрелка вниз",
-            "вниз"
+            "вниз",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -52,7 +60,9 @@
           "name": "leftwards_arrow_with_stroke",
           "aliases": [
             "leftwards arrow with stroke",
-            "leftwards_arrow_with_stroke"
+            "leftwards_arrow_with_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -60,7 +70,9 @@
           "name": "rightwards_arrow_with_stroke",
           "aliases": [
             "rightwards arrow with stroke",
-            "rightwards_arrow_with_stroke"
+            "rightwards_arrow_with_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -68,7 +80,9 @@
           "name": "leftwards_wave_arrow",
           "aliases": [
             "leftwards wave arrow",
-            "leftwards_wave_arrow"
+            "leftwards_wave_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -76,7 +90,9 @@
           "name": "rightwards_wave_arrow",
           "aliases": [
             "rightwards wave arrow",
-            "rightwards_wave_arrow"
+            "rightwards_wave_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -84,7 +100,9 @@
           "name": "leftwards_two_headed_arrow",
           "aliases": [
             "leftwards two headed arrow",
-            "leftwards_two_headed_arrow"
+            "leftwards_two_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -92,7 +110,9 @@
           "name": "upwards_two_headed_arrow",
           "aliases": [
             "upwards two headed arrow",
-            "upwards_two_headed_arrow"
+            "upwards_two_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -100,7 +120,9 @@
           "name": "rightwards_two_headed_arrow",
           "aliases": [
             "rightwards two headed arrow",
-            "rightwards_two_headed_arrow"
+            "rightwards_two_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -108,7 +130,9 @@
           "name": "downwards_two_headed_arrow",
           "aliases": [
             "downwards two headed arrow",
-            "downwards_two_headed_arrow"
+            "downwards_two_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -116,7 +140,9 @@
           "name": "leftwards_arrow_with_tail",
           "aliases": [
             "leftwards arrow with tail",
-            "leftwards_arrow_with_tail"
+            "leftwards_arrow_with_tail",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -124,7 +150,9 @@
           "name": "rightwards_arrow_with_tail",
           "aliases": [
             "rightwards arrow with tail",
-            "rightwards_arrow_with_tail"
+            "rightwards_arrow_with_tail",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -132,7 +160,9 @@
           "name": "leftwards_arrow_from_bar",
           "aliases": [
             "leftwards arrow from bar",
-            "leftwards_arrow_from_bar"
+            "leftwards_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -140,7 +170,9 @@
           "name": "upwards_arrow_from_bar",
           "aliases": [
             "upwards arrow from bar",
-            "upwards_arrow_from_bar"
+            "upwards_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -148,7 +180,9 @@
           "name": "rightwards_arrow_from_bar",
           "aliases": [
             "rightwards arrow from bar",
-            "rightwards_arrow_from_bar"
+            "rightwards_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -156,7 +190,9 @@
           "name": "downwards_arrow_from_bar",
           "aliases": [
             "downwards arrow from bar",
-            "downwards_arrow_from_bar"
+            "downwards_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -164,7 +200,9 @@
           "name": "up_down_arrow_with_base",
           "aliases": [
             "up down arrow with base",
-            "up_down_arrow_with_base"
+            "up_down_arrow_with_base",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -172,7 +210,9 @@
           "name": "leftwards_arrow_with_loop",
           "aliases": [
             "leftwards arrow with loop",
-            "leftwards_arrow_with_loop"
+            "leftwards_arrow_with_loop",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -180,7 +220,9 @@
           "name": "rightwards_arrow_with_loop",
           "aliases": [
             "rightwards arrow with loop",
-            "rightwards_arrow_with_loop"
+            "rightwards_arrow_with_loop",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -188,7 +230,9 @@
           "name": "left_right_wave_arrow",
           "aliases": [
             "left right wave arrow",
-            "left_right_wave_arrow"
+            "left_right_wave_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -196,7 +240,9 @@
           "name": "left_right_arrow_with_stroke",
           "aliases": [
             "left right arrow with stroke",
-            "left_right_arrow_with_stroke"
+            "left_right_arrow_with_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -204,7 +250,9 @@
           "name": "downwards_zigzag_arrow",
           "aliases": [
             "downwards zigzag arrow",
-            "downwards_zigzag_arrow"
+            "downwards_zigzag_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -212,7 +260,9 @@
           "name": "upwards_arrow_with_tip_leftwards",
           "aliases": [
             "upwards arrow with tip leftwards",
-            "upwards_arrow_with_tip_leftwards"
+            "upwards_arrow_with_tip_leftwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -220,7 +270,9 @@
           "name": "upwards_arrow_with_tip_rightwards",
           "aliases": [
             "upwards arrow with tip rightwards",
-            "upwards_arrow_with_tip_rightwards"
+            "upwards_arrow_with_tip_rightwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -228,7 +280,9 @@
           "name": "downwards_arrow_with_tip_leftwards",
           "aliases": [
             "downwards arrow with tip leftwards",
-            "downwards_arrow_with_tip_leftwards"
+            "downwards_arrow_with_tip_leftwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -236,7 +290,9 @@
           "name": "downwards_arrow_with_tip_rightwards",
           "aliases": [
             "downwards arrow with tip rightwards",
-            "downwards_arrow_with_tip_rightwards"
+            "downwards_arrow_with_tip_rightwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -244,7 +300,9 @@
           "name": "rightwards_arrow_with_corner_downwards",
           "aliases": [
             "rightwards arrow with corner downwards",
-            "rightwards_arrow_with_corner_downwards"
+            "rightwards_arrow_with_corner_downwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -253,7 +311,9 @@
           "aliases": [
             "downwards arrow with corner leftwards",
             "downwards_arrow_with_corner_leftwards",
-            "возврат каретки"
+            "возврат каретки",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -261,7 +321,9 @@
           "name": "anticlockwise_top_semicircle_arrow",
           "aliases": [
             "anticlockwise top semicircle arrow",
-            "anticlockwise_top_semicircle_arrow"
+            "anticlockwise_top_semicircle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -269,7 +331,9 @@
           "name": "clockwise_top_semicircle_arrow",
           "aliases": [
             "clockwise top semicircle arrow",
-            "clockwise_top_semicircle_arrow"
+            "clockwise_top_semicircle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -277,7 +341,9 @@
           "name": "north_west_arrow_to_long_bar",
           "aliases": [
             "north west arrow to long bar",
-            "north_west_arrow_to_long_bar"
+            "north_west_arrow_to_long_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -285,7 +351,9 @@
           "name": "leftwards_arrow_to_bar_over_rightwards_arrow_to_bar",
           "aliases": [
             "leftwards arrow to bar over rightwards arrow to bar",
-            "leftwards_arrow_to_bar_over_rightwards_arrow_to_bar"
+            "leftwards_arrow_to_bar_over_rightwards_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -294,7 +362,9 @@
           "aliases": [
             "anticlockwise open circle arrow",
             "anticlockwise_open_circle_arrow",
-            "против часовой"
+            "против часовой",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -303,7 +373,9 @@
           "aliases": [
             "clockwise open circle arrow",
             "clockwise_open_circle_arrow",
-            "по часовой"
+            "по часовой",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -375,7 +447,9 @@
           "name": "rightwards_arrow_over_leftwards_arrow",
           "aliases": [
             "rightwards arrow over leftwards arrow",
-            "rightwards_arrow_over_leftwards_arrow"
+            "rightwards_arrow_over_leftwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -383,7 +457,9 @@
           "name": "upwards_arrow_leftwards_of_downwards_arrow",
           "aliases": [
             "upwards arrow leftwards of downwards arrow",
-            "upwards_arrow_leftwards_of_downwards_arrow"
+            "upwards_arrow_leftwards_of_downwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -391,7 +467,9 @@
           "name": "leftwards_arrow_over_rightwards_arrow",
           "aliases": [
             "leftwards arrow over rightwards arrow",
-            "leftwards_arrow_over_rightwards_arrow"
+            "leftwards_arrow_over_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -399,7 +477,9 @@
           "name": "leftwards_paired_arrows",
           "aliases": [
             "leftwards paired arrows",
-            "leftwards_paired_arrows"
+            "leftwards_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -407,7 +487,9 @@
           "name": "upwards_paired_arrows",
           "aliases": [
             "upwards paired arrows",
-            "upwards_paired_arrows"
+            "upwards_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -415,7 +497,9 @@
           "name": "rightwards_paired_arrows",
           "aliases": [
             "rightwards paired arrows",
-            "rightwards_paired_arrows"
+            "rightwards_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -423,7 +507,9 @@
           "name": "downwards_paired_arrows",
           "aliases": [
             "downwards paired arrows",
-            "downwards_paired_arrows"
+            "downwards_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -447,7 +533,9 @@
           "name": "leftwards_double_arrow_with_stroke",
           "aliases": [
             "leftwards double arrow with stroke",
-            "leftwards_double_arrow_with_stroke"
+            "leftwards_double_arrow_with_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -455,7 +543,9 @@
           "name": "left_right_double_arrow_with_stroke",
           "aliases": [
             "left right double arrow with stroke",
-            "left_right_double_arrow_with_stroke"
+            "left_right_double_arrow_with_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -463,7 +553,9 @@
           "name": "rightwards_double_arrow_with_stroke",
           "aliases": [
             "rightwards double arrow with stroke",
-            "rightwards_double_arrow_with_stroke"
+            "rightwards_double_arrow_with_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -472,7 +564,9 @@
           "aliases": [
             "leftwards double arrow",
             "leftwards_double_arrow",
-            "двойная стрелка влево"
+            "двойная стрелка влево",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -481,7 +575,9 @@
           "aliases": [
             "upwards double arrow",
             "upwards_double_arrow",
-            "двойная стрелка вверх"
+            "двойная стрелка вверх",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -491,7 +587,9 @@
             "rightwards double arrow",
             "rightwards_double_arrow",
             "двойная стрелка вправо",
-            "следует"
+            "следует",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -500,7 +598,9 @@
           "aliases": [
             "downwards double arrow",
             "downwards_double_arrow",
-            "двойная стрелка вниз"
+            "двойная стрелка вниз",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -510,7 +610,9 @@
             "left right double arrow",
             "left_right_double_arrow",
             "двойная стрелка влево-вправо",
-            "равносильно"
+            "равносильно",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -518,7 +620,9 @@
           "name": "up_down_double_arrow",
           "aliases": [
             "up down double arrow",
-            "up_down_double_arrow"
+            "up_down_double_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -526,7 +630,9 @@
           "name": "north_west_double_arrow",
           "aliases": [
             "north west double arrow",
-            "north_west_double_arrow"
+            "north_west_double_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -534,7 +640,9 @@
           "name": "north_east_double_arrow",
           "aliases": [
             "north east double arrow",
-            "north_east_double_arrow"
+            "north_east_double_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -542,7 +650,9 @@
           "name": "south_east_double_arrow",
           "aliases": [
             "south east double arrow",
-            "south_east_double_arrow"
+            "south_east_double_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -550,7 +660,9 @@
           "name": "south_west_double_arrow",
           "aliases": [
             "south west double arrow",
-            "south_west_double_arrow"
+            "south_west_double_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -558,7 +670,9 @@
           "name": "leftwards_triple_arrow",
           "aliases": [
             "leftwards triple arrow",
-            "leftwards_triple_arrow"
+            "leftwards_triple_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -566,7 +680,9 @@
           "name": "rightwards_triple_arrow",
           "aliases": [
             "rightwards triple arrow",
-            "rightwards_triple_arrow"
+            "rightwards_triple_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -574,7 +690,9 @@
           "name": "leftwards_squiggle_arrow",
           "aliases": [
             "leftwards squiggle arrow",
-            "leftwards_squiggle_arrow"
+            "leftwards_squiggle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -582,7 +700,9 @@
           "name": "rightwards_squiggle_arrow",
           "aliases": [
             "rightwards squiggle arrow",
-            "rightwards_squiggle_arrow"
+            "rightwards_squiggle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -590,7 +710,9 @@
           "name": "upwards_arrow_with_double_stroke",
           "aliases": [
             "upwards arrow with double stroke",
-            "upwards_arrow_with_double_stroke"
+            "upwards_arrow_with_double_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -598,7 +720,9 @@
           "name": "downwards_arrow_with_double_stroke",
           "aliases": [
             "downwards arrow with double stroke",
-            "downwards_arrow_with_double_stroke"
+            "downwards_arrow_with_double_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -606,7 +730,9 @@
           "name": "leftwards_dashed_arrow",
           "aliases": [
             "leftwards dashed arrow",
-            "leftwards_dashed_arrow"
+            "leftwards_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -614,7 +740,9 @@
           "name": "upwards_dashed_arrow",
           "aliases": [
             "upwards dashed arrow",
-            "upwards_dashed_arrow"
+            "upwards_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -622,7 +750,9 @@
           "name": "rightwards_dashed_arrow",
           "aliases": [
             "rightwards dashed arrow",
-            "rightwards_dashed_arrow"
+            "rightwards_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -630,7 +760,9 @@
           "name": "downwards_dashed_arrow",
           "aliases": [
             "downwards dashed arrow",
-            "downwards_dashed_arrow"
+            "downwards_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -638,7 +770,9 @@
           "name": "leftwards_arrow_to_bar",
           "aliases": [
             "leftwards arrow to bar",
-            "leftwards_arrow_to_bar"
+            "leftwards_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -646,7 +780,9 @@
           "name": "rightwards_arrow_to_bar",
           "aliases": [
             "rightwards arrow to bar",
-            "rightwards_arrow_to_bar"
+            "rightwards_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -654,7 +790,9 @@
           "name": "leftwards_white_arrow",
           "aliases": [
             "leftwards white arrow",
-            "leftwards_white_arrow"
+            "leftwards_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -664,7 +802,9 @@
             "upwards white arrow",
             "upwards_white_arrow",
             "шифт",
-            "shift"
+            "shift",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -672,7 +812,9 @@
           "name": "rightwards_white_arrow",
           "aliases": [
             "rightwards white arrow",
-            "rightwards_white_arrow"
+            "rightwards_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -680,7 +822,9 @@
           "name": "downwards_white_arrow",
           "aliases": [
             "downwards white arrow",
-            "downwards_white_arrow"
+            "downwards_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -688,7 +832,9 @@
           "name": "upwards_white_arrow_from_bar",
           "aliases": [
             "upwards white arrow from bar",
-            "upwards_white_arrow_from_bar"
+            "upwards_white_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -696,7 +842,9 @@
           "name": "upwards_white_arrow_on_pedestal",
           "aliases": [
             "upwards white arrow on pedestal",
-            "upwards_white_arrow_on_pedestal"
+            "upwards_white_arrow_on_pedestal",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -704,7 +852,9 @@
           "name": "upwards_white_arrow_on_pedestal_with_horizontal_bar",
           "aliases": [
             "upwards white arrow on pedestal with horizontal bar",
-            "upwards_white_arrow_on_pedestal_with_horizontal_bar"
+            "upwards_white_arrow_on_pedestal_with_horizontal_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -712,7 +862,9 @@
           "name": "upwards_white_arrow_on_pedestal_with_vertical_bar",
           "aliases": [
             "upwards white arrow on pedestal with vertical bar",
-            "upwards_white_arrow_on_pedestal_with_vertical_bar"
+            "upwards_white_arrow_on_pedestal_with_vertical_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -720,7 +872,9 @@
           "name": "upwards_white_double_arrow",
           "aliases": [
             "upwards white double arrow",
-            "upwards_white_double_arrow"
+            "upwards_white_double_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -728,7 +882,9 @@
           "name": "upwards_white_double_arrow_on_pedestal",
           "aliases": [
             "upwards white double arrow on pedestal",
-            "upwards_white_double_arrow_on_pedestal"
+            "upwards_white_double_arrow_on_pedestal",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -736,7 +892,9 @@
           "name": "rightwards_white_arrow_from_wall",
           "aliases": [
             "rightwards white arrow from wall",
-            "rightwards_white_arrow_from_wall"
+            "rightwards_white_arrow_from_wall",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -744,7 +902,9 @@
           "name": "north_west_arrow_to_corner",
           "aliases": [
             "north west arrow to corner",
-            "north_west_arrow_to_corner"
+            "north_west_arrow_to_corner",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -752,7 +912,9 @@
           "name": "south_east_arrow_to_corner",
           "aliases": [
             "south east arrow to corner",
-            "south_east_arrow_to_corner"
+            "south_east_arrow_to_corner",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -760,7 +922,9 @@
           "name": "up_down_white_arrow",
           "aliases": [
             "up down white arrow",
-            "up_down_white_arrow"
+            "up_down_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -768,7 +932,9 @@
           "name": "right_arrow_with_small_circle",
           "aliases": [
             "right arrow with small circle",
-            "right_arrow_with_small_circle"
+            "right_arrow_with_small_circle",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -776,7 +942,9 @@
           "name": "downwards_arrow_leftwards_of_upwards_arrow",
           "aliases": [
             "downwards arrow leftwards of upwards arrow",
-            "downwards_arrow_leftwards_of_upwards_arrow"
+            "downwards_arrow_leftwards_of_upwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -784,7 +952,9 @@
           "name": "three_rightwards_arrows",
           "aliases": [
             "three rightwards arrows",
-            "three_rightwards_arrows"
+            "three_rightwards_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -792,7 +962,9 @@
           "name": "leftwards_arrow_with_vertical_stroke",
           "aliases": [
             "leftwards arrow with vertical stroke",
-            "leftwards_arrow_with_vertical_stroke"
+            "leftwards_arrow_with_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -800,7 +972,9 @@
           "name": "rightwards_arrow_with_vertical_stroke",
           "aliases": [
             "rightwards arrow with vertical stroke",
-            "rightwards_arrow_with_vertical_stroke"
+            "rightwards_arrow_with_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -808,7 +982,9 @@
           "name": "left_right_arrow_with_vertical_stroke",
           "aliases": [
             "left right arrow with vertical stroke",
-            "left_right_arrow_with_vertical_stroke"
+            "left_right_arrow_with_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -816,7 +992,9 @@
           "name": "leftwards_arrow_with_double_vertical_stroke",
           "aliases": [
             "leftwards arrow with double vertical stroke",
-            "leftwards_arrow_with_double_vertical_stroke"
+            "leftwards_arrow_with_double_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -824,7 +1002,9 @@
           "name": "rightwards_arrow_with_double_vertical_stroke",
           "aliases": [
             "rightwards arrow with double vertical stroke",
-            "rightwards_arrow_with_double_vertical_stroke"
+            "rightwards_arrow_with_double_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -832,7 +1012,9 @@
           "name": "left_right_arrow_with_double_vertical_stroke",
           "aliases": [
             "left right arrow with double vertical stroke",
-            "left_right_arrow_with_double_vertical_stroke"
+            "left_right_arrow_with_double_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -840,7 +1022,9 @@
           "name": "leftwards_open_headed_arrow",
           "aliases": [
             "leftwards open headed arrow",
-            "leftwards_open_headed_arrow"
+            "leftwards_open_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -848,7 +1032,9 @@
           "name": "rightwards_open_headed_arrow",
           "aliases": [
             "rightwards open headed arrow",
-            "rightwards_open_headed_arrow"
+            "rightwards_open_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -856,7 +1042,9 @@
           "name": "left_right_open_headed_arrow",
           "aliases": [
             "left right open headed arrow",
-            "left_right_open_headed_arrow"
+            "left_right_open_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -864,7 +1052,9 @@
           "name": "upwards_quadruple_arrow",
           "aliases": [
             "upwards quadruple arrow",
-            "upwards_quadruple_arrow"
+            "upwards_quadruple_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -872,7 +1062,9 @@
           "name": "downwards_quadruple_arrow",
           "aliases": [
             "downwards quadruple arrow",
-            "downwards_quadruple_arrow"
+            "downwards_quadruple_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -880,7 +1072,9 @@
           "name": "anticlockwise_gapped_circle_arrow",
           "aliases": [
             "anticlockwise gapped circle arrow",
-            "anticlockwise_gapped_circle_arrow"
+            "anticlockwise_gapped_circle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -888,7 +1082,9 @@
           "name": "clockwise_gapped_circle_arrow",
           "aliases": [
             "clockwise gapped circle arrow",
-            "clockwise_gapped_circle_arrow"
+            "clockwise_gapped_circle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -896,7 +1092,9 @@
           "name": "right_arrow_with_circled_plus",
           "aliases": [
             "right arrow with circled plus",
-            "right_arrow_with_circled_plus"
+            "right_arrow_with_circled_plus",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -905,7 +1103,9 @@
           "aliases": [
             "long leftwards arrow",
             "long_leftwards_arrow",
-            "длинная стрелка влево"
+            "длинная стрелка влево",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -914,7 +1114,9 @@
           "aliases": [
             "long rightwards arrow",
             "long_rightwards_arrow",
-            "длинная стрелка вправо"
+            "длинная стрелка вправо",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -922,7 +1124,9 @@
           "name": "long_left_right_arrow",
           "aliases": [
             "long left right arrow",
-            "long_left_right_arrow"
+            "long_left_right_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -931,7 +1135,9 @@
           "aliases": [
             "long leftwards double arrow",
             "long_leftwards_double_arrow",
-            "длинная двойная стрелка влево"
+            "длинная двойная стрелка влево",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -940,7 +1146,9 @@
           "aliases": [
             "long rightwards double arrow",
             "long_rightwards_double_arrow",
-            "длинная двойная стрелка вправо"
+            "длинная двойная стрелка вправо",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -949,7 +1157,9 @@
           "aliases": [
             "long left right double arrow",
             "long_left_right_double_arrow",
-            "длинная двойная стрелка влево-вправо"
+            "длинная двойная стрелка влево-вправо",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -957,7 +1167,9 @@
           "name": "long_leftwards_arrow_from_bar",
           "aliases": [
             "long leftwards arrow from bar",
-            "long_leftwards_arrow_from_bar"
+            "long_leftwards_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -965,7 +1177,9 @@
           "name": "long_rightwards_arrow_from_bar",
           "aliases": [
             "long rightwards arrow from bar",
-            "long_rightwards_arrow_from_bar"
+            "long_rightwards_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -973,7 +1187,9 @@
           "name": "long_leftwards_double_arrow_from_bar",
           "aliases": [
             "long leftwards double arrow from bar",
-            "long_leftwards_double_arrow_from_bar"
+            "long_leftwards_double_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -981,7 +1197,9 @@
           "name": "long_rightwards_double_arrow_from_bar",
           "aliases": [
             "long rightwards double arrow from bar",
-            "long_rightwards_double_arrow_from_bar"
+            "long_rightwards_double_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -989,7 +1207,9 @@
           "name": "long_rightwards_squiggle_arrow",
           "aliases": [
             "long rightwards squiggle arrow",
-            "long_rightwards_squiggle_arrow"
+            "long_rightwards_squiggle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         }
       ]
@@ -5600,7 +5820,9 @@
           "name": "north_east_white_arrow",
           "aliases": [
             "north east white arrow",
-            "north_east_white_arrow"
+            "north_east_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5608,7 +5830,9 @@
           "name": "north_west_white_arrow",
           "aliases": [
             "north west white arrow",
-            "north_west_white_arrow"
+            "north_west_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5616,7 +5840,9 @@
           "name": "south_east_white_arrow",
           "aliases": [
             "south east white arrow",
-            "south_east_white_arrow"
+            "south_east_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5624,7 +5850,9 @@
           "name": "south_west_white_arrow",
           "aliases": [
             "south west white arrow",
-            "south_west_white_arrow"
+            "south_west_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5632,7 +5860,9 @@
           "name": "left_right_white_arrow",
           "aliases": [
             "left right white arrow",
-            "left_right_white_arrow"
+            "left_right_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5640,7 +5870,9 @@
           "name": "north_east_black_arrow",
           "aliases": [
             "north east black arrow",
-            "north_east_black_arrow"
+            "north_east_black_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5648,7 +5880,9 @@
           "name": "north_west_black_arrow",
           "aliases": [
             "north west black arrow",
-            "north_west_black_arrow"
+            "north_west_black_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5656,7 +5890,9 @@
           "name": "south_east_black_arrow",
           "aliases": [
             "south east black arrow",
-            "south_east_black_arrow"
+            "south_east_black_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5664,7 +5900,9 @@
           "name": "south_west_black_arrow",
           "aliases": [
             "south west black arrow",
-            "south_west_black_arrow"
+            "south_west_black_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5672,7 +5910,9 @@
           "name": "left_right_black_arrow",
           "aliases": [
             "left right black arrow",
-            "left_right_black_arrow"
+            "left_right_black_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5680,7 +5920,9 @@
           "name": "up_down_black_arrow",
           "aliases": [
             "up down black arrow",
-            "up_down_black_arrow"
+            "up_down_black_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5688,7 +5930,9 @@
           "name": "rightwards_arrow_with_tip_downwards",
           "aliases": [
             "rightwards arrow with tip downwards",
-            "rightwards_arrow_with_tip_downwards"
+            "rightwards_arrow_with_tip_downwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5696,7 +5940,9 @@
           "name": "rightwards_arrow_with_tip_upwards",
           "aliases": [
             "rightwards arrow with tip upwards",
-            "rightwards_arrow_with_tip_upwards"
+            "rightwards_arrow_with_tip_upwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5704,7 +5950,9 @@
           "name": "leftwards_arrow_with_tip_downwards",
           "aliases": [
             "leftwards arrow with tip downwards",
-            "leftwards_arrow_with_tip_downwards"
+            "leftwards_arrow_with_tip_downwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5712,7 +5960,9 @@
           "name": "leftwards_arrow_with_tip_upwards",
           "aliases": [
             "leftwards arrow with tip upwards",
-            "leftwards_arrow_with_tip_upwards"
+            "leftwards_arrow_with_tip_upwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5944,7 +6194,9 @@
           "name": "left_arrow_with_small_circle",
           "aliases": [
             "left arrow with small circle",
-            "left_arrow_with_small_circle"
+            "left_arrow_with_small_circle",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5952,7 +6204,9 @@
           "name": "three_leftwards_arrows",
           "aliases": [
             "three leftwards arrows",
-            "three_leftwards_arrows"
+            "three_leftwards_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5960,7 +6214,9 @@
           "name": "left_arrow_with_circled_plus",
           "aliases": [
             "left arrow with circled plus",
-            "left_arrow_with_circled_plus"
+            "left_arrow_with_circled_plus",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5968,7 +6224,9 @@
           "name": "long_leftwards_squiggle_arrow",
           "aliases": [
             "long leftwards squiggle arrow",
-            "long_leftwards_squiggle_arrow"
+            "long_leftwards_squiggle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5976,7 +6234,9 @@
           "name": "leftwards_two_headed_arrow_with_vertical_stroke",
           "aliases": [
             "leftwards two headed arrow with vertical stroke",
-            "leftwards_two_headed_arrow_with_vertical_stroke"
+            "leftwards_two_headed_arrow_with_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5984,7 +6244,9 @@
           "name": "leftwards_two_headed_arrow_with_double_vertical_stroke",
           "aliases": [
             "leftwards two headed arrow with double vertical stroke",
-            "leftwards_two_headed_arrow_with_double_vertical_stroke"
+            "leftwards_two_headed_arrow_with_double_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -5992,7 +6254,9 @@
           "name": "leftwards_two_headed_arrow_from_bar",
           "aliases": [
             "leftwards two headed arrow from bar",
-            "leftwards_two_headed_arrow_from_bar"
+            "leftwards_two_headed_arrow_from_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6000,7 +6264,9 @@
           "name": "leftwards_two_headed_triple_dash_arrow",
           "aliases": [
             "leftwards two headed triple dash arrow",
-            "leftwards_two_headed_triple_dash_arrow"
+            "leftwards_two_headed_triple_dash_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6008,7 +6274,9 @@
           "name": "leftwards_arrow_with_dotted_stem",
           "aliases": [
             "leftwards arrow with dotted stem",
-            "leftwards_arrow_with_dotted_stem"
+            "leftwards_arrow_with_dotted_stem",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6016,7 +6284,9 @@
           "name": "leftwards_arrow_with_tail_with_vertical_stroke",
           "aliases": [
             "leftwards arrow with tail with vertical stroke",
-            "leftwards_arrow_with_tail_with_vertical_stroke"
+            "leftwards_arrow_with_tail_with_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6024,7 +6294,9 @@
           "name": "leftwards_arrow_with_tail_with_double_vertical_stroke",
           "aliases": [
             "leftwards arrow with tail with double vertical stroke",
-            "leftwards_arrow_with_tail_with_double_vertical_stroke"
+            "leftwards_arrow_with_tail_with_double_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6032,7 +6304,9 @@
           "name": "leftwards_two_headed_arrow_with_tail",
           "aliases": [
             "leftwards two headed arrow with tail",
-            "leftwards_two_headed_arrow_with_tail"
+            "leftwards_two_headed_arrow_with_tail",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6040,7 +6314,9 @@
           "name": "leftwards_two_headed_arrow_with_tail_with_vertical_stroke",
           "aliases": [
             "leftwards two headed arrow with tail with vertical stroke",
-            "leftwards_two_headed_arrow_with_tail_with_vertical_stroke"
+            "leftwards_two_headed_arrow_with_tail_with_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6048,7 +6324,9 @@
           "name": "leftwards_two_headed_arrow_with_tail_with_double_vertical_stroke",
           "aliases": [
             "leftwards two headed arrow with tail with double vertical stroke",
-            "leftwards_two_headed_arrow_with_tail_with_double_vertical_stroke"
+            "leftwards_two_headed_arrow_with_tail_with_double_vertical_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6056,7 +6334,9 @@
           "name": "leftwards_arrow_through_x",
           "aliases": [
             "leftwards arrow through x",
-            "leftwards_arrow_through_x"
+            "leftwards_arrow_through_x",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6064,7 +6344,9 @@
           "name": "wave_arrow_pointing_directly_left",
           "aliases": [
             "wave arrow pointing directly left",
-            "wave_arrow_pointing_directly_left"
+            "wave_arrow_pointing_directly_left",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6072,7 +6354,9 @@
           "name": "equals_sign_above_leftwards_arrow",
           "aliases": [
             "equals sign above leftwards arrow",
-            "equals_sign_above_leftwards_arrow"
+            "equals_sign_above_leftwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6080,7 +6364,9 @@
           "name": "reverse_tilde_operator_above_leftwards_arrow",
           "aliases": [
             "reverse tilde operator above leftwards arrow",
-            "reverse_tilde_operator_above_leftwards_arrow"
+            "reverse_tilde_operator_above_leftwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6088,7 +6374,9 @@
           "name": "leftwards_arrow_above_reverse_almost_equal_to",
           "aliases": [
             "leftwards arrow above reverse almost equal to",
-            "leftwards_arrow_above_reverse_almost_equal_to"
+            "leftwards_arrow_above_reverse_almost_equal_to",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6096,7 +6384,9 @@
           "name": "rightwards_arrow_through_greater_than",
           "aliases": [
             "rightwards arrow through greater than",
-            "rightwards_arrow_through_greater_than"
+            "rightwards_arrow_through_greater_than",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6104,7 +6394,9 @@
           "name": "rightwards_arrow_through_superset",
           "aliases": [
             "rightwards arrow through superset",
-            "rightwards_arrow_through_superset"
+            "rightwards_arrow_through_superset",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6112,7 +6404,9 @@
           "name": "leftwards_quadruple_arrow",
           "aliases": [
             "leftwards quadruple arrow",
-            "leftwards_quadruple_arrow"
+            "leftwards_quadruple_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6120,7 +6414,9 @@
           "name": "rightwards_quadruple_arrow",
           "aliases": [
             "rightwards quadruple arrow",
-            "rightwards_quadruple_arrow"
+            "rightwards_quadruple_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6128,7 +6424,9 @@
           "name": "reverse_tilde_operator_above_rightwards_arrow",
           "aliases": [
             "reverse tilde operator above rightwards arrow",
-            "reverse_tilde_operator_above_rightwards_arrow"
+            "reverse_tilde_operator_above_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6136,7 +6434,9 @@
           "name": "rightwards_arrow_above_reverse_almost_equal_to",
           "aliases": [
             "rightwards arrow above reverse almost equal to",
-            "rightwards_arrow_above_reverse_almost_equal_to"
+            "rightwards_arrow_above_reverse_almost_equal_to",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6144,7 +6444,9 @@
           "name": "tilde_operator_above_leftwards_arrow",
           "aliases": [
             "tilde operator above leftwards arrow",
-            "tilde_operator_above_leftwards_arrow"
+            "tilde_operator_above_leftwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6152,7 +6454,9 @@
           "name": "leftwards_arrow_above_almost_equal_to",
           "aliases": [
             "leftwards arrow above almost equal to",
-            "leftwards_arrow_above_almost_equal_to"
+            "leftwards_arrow_above_almost_equal_to",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6160,7 +6464,9 @@
           "name": "leftwards_arrow_above_reverse_tilde_operator",
           "aliases": [
             "leftwards arrow above reverse tilde operator",
-            "leftwards_arrow_above_reverse_tilde_operator"
+            "leftwards_arrow_above_reverse_tilde_operator",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6168,7 +6474,9 @@
           "name": "rightwards_arrow_above_reverse_tilde_operator",
           "aliases": [
             "rightwards arrow above reverse tilde operator",
-            "rightwards_arrow_above_reverse_tilde_operator"
+            "rightwards_arrow_above_reverse_tilde_operator",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6176,7 +6484,9 @@
           "name": "downwards_triangle_headed_zigzag_arrow",
           "aliases": [
             "downwards triangle headed zigzag arrow",
-            "downwards_triangle_headed_zigzag_arrow"
+            "downwards_triangle_headed_zigzag_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6184,7 +6494,9 @@
           "name": "short_slanted_north_arrow",
           "aliases": [
             "short slanted north arrow",
-            "short_slanted_north_arrow"
+            "short_slanted_north_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6192,7 +6504,9 @@
           "name": "short_backslanted_south_arrow",
           "aliases": [
             "short backslanted south arrow",
-            "short_backslanted_south_arrow"
+            "short_backslanted_south_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6264,7 +6578,9 @@
           "name": "slanted_north_arrow_with_hooked_head",
           "aliases": [
             "slanted north arrow with hooked head",
-            "slanted_north_arrow_with_hooked_head"
+            "slanted_north_arrow_with_hooked_head",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6272,7 +6588,9 @@
           "name": "backslanted_south_arrow_with_hooked_tail",
           "aliases": [
             "backslanted south arrow with hooked tail",
-            "backslanted_south_arrow_with_hooked_tail"
+            "backslanted_south_arrow_with_hooked_tail",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6280,7 +6598,9 @@
           "name": "slanted_north_arrow_with_horizontal_tail",
           "aliases": [
             "slanted north arrow with horizontal tail",
-            "slanted_north_arrow_with_horizontal_tail"
+            "slanted_north_arrow_with_horizontal_tail",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6288,7 +6608,9 @@
           "name": "backslanted_south_arrow_with_horizontal_tail",
           "aliases": [
             "backslanted south arrow with horizontal tail",
-            "backslanted_south_arrow_with_horizontal_tail"
+            "backslanted_south_arrow_with_horizontal_tail",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6296,7 +6618,9 @@
           "name": "bent_arrow_pointing_downwards_then_north_east",
           "aliases": [
             "bent arrow pointing downwards then north east",
-            "bent_arrow_pointing_downwards_then_north_east"
+            "bent_arrow_pointing_downwards_then_north_east",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6304,7 +6628,9 @@
           "name": "short_bent_arrow_pointing_downwards_then_north_east",
           "aliases": [
             "short bent arrow pointing downwards then north east",
-            "short_bent_arrow_pointing_downwards_then_north_east"
+            "short_bent_arrow_pointing_downwards_then_north_east",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6312,7 +6638,9 @@
           "name": "leftwards_triangle_headed_arrow",
           "aliases": [
             "leftwards triangle headed arrow",
-            "leftwards_triangle_headed_arrow"
+            "leftwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6320,7 +6648,9 @@
           "name": "upwards_triangle_headed_arrow",
           "aliases": [
             "upwards triangle headed arrow",
-            "upwards_triangle_headed_arrow"
+            "upwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6328,7 +6658,9 @@
           "name": "rightwards_triangle_headed_arrow",
           "aliases": [
             "rightwards triangle headed arrow",
-            "rightwards_triangle_headed_arrow"
+            "rightwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6336,7 +6668,9 @@
           "name": "downwards_triangle_headed_arrow",
           "aliases": [
             "downwards triangle headed arrow",
-            "downwards_triangle_headed_arrow"
+            "downwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6344,7 +6678,9 @@
           "name": "left_right_triangle_headed_arrow",
           "aliases": [
             "left right triangle headed arrow",
-            "left_right_triangle_headed_arrow"
+            "left_right_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6352,7 +6688,9 @@
           "name": "up_down_triangle_headed_arrow",
           "aliases": [
             "up down triangle headed arrow",
-            "up_down_triangle_headed_arrow"
+            "up_down_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6360,7 +6698,9 @@
           "name": "north_west_triangle_headed_arrow",
           "aliases": [
             "north west triangle headed arrow",
-            "north_west_triangle_headed_arrow"
+            "north_west_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6368,7 +6708,9 @@
           "name": "north_east_triangle_headed_arrow",
           "aliases": [
             "north east triangle headed arrow",
-            "north_east_triangle_headed_arrow"
+            "north_east_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6376,7 +6718,9 @@
           "name": "south_east_triangle_headed_arrow",
           "aliases": [
             "south east triangle headed arrow",
-            "south_east_triangle_headed_arrow"
+            "south_east_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6384,7 +6728,9 @@
           "name": "south_west_triangle_headed_arrow",
           "aliases": [
             "south west triangle headed arrow",
-            "south_west_triangle_headed_arrow"
+            "south_west_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6392,7 +6738,9 @@
           "name": "leftwards_triangle_headed_dashed_arrow",
           "aliases": [
             "leftwards triangle headed dashed arrow",
-            "leftwards_triangle_headed_dashed_arrow"
+            "leftwards_triangle_headed_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6400,7 +6748,9 @@
           "name": "upwards_triangle_headed_dashed_arrow",
           "aliases": [
             "upwards triangle headed dashed arrow",
-            "upwards_triangle_headed_dashed_arrow"
+            "upwards_triangle_headed_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6408,7 +6758,9 @@
           "name": "rightwards_triangle_headed_dashed_arrow",
           "aliases": [
             "rightwards triangle headed dashed arrow",
-            "rightwards_triangle_headed_dashed_arrow"
+            "rightwards_triangle_headed_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6416,7 +6768,9 @@
           "name": "downwards_triangle_headed_dashed_arrow",
           "aliases": [
             "downwards triangle headed dashed arrow",
-            "downwards_triangle_headed_dashed_arrow"
+            "downwards_triangle_headed_dashed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6424,7 +6778,9 @@
           "name": "clockwise_triangle_headed_open_circle_arrow",
           "aliases": [
             "clockwise triangle headed open circle arrow",
-            "clockwise_triangle_headed_open_circle_arrow"
+            "clockwise_triangle_headed_open_circle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6432,7 +6788,9 @@
           "name": "anticlockwise_triangle_headed_open_circle_arrow",
           "aliases": [
             "anticlockwise triangle headed open circle arrow",
-            "anticlockwise_triangle_headed_open_circle_arrow"
+            "anticlockwise_triangle_headed_open_circle_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6440,7 +6798,9 @@
           "name": "leftwards_triangle_headed_arrow_to_bar",
           "aliases": [
             "leftwards triangle headed arrow to bar",
-            "leftwards_triangle_headed_arrow_to_bar"
+            "leftwards_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6448,7 +6808,9 @@
           "name": "upwards_triangle_headed_arrow_to_bar",
           "aliases": [
             "upwards triangle headed arrow to bar",
-            "upwards_triangle_headed_arrow_to_bar"
+            "upwards_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6456,7 +6818,9 @@
           "name": "rightwards_triangle_headed_arrow_to_bar",
           "aliases": [
             "rightwards triangle headed arrow to bar",
-            "rightwards_triangle_headed_arrow_to_bar"
+            "rightwards_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6464,7 +6828,9 @@
           "name": "downwards_triangle_headed_arrow_to_bar",
           "aliases": [
             "downwards triangle headed arrow to bar",
-            "downwards_triangle_headed_arrow_to_bar"
+            "downwards_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6472,7 +6838,9 @@
           "name": "north_west_triangle_headed_arrow_to_bar",
           "aliases": [
             "north west triangle headed arrow to bar",
-            "north_west_triangle_headed_arrow_to_bar"
+            "north_west_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6480,7 +6848,9 @@
           "name": "north_east_triangle_headed_arrow_to_bar",
           "aliases": [
             "north east triangle headed arrow to bar",
-            "north_east_triangle_headed_arrow_to_bar"
+            "north_east_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6488,7 +6858,9 @@
           "name": "south_east_triangle_headed_arrow_to_bar",
           "aliases": [
             "south east triangle headed arrow to bar",
-            "south_east_triangle_headed_arrow_to_bar"
+            "south_east_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6496,7 +6868,9 @@
           "name": "south_west_triangle_headed_arrow_to_bar",
           "aliases": [
             "south west triangle headed arrow to bar",
-            "south_west_triangle_headed_arrow_to_bar"
+            "south_west_triangle_headed_arrow_to_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6504,7 +6878,9 @@
           "name": "leftwards_triangle_headed_arrow_with_double_horizontal_stroke",
           "aliases": [
             "leftwards triangle headed arrow with double horizontal stroke",
-            "leftwards_triangle_headed_arrow_with_double_horizontal_stroke"
+            "leftwards_triangle_headed_arrow_with_double_horizontal_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6512,7 +6888,9 @@
           "name": "upwards_triangle_headed_arrow_with_double_horizontal_stroke",
           "aliases": [
             "upwards triangle headed arrow with double horizontal stroke",
-            "upwards_triangle_headed_arrow_with_double_horizontal_stroke"
+            "upwards_triangle_headed_arrow_with_double_horizontal_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6520,7 +6898,9 @@
           "name": "rightwards_triangle_headed_arrow_with_double_horizontal_stroke",
           "aliases": [
             "rightwards triangle headed arrow with double horizontal stroke",
-            "rightwards_triangle_headed_arrow_with_double_horizontal_stroke"
+            "rightwards_triangle_headed_arrow_with_double_horizontal_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6528,7 +6908,9 @@
           "name": "downwards_triangle_headed_arrow_with_double_horizontal_stroke",
           "aliases": [
             "downwards triangle headed arrow with double horizontal stroke",
-            "downwards_triangle_headed_arrow_with_double_horizontal_stroke"
+            "downwards_triangle_headed_arrow_with_double_horizontal_stroke",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6552,7 +6934,9 @@
           "name": "leftwards_triangle_headed_arrow_over_rightwards_triangle_headed_arrow",
           "aliases": [
             "leftwards triangle headed arrow over rightwards triangle headed arrow",
-            "leftwards_triangle_headed_arrow_over_rightwards_triangle_headed_arrow"
+            "leftwards_triangle_headed_arrow_over_rightwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6560,7 +6944,9 @@
           "name": "upwards_triangle_headed_arrow_leftwards_of_downwards_triangle_headed_arrow",
           "aliases": [
             "upwards triangle headed arrow leftwards of downwards triangle headed arrow",
-            "upwards_triangle_headed_arrow_leftwards_of_downwards_triangle_headed_arrow"
+            "upwards_triangle_headed_arrow_leftwards_of_downwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6568,7 +6954,9 @@
           "name": "rightwards_triangle_headed_arrow_over_leftwards_triangle_headed_arrow",
           "aliases": [
             "rightwards triangle headed arrow over leftwards triangle headed arrow",
-            "rightwards_triangle_headed_arrow_over_leftwards_triangle_headed_arrow"
+            "rightwards_triangle_headed_arrow_over_leftwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6576,7 +6964,9 @@
           "name": "downwards_triangle_headed_arrow_leftwards_of_upwards_triangle_headed_arrow",
           "aliases": [
             "downwards triangle headed arrow leftwards of upwards triangle headed arrow",
-            "downwards_triangle_headed_arrow_leftwards_of_upwards_triangle_headed_arrow"
+            "downwards_triangle_headed_arrow_leftwards_of_upwards_triangle_headed_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6584,7 +6974,9 @@
           "name": "leftwards_triangle_headed_paired_arrows",
           "aliases": [
             "leftwards triangle headed paired arrows",
-            "leftwards_triangle_headed_paired_arrows"
+            "leftwards_triangle_headed_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6592,7 +6984,9 @@
           "name": "upwards_triangle_headed_paired_arrows",
           "aliases": [
             "upwards triangle headed paired arrows",
-            "upwards_triangle_headed_paired_arrows"
+            "upwards_triangle_headed_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6600,7 +6994,9 @@
           "name": "rightwards_triangle_headed_paired_arrows",
           "aliases": [
             "rightwards triangle headed paired arrows",
-            "rightwards_triangle_headed_paired_arrows"
+            "rightwards_triangle_headed_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6608,7 +7004,9 @@
           "name": "downwards_triangle_headed_paired_arrows",
           "aliases": [
             "downwards triangle headed paired arrows",
-            "downwards_triangle_headed_paired_arrows"
+            "downwards_triangle_headed_paired_arrows",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6616,7 +7014,9 @@
           "name": "leftwards_black_circled_white_arrow",
           "aliases": [
             "leftwards black circled white arrow",
-            "leftwards_black_circled_white_arrow"
+            "leftwards_black_circled_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6624,7 +7024,9 @@
           "name": "upwards_black_circled_white_arrow",
           "aliases": [
             "upwards black circled white arrow",
-            "upwards_black_circled_white_arrow"
+            "upwards_black_circled_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6632,7 +7034,9 @@
           "name": "rightwards_black_circled_white_arrow",
           "aliases": [
             "rightwards black circled white arrow",
-            "rightwards_black_circled_white_arrow"
+            "rightwards_black_circled_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6640,7 +7044,9 @@
           "name": "downwards_black_circled_white_arrow",
           "aliases": [
             "downwards black circled white arrow",
-            "downwards_black_circled_white_arrow"
+            "downwards_black_circled_white_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6648,7 +7054,9 @@
           "name": "anticlockwise_triangle_headed_right_u_shaped_arrow",
           "aliases": [
             "anticlockwise triangle headed right u shaped arrow",
-            "anticlockwise_triangle_headed_right_u_shaped_arrow"
+            "anticlockwise_triangle_headed_right_u_shaped_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6656,7 +7064,9 @@
           "name": "anticlockwise_triangle_headed_bottom_u_shaped_arrow",
           "aliases": [
             "anticlockwise triangle headed bottom u shaped arrow",
-            "anticlockwise_triangle_headed_bottom_u_shaped_arrow"
+            "anticlockwise_triangle_headed_bottom_u_shaped_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6664,7 +7074,9 @@
           "name": "anticlockwise_triangle_headed_left_u_shaped_arrow",
           "aliases": [
             "anticlockwise triangle headed left u shaped arrow",
-            "anticlockwise_triangle_headed_left_u_shaped_arrow"
+            "anticlockwise_triangle_headed_left_u_shaped_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6672,7 +7084,9 @@
           "name": "anticlockwise_triangle_headed_top_u_shaped_arrow",
           "aliases": [
             "anticlockwise triangle headed top u shaped arrow",
-            "anticlockwise_triangle_headed_top_u_shaped_arrow"
+            "anticlockwise_triangle_headed_top_u_shaped_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6712,7 +7126,9 @@
           "name": "four_corner_arrows_circling_anticlockwise",
           "aliases": [
             "four corner arrows circling anticlockwise",
-            "four_corner_arrows_circling_anticlockwise"
+            "four_corner_arrows_circling_anticlockwise",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6720,7 +7136,9 @@
           "name": "rightwards_black_arrow",
           "aliases": [
             "rightwards black arrow",
-            "rightwards_black_arrow"
+            "rightwards_black_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6736,7 +7154,9 @@
           "name": "three_d_top_lighted_leftwards_equilateral_arrowhead",
           "aliases": [
             "three d top lighted leftwards equilateral arrowhead",
-            "three_d_top_lighted_leftwards_equilateral_arrowhead"
+            "three_d_top_lighted_leftwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6744,7 +7164,9 @@
           "name": "three_d_right_lighted_upwards_equilateral_arrowhead",
           "aliases": [
             "three d right lighted upwards equilateral arrowhead",
-            "three_d_right_lighted_upwards_equilateral_arrowhead"
+            "three_d_right_lighted_upwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6752,7 +7174,9 @@
           "name": "three_d_top_lighted_rightwards_equilateral_arrowhead",
           "aliases": [
             "three d top lighted rightwards equilateral arrowhead",
-            "three_d_top_lighted_rightwards_equilateral_arrowhead"
+            "three_d_top_lighted_rightwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6760,7 +7184,9 @@
           "name": "three_d_left_lighted_downwards_equilateral_arrowhead",
           "aliases": [
             "three d left lighted downwards equilateral arrowhead",
-            "three_d_left_lighted_downwards_equilateral_arrowhead"
+            "three_d_left_lighted_downwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6768,7 +7194,9 @@
           "name": "black_leftwards_equilateral_arrowhead",
           "aliases": [
             "black leftwards equilateral arrowhead",
-            "black_leftwards_equilateral_arrowhead"
+            "black_leftwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6776,7 +7204,9 @@
           "name": "black_upwards_equilateral_arrowhead",
           "aliases": [
             "black upwards equilateral arrowhead",
-            "black_upwards_equilateral_arrowhead"
+            "black_upwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6784,7 +7214,9 @@
           "name": "black_rightwards_equilateral_arrowhead",
           "aliases": [
             "black rightwards equilateral arrowhead",
-            "black_rightwards_equilateral_arrowhead"
+            "black_rightwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6792,7 +7224,9 @@
           "name": "black_downwards_equilateral_arrowhead",
           "aliases": [
             "black downwards equilateral arrowhead",
-            "black_downwards_equilateral_arrowhead"
+            "black_downwards_equilateral_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6800,7 +7234,9 @@
           "name": "downwards_triangle_headed_arrow_with_long_tip_leftwards",
           "aliases": [
             "downwards triangle headed arrow with long tip leftwards",
-            "downwards_triangle_headed_arrow_with_long_tip_leftwards"
+            "downwards_triangle_headed_arrow_with_long_tip_leftwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6808,7 +7244,9 @@
           "name": "downwards_triangle_headed_arrow_with_long_tip_rightwards",
           "aliases": [
             "downwards triangle headed arrow with long tip rightwards",
-            "downwards_triangle_headed_arrow_with_long_tip_rightwards"
+            "downwards_triangle_headed_arrow_with_long_tip_rightwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6816,7 +7254,9 @@
           "name": "upwards_triangle_headed_arrow_with_long_tip_leftwards",
           "aliases": [
             "upwards triangle headed arrow with long tip leftwards",
-            "upwards_triangle_headed_arrow_with_long_tip_leftwards"
+            "upwards_triangle_headed_arrow_with_long_tip_leftwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6824,7 +7264,9 @@
           "name": "upwards_triangle_headed_arrow_with_long_tip_rightwards",
           "aliases": [
             "upwards triangle headed arrow with long tip rightwards",
-            "upwards_triangle_headed_arrow_with_long_tip_rightwards"
+            "upwards_triangle_headed_arrow_with_long_tip_rightwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6832,7 +7274,9 @@
           "name": "leftwards_triangle_headed_arrow_with_long_tip_upwards",
           "aliases": [
             "leftwards triangle headed arrow with long tip upwards",
-            "leftwards_triangle_headed_arrow_with_long_tip_upwards"
+            "leftwards_triangle_headed_arrow_with_long_tip_upwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6840,7 +7284,9 @@
           "name": "rightwards_triangle_headed_arrow_with_long_tip_upwards",
           "aliases": [
             "rightwards triangle headed arrow with long tip upwards",
-            "rightwards_triangle_headed_arrow_with_long_tip_upwards"
+            "rightwards_triangle_headed_arrow_with_long_tip_upwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6848,7 +7294,9 @@
           "name": "leftwards_triangle_headed_arrow_with_long_tip_downwards",
           "aliases": [
             "leftwards triangle headed arrow with long tip downwards",
-            "leftwards_triangle_headed_arrow_with_long_tip_downwards"
+            "leftwards_triangle_headed_arrow_with_long_tip_downwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6856,7 +7304,9 @@
           "name": "rightwards_triangle_headed_arrow_with_long_tip_downwards",
           "aliases": [
             "rightwards triangle headed arrow with long tip downwards",
-            "rightwards_triangle_headed_arrow_with_long_tip_downwards"
+            "rightwards_triangle_headed_arrow_with_long_tip_downwards",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6864,7 +7314,9 @@
           "name": "black_curved_downwards_and_leftwards_arrow",
           "aliases": [
             "black curved downwards and leftwards arrow",
-            "black_curved_downwards_and_leftwards_arrow"
+            "black_curved_downwards_and_leftwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6872,7 +7324,9 @@
           "name": "black_curved_downwards_and_rightwards_arrow",
           "aliases": [
             "black curved downwards and rightwards arrow",
-            "black_curved_downwards_and_rightwards_arrow"
+            "black_curved_downwards_and_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6880,7 +7334,9 @@
           "name": "black_curved_upwards_and_leftwards_arrow",
           "aliases": [
             "black curved upwards and leftwards arrow",
-            "black_curved_upwards_and_leftwards_arrow"
+            "black_curved_upwards_and_leftwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6888,7 +7344,9 @@
           "name": "black_curved_upwards_and_rightwards_arrow",
           "aliases": [
             "black curved upwards and rightwards arrow",
-            "black_curved_upwards_and_rightwards_arrow"
+            "black_curved_upwards_and_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6896,7 +7354,9 @@
           "name": "black_curved_leftwards_and_upwards_arrow",
           "aliases": [
             "black curved leftwards and upwards arrow",
-            "black_curved_leftwards_and_upwards_arrow"
+            "black_curved_leftwards_and_upwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6904,7 +7364,9 @@
           "name": "black_curved_rightwards_and_upwards_arrow",
           "aliases": [
             "black curved rightwards and upwards arrow",
-            "black_curved_rightwards_and_upwards_arrow"
+            "black_curved_rightwards_and_upwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6912,7 +7374,9 @@
           "name": "black_curved_leftwards_and_downwards_arrow",
           "aliases": [
             "black curved leftwards and downwards arrow",
-            "black_curved_leftwards_and_downwards_arrow"
+            "black_curved_leftwards_and_downwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6920,7 +7384,9 @@
           "name": "black_curved_rightwards_and_downwards_arrow",
           "aliases": [
             "black curved rightwards and downwards arrow",
-            "black_curved_rightwards_and_downwards_arrow"
+            "black_curved_rightwards_and_downwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6928,7 +7394,9 @@
           "name": "ribbon_arrow_down_left",
           "aliases": [
             "ribbon arrow down left",
-            "ribbon_arrow_down_left"
+            "ribbon_arrow_down_left",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6936,7 +7404,9 @@
           "name": "ribbon_arrow_down_right",
           "aliases": [
             "ribbon arrow down right",
-            "ribbon_arrow_down_right"
+            "ribbon_arrow_down_right",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6944,7 +7414,9 @@
           "name": "ribbon_arrow_up_left",
           "aliases": [
             "ribbon arrow up left",
-            "ribbon_arrow_up_left"
+            "ribbon_arrow_up_left",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6952,7 +7424,9 @@
           "name": "ribbon_arrow_up_right",
           "aliases": [
             "ribbon arrow up right",
-            "ribbon_arrow_up_right"
+            "ribbon_arrow_up_right",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6960,7 +7434,9 @@
           "name": "ribbon_arrow_left_up",
           "aliases": [
             "ribbon arrow left up",
-            "ribbon_arrow_left_up"
+            "ribbon_arrow_left_up",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6968,7 +7444,9 @@
           "name": "ribbon_arrow_right_up",
           "aliases": [
             "ribbon arrow right up",
-            "ribbon_arrow_right_up"
+            "ribbon_arrow_right_up",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6976,7 +7454,9 @@
           "name": "ribbon_arrow_left_down",
           "aliases": [
             "ribbon arrow left down",
-            "ribbon_arrow_left_down"
+            "ribbon_arrow_left_down",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6984,7 +7464,9 @@
           "name": "ribbon_arrow_right_down",
           "aliases": [
             "ribbon arrow right down",
-            "ribbon_arrow_right_down"
+            "ribbon_arrow_right_down",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -6992,7 +7474,9 @@
           "name": "upwards_white_arrow_from_bar_with_horizontal_bar",
           "aliases": [
             "upwards white arrow from bar with horizontal bar",
-            "upwards_white_arrow_from_bar_with_horizontal_bar"
+            "upwards_white_arrow_from_bar_with_horizontal_bar",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -7000,7 +7484,9 @@
           "name": "up_arrowhead_in_a_rectangle_box",
           "aliases": [
             "up arrowhead in a rectangle box",
-            "up_arrowhead_in_a_rectangle_box"
+            "up_arrowhead_in_a_rectangle_box",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -7394,7 +7880,9 @@
           "name": "leftwards_two_headed_arrow_with_triangle_arrowheads",
           "aliases": [
             "leftwards two headed arrow with triangle arrowheads",
-            "leftwards_two_headed_arrow_with_triangle_arrowheads"
+            "leftwards_two_headed_arrow_with_triangle_arrowheads",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -7402,7 +7890,9 @@
           "name": "upwards_two_headed_arrow_with_triangle_arrowheads",
           "aliases": [
             "upwards two headed arrow with triangle arrowheads",
-            "upwards_two_headed_arrow_with_triangle_arrowheads"
+            "upwards_two_headed_arrow_with_triangle_arrowheads",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -7410,7 +7900,9 @@
           "name": "rightwards_two_headed_arrow_with_triangle_arrowheads",
           "aliases": [
             "rightwards two headed arrow with triangle arrowheads",
-            "rightwards_two_headed_arrow_with_triangle_arrowheads"
+            "rightwards_two_headed_arrow_with_triangle_arrowheads",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -7418,7 +7910,9 @@
           "name": "downwards_two_headed_arrow_with_triangle_arrowheads",
           "aliases": [
             "downwards two headed arrow with triangle arrowheads",
-            "downwards_two_headed_arrow_with_triangle_arrowheads"
+            "downwards_two_headed_arrow_with_triangle_arrowheads",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8645,7 +9139,9 @@
           "name": "heavy_wide_headed_rightwards_arrow",
           "aliases": [
             "heavy wide headed rightwards arrow",
-            "heavy_wide_headed_rightwards_arrow"
+            "heavy_wide_headed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8653,7 +9149,9 @@
           "name": "heavy_south_east_arrow",
           "aliases": [
             "heavy south east arrow",
-            "heavy_south_east_arrow"
+            "heavy_south_east_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8661,7 +9159,9 @@
           "name": "heavy_rightwards_arrow",
           "aliases": [
             "heavy rightwards arrow",
-            "heavy_rightwards_arrow"
+            "heavy_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8669,7 +9169,9 @@
           "name": "heavy_north_east_arrow",
           "aliases": [
             "heavy north east arrow",
-            "heavy_north_east_arrow"
+            "heavy_north_east_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8677,7 +9179,9 @@
           "name": "drafting_point_rightwards_arrow",
           "aliases": [
             "drafting point rightwards arrow",
-            "drafting_point_rightwards_arrow"
+            "drafting_point_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8685,7 +9189,9 @@
           "name": "heavy_round_tipped_rightwards_arrow",
           "aliases": [
             "heavy round tipped rightwards arrow",
-            "heavy_round_tipped_rightwards_arrow"
+            "heavy_round_tipped_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8693,7 +9199,9 @@
           "name": "triangle_headed_rightwards_arrow",
           "aliases": [
             "triangle headed rightwards arrow",
-            "triangle_headed_rightwards_arrow"
+            "triangle_headed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8701,7 +9209,9 @@
           "name": "heavy_triangle_headed_rightwards_arrow",
           "aliases": [
             "heavy triangle headed rightwards arrow",
-            "heavy_triangle_headed_rightwards_arrow"
+            "heavy_triangle_headed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8709,7 +9219,9 @@
           "name": "dashed_triangle_headed_rightwards_arrow",
           "aliases": [
             "dashed triangle headed rightwards arrow",
-            "dashed_triangle_headed_rightwards_arrow"
+            "dashed_triangle_headed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8717,7 +9229,9 @@
           "name": "heavy_dashed_triangle_headed_rightwards_arrow",
           "aliases": [
             "heavy dashed triangle headed rightwards arrow",
-            "heavy_dashed_triangle_headed_rightwards_arrow"
+            "heavy_dashed_triangle_headed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8725,7 +9239,9 @@
           "name": "three_d_top_lighted_rightwards_arrowhead",
           "aliases": [
             "three d top lighted rightwards arrowhead",
-            "three_d_top_lighted_rightwards_arrowhead"
+            "three_d_top_lighted_rightwards_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8733,7 +9249,9 @@
           "name": "three_d_bottom_lighted_rightwards_arrowhead",
           "aliases": [
             "three d bottom lighted rightwards arrowhead",
-            "three_d_bottom_lighted_rightwards_arrowhead"
+            "three_d_bottom_lighted_rightwards_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8741,7 +9259,9 @@
           "name": "black_rightwards_arrowhead",
           "aliases": [
             "black rightwards arrowhead",
-            "black_rightwards_arrowhead"
+            "black_rightwards_arrowhead",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8749,7 +9269,9 @@
           "name": "heavy_black_curved_downwards_and_rightwards_arrow",
           "aliases": [
             "heavy black curved downwards and rightwards arrow",
-            "heavy_black_curved_downwards_and_rightwards_arrow"
+            "heavy_black_curved_downwards_and_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8757,7 +9279,9 @@
           "name": "heavy_black_curved_upwards_and_rightwards_arrow",
           "aliases": [
             "heavy black curved upwards and rightwards arrow",
-            "heavy_black_curved_upwards_and_rightwards_arrow"
+            "heavy_black_curved_upwards_and_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8765,7 +9289,9 @@
           "name": "squat_black_rightwards_arrow",
           "aliases": [
             "squat black rightwards arrow",
-            "squat_black_rightwards_arrow"
+            "squat_black_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8773,7 +9299,9 @@
           "name": "heavy_concave_pointed_black_rightwards_arrow",
           "aliases": [
             "heavy concave pointed black rightwards arrow",
-            "heavy_concave_pointed_black_rightwards_arrow"
+            "heavy_concave_pointed_black_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8781,7 +9309,9 @@
           "name": "right_shaded_white_rightwards_arrow",
           "aliases": [
             "right shaded white rightwards arrow",
-            "right_shaded_white_rightwards_arrow"
+            "right_shaded_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8789,7 +9319,9 @@
           "name": "left_shaded_white_rightwards_arrow",
           "aliases": [
             "left shaded white rightwards arrow",
-            "left_shaded_white_rightwards_arrow"
+            "left_shaded_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8797,7 +9329,9 @@
           "name": "back_tilted_shadowed_white_rightwards_arrow",
           "aliases": [
             "back tilted shadowed white rightwards arrow",
-            "back_tilted_shadowed_white_rightwards_arrow"
+            "back_tilted_shadowed_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8805,7 +9339,9 @@
           "name": "front_tilted_shadowed_white_rightwards_arrow",
           "aliases": [
             "front tilted shadowed white rightwards arrow",
-            "front_tilted_shadowed_white_rightwards_arrow"
+            "front_tilted_shadowed_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8813,7 +9349,9 @@
           "name": "heavy_lower_right_shadowed_white_rightwards_arrow",
           "aliases": [
             "heavy lower right shadowed white rightwards arrow",
-            "heavy_lower_right_shadowed_white_rightwards_arrow"
+            "heavy_lower_right_shadowed_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8821,7 +9359,9 @@
           "name": "heavy_upper_right_shadowed_white_rightwards_arrow",
           "aliases": [
             "heavy upper right shadowed white rightwards arrow",
-            "heavy_upper_right_shadowed_white_rightwards_arrow"
+            "heavy_upper_right_shadowed_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8829,7 +9369,9 @@
           "name": "notched_lower_right_shadowed_white_rightwards_arrow",
           "aliases": [
             "notched lower right shadowed white rightwards arrow",
-            "notched_lower_right_shadowed_white_rightwards_arrow"
+            "notched_lower_right_shadowed_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8837,7 +9379,9 @@
           "name": "notched_upper_right_shadowed_white_rightwards_arrow",
           "aliases": [
             "notched upper right shadowed white rightwards arrow",
-            "notched_upper_right_shadowed_white_rightwards_arrow"
+            "notched_upper_right_shadowed_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8845,7 +9389,9 @@
           "name": "circled_heavy_white_rightwards_arrow",
           "aliases": [
             "circled heavy white rightwards arrow",
-            "circled_heavy_white_rightwards_arrow"
+            "circled_heavy_white_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8853,7 +9399,9 @@
           "name": "white_feathered_rightwards_arrow",
           "aliases": [
             "white feathered rightwards arrow",
-            "white_feathered_rightwards_arrow"
+            "white_feathered_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8861,7 +9409,9 @@
           "name": "black_feathered_south_east_arrow",
           "aliases": [
             "black feathered south east arrow",
-            "black_feathered_south_east_arrow"
+            "black_feathered_south_east_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8869,7 +9419,9 @@
           "name": "black_feathered_rightwards_arrow",
           "aliases": [
             "black feathered rightwards arrow",
-            "black_feathered_rightwards_arrow"
+            "black_feathered_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8877,7 +9429,9 @@
           "name": "black_feathered_north_east_arrow",
           "aliases": [
             "black feathered north east arrow",
-            "black_feathered_north_east_arrow"
+            "black_feathered_north_east_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8885,7 +9439,9 @@
           "name": "heavy_black_feathered_south_east_arrow",
           "aliases": [
             "heavy black feathered south east arrow",
-            "heavy_black_feathered_south_east_arrow"
+            "heavy_black_feathered_south_east_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8893,7 +9449,9 @@
           "name": "heavy_black_feathered_rightwards_arrow",
           "aliases": [
             "heavy black feathered rightwards arrow",
-            "heavy_black_feathered_rightwards_arrow"
+            "heavy_black_feathered_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8901,7 +9459,9 @@
           "name": "heavy_black_feathered_north_east_arrow",
           "aliases": [
             "heavy black feathered north east arrow",
-            "heavy_black_feathered_north_east_arrow"
+            "heavy_black_feathered_north_east_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8909,7 +9469,9 @@
           "name": "teardrop_barbed_rightwards_arrow",
           "aliases": [
             "teardrop barbed rightwards arrow",
-            "teardrop_barbed_rightwards_arrow"
+            "teardrop_barbed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8917,7 +9479,9 @@
           "name": "heavy_teardrop_shanked_rightwards_arrow",
           "aliases": [
             "heavy teardrop shanked rightwards arrow",
-            "heavy_teardrop_shanked_rightwards_arrow"
+            "heavy_teardrop_shanked_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8925,7 +9489,9 @@
           "name": "wedge_tailed_rightwards_arrow",
           "aliases": [
             "wedge tailed rightwards arrow",
-            "wedge_tailed_rightwards_arrow"
+            "wedge_tailed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8933,7 +9499,9 @@
           "name": "heavy_wedge_tailed_rightwards_arrow",
           "aliases": [
             "heavy wedge tailed rightwards arrow",
-            "heavy_wedge_tailed_rightwards_arrow"
+            "heavy_wedge_tailed_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -8941,7 +9509,9 @@
           "name": "open_outlined_rightwards_arrow",
           "aliases": [
             "open outlined rightwards arrow",
-            "open_outlined_rightwards_arrow"
+            "open_outlined_rightwards_arrow",
+            "стрелка",
+            "стрелки"
           ]
         }
       ]
@@ -10717,7 +11287,9 @@
             "broken circle with northwest arrow",
             "broken_circle_with_northwest_arrow",
             "escape",
-            "esc"
+            "esc",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -10747,7 +11319,9 @@
             "up arrowhead",
             "up_arrowhead",
             "control",
-            "ctrl"
+            "ctrl",
+            "стрелка",
+            "стрелки"
           ]
         },
         {
@@ -10755,7 +11329,9 @@
           "name": "up_arrowhead_between_two_horizontal_bars",
           "aliases": [
             "up arrowhead between two horizontal bars",
-            "up_arrowhead_between_two_horizontal_bars"
+            "up_arrowhead_between_two_horizontal_bars",
+            "стрелка",
+            "стрелки"
           ]
         },
         {

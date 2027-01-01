@@ -10,6 +10,7 @@ import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "src/data/text-symbols.json"
 
 # (short_name, title, ranges)
 COLLECTIONS = [
@@ -273,6 +274,21 @@ def main() -> None:
     def is_emoji(ch: str) -> bool:
         return ch in used or ch + FE0F in used
 
+    # Алиасы из текущего JSON сохраняются: их можно дописывать прямо в
+    # src/data/text-symbols.json, и пересборка их не потеряет.
+    saved: dict[str, list[str]] = {}
+    if OUT.exists():
+        old = json.loads(OUT.read_text(encoding="utf-8"))
+        for collection in old.get("collections", []):
+            for symbol in collection.get("symbols", []):
+                saved[symbol["char"]] = symbol.get("aliases", [])
+
+    def collect_aliases(name: str, ch: str) -> list[str]:
+        aliases = [name.replace("_", " "), name]
+        aliases.extend(RUSSIAN.get(ch, []))
+        aliases.extend(saved.get(ch, []))
+        return list(dict.fromkeys(aliases))
+
     out = {"version": 1, "collections": []}
     seen = set()
     total = 0
@@ -295,9 +311,7 @@ def main() -> None:
                     name = f"{base}_{i}"
                     i += 1
                 seen.add(name)
-                aliases = [name.replace("_", " "), name]
-                aliases.extend(RUSSIAN.get(ch, []))
-                items.append({"char": ch, "name": name, "aliases": list(dict.fromkeys(aliases))})
+                items.append({"char": ch, "name": name, "aliases": collect_aliases(name, ch)})
         out["collections"].append({"short_name": short, "title": title, "symbols": items})
         total += len(items)
         print(f"{short}: {len(items)}")
@@ -318,14 +332,12 @@ def main() -> None:
                 name = f"{base}_{i}"
                 i += 1
             seen.add(name)
-            aliases = [name.replace("_", " "), name]
-            aliases.extend(RUSSIAN.get(ch, []))
-            items.append({"char": ch, "name": name, "aliases": list(dict.fromkeys(aliases))})
+            items.append({"char": ch, "name": name, "aliases": collect_aliases(name, ch)})
         out["collections"].append({"short_name": short, "title": title, "symbols": items})
         total += len(items)
         print(f"{short}: {len(items)}")
 
-    (ROOT / "src/data/text-symbols.json").write_text(
+    OUT.write_text(
         json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(f"ИТОГО: {total}")
